@@ -587,7 +587,7 @@ const TXT = {
   "legend.filas": ["Filas e hospital", "Queues and hospital", "Colas y hospital"],
   "legend.poder": ["Detalhes do Poder", "Power Details", "Detalles del Poder"],
   "hint.poder": ["No jogo: foto do chefe → lupa do poder → Detalhes do Poder. Copie o valor atual, a referência (número depois da barra) e a nota de cada linha.", "In game: chief portrait → power magnifier → Power Details. Copy each row's current value, the reference (number after the slash) and the grade.", "En el juego: foto del jefe → lupa del poder → Detalles del Poder. Copia el valor actual, la referencia (número después de la barra) y la nota de cada línea."],
-  "hint.chefe": ["Escolha o nível atual e o desejado de cada peça e distintivo. O site soma os materiais pela tabela da wiki (equipamento até o Nv. 26 e distintivos até o Nv. 7).", "Pick each piece's and badge's current and target level. The site adds up materials from the wiki table (gear up to Lv. 26, badges up to Lv. 7).", "Elige el nivel actual y el deseado de cada pieza y distintivo. El sitio suma los materiales con la tabla de la wiki (equipo hasta Nv. 26 y distintivos hasta Nv. 7)."],
+  "hint.chefe": ["Equipamento: nível atual de cada peça (o próximo custo no jogo mostra qual é). Distintivos: cada peça tem 3, como no jogo. Sem meta, o site mostra o próximo nível de cada um.", "Gear: each piece's current level (the next cost in game tells you which). Badges: each piece has 3, as in the game. With no target, the site shows each one's next level.", "Equipo: nivel actual de cada pieza (el próximo costo en el juego te dice cuál es). Distintivos: cada pieza tiene 3, como en el juego. Sin meta, el sitio muestra el próximo nivel de cada uno."],
   "legend.equipChefe": ["Equipamento do Chefe", "Chief Gear", "Equipo del Jefe"],
   "legend.distintivos": ["Distintivos", "Badges", "Distintivos"],
   "legend.estoqueChefe": ["Seu estoque de materiais", "Your material stock", "Tu inventario de materiales"],
@@ -612,16 +612,17 @@ const TXT = {
   "fl.feridos": ["Feridos agora", "Wounded now", "Heridos ahora"],
   "ch.peca": ["Peça", "Piece", "Pieza"],
   "ch.dist": ["Distintivo", "Badge", "Distintivo"],
+  "ch.meta": ["Meta", "Target", "Meta"], "ch.bonus": ["Vida/Letal.", "HP/Lethal.", "Vida/Letal."],
   "ch.radio": ["Rádio", "Radio", "Radio"],
   "ch.binoculos": ["Binóculos", "Binoculars", "Binoculares"],
   "ch.joelheiras": ["Joelheiras", "Knee Pads", "Rodilleras"],
   "ch.cinto": ["Cinto", "Belt", "Cinturón"],
   "ch.pistola": ["Pistola", "Pistol", "Pistola"],
   "ch.oculos": ["Óculos de Proteção", "Goggles", "Gafas"],
-  "ch.vazio": ["Escolha o nível desejado de alguma peça ou distintivo.", "Pick a target level for a piece or badge.", "Elige el nivel deseado de alguna pieza o distintivo."],
+  "ch.vazio": ["Informe o nível de alguma peça ou distintivo.", "Enter the level of a piece or badge.", "Indica el nivel de alguna pieza o distintivo."],
   "ch.total": ["Materiais: tenho / preciso / falta", "Materials: have / need / short", "Materiales: tengo / necesito / falta"],
   "ch.material": ["Material", "Material", "Material"],
-  "ch.nota": ["Custos por nível da wiki oficial; acima do Nv. 26 (equipamento) e 7 (distintivos) a wiki ainda não publica.", "Per-level costs from the official wiki; above Lv. 26 (gear) and 7 (badges) the wiki doesn't publish yet.", "Costos por nivel de la wiki oficial; por encima del Nv. 26 (equipo) y 7 (distintivos) la wiki aún no publica."],
+  "ch.nota": ["Custos por nível da wiki oficial (equipamento até o Nv. 26, distintivos até o Nv. 7). Cada nível de distintivo tem 4 subetapas no jogo; o site conta o nível inteiro.", "Per-level costs from the official wiki (gear up to Lv. 26, badges up to Lv. 7). Each badge level has 4 sub-steps in game; the site counts whole levels.", "Costos por nivel de la wiki oficial (equipo hasta Nv. 26, distintivos hasta Nv. 7). Cada nivel de distintivo tiene 4 subetapas en el juego; el sitio cuenta el nivel completo."],
   "mat.ferro": ["Ferro Reforçado", "Reinforced Metal", "Hierro Reforzado"],
   "mat.gel": ["Gel Tático", "Tactical Gel", "Gel Táctico"],
   "mat.projeto": ["Projeto Confidencial", "Classified Schematic", "Proyecto Confidencial"],
@@ -995,7 +996,7 @@ function emptyState() {
     notaGeral: "",
     filas: { obrasOciosas: "", pesquisaParada: false, hospCap: "", feridos: "" },
     chefe: Object.fromEntries(PECAS.map(([k]) => [k, { de: "", ate: "" }])),
-    dist: Object.fromEntries(GAME.tropas.map(k => [k, { de: "", ate: "" }])),
+    dist: Object.fromEntries(PECAS.map(([k]) => [k, { b: ["", "", ""], meta: "" }])),
     mat: Object.fromEntries(MATERIAIS.map(k => [k, ""])),
     exemplo: false
   };
@@ -1034,7 +1035,7 @@ function normalizar(st) {
   s.notaGeral = s.notaGeral || "";
   s.filas = Object.assign(v.filas, s.filas || {});
   s.chefe = Object.assign(v.chefe, s.chefe || {});
-  s.dist = Object.assign(v.dist, s.dist || {});
+  s.dist = Object.assign(v.dist, Object.fromEntries(Object.entries(s.dist || {}).filter(([k, d]) => PECAS.some(([p]) => p === k) && Array.isArray(d.b))));
   s.mat = Object.assign(v.mat, s.mat || {});
   return s;
 }
@@ -1210,21 +1211,31 @@ const linhaDist = n => ((DATA.chefe || {}).distintivos || { linhas: [] }).linhas
 function calcChefe(st) {
   const total = { ferro: 0, gel: 0, projeto: 0, molde: 0, autorizacao: 0 }, pecas = [], dist = [];
   for (const [k, tipo] of PECAS) {
-    const d = st.chefe[k] || {}, de = num(d.de), ate = num(d.ate);
-    if (d.ate === "" || ate <= de) continue;
+    const d = st.chefe[k] || {}, de = num(d.de), maxE = Math.max(...((DATA.chefe || {}).equipamento_custo_por_nivel || { linhas: [[0]] }).linhas.map(l => l[0]));
+    if (d.de === "" && d.ate === "") continue;
+    const ate = d.ate === "" ? Math.min(de + 1, maxE) : num(d.ate);
+    if (ate <= de) continue;
     const c = { ferro: 0, gel: 0, projeto: 0 };
     for (let n = de + 1; n <= ate; n++) { const l = linhaEquip(n); if (l) { c.ferro += l[2] || 0; c.gel += l[3] || 0; c.projeto += l[4] || 0; } }
     for (const m in c) total[m] += c[m];
     pecas.push({ k, tipo, de, ate, c });
   }
-  for (const tipo of GAME.tropas) {
-    const d = st.dist[tipo] || {}, de = num(d.de), ate = num(d.ate);
-    if (d.ate === "" || ate <= de) continue;
-    const c = { molde: 0, autorizacao: 0 };
-    for (let n = de + 1; n <= ate; n++) { const l = linhaDist(n); if (l) { c.molde += l[4] || 0; c.autorizacao += l[5] || 0; } }
+  const maxD = Math.max(...((DATA.chefe || {}).distintivos || { linhas: [[7]] }).linhas.map(l => l[0]));
+  for (const [k, tipo] of PECAS) {
+    const d = st.dist[k] || {}, niveis = (d.b || []).map(x => x === "" ? null : num(x));
+    if (niveis.every(x => x === null)) continue;
+    const c = { molde: 0, autorizacao: 0 }; let poder = 0, bonusAtual = 0, bonusMeta = 0;
+    const metas = niveis.map(de => de === null ? null : Math.min(d.meta === "" ? de + 1 : Math.max(de, num(d.meta)), maxD));
+    niveis.forEach((de, i) => {
+      if (de === null) return;
+      const ate = metas[i], la = linhaDist(de);
+      bonusAtual += la ? parseFloat(String(la[2])) || 0 : 0;
+      const lb = linhaDist(ate); bonusMeta += lb ? parseFloat(String(lb[2])) || 0 : 0;
+      for (let n = de + 1; n <= ate; n++) { const l = linhaDist(n); if (l) { c.molde += l[4] || 0; c.autorizacao += l[5] || 0; } }
+      poder += (lb ? lb[1] : 0) - (la ? la[1] : 0);
+    });
     total.molde += c.molde; total.autorizacao += c.autorizacao;
-    const p0 = de > 0 && linhaDist(de) ? linhaDist(de)[1] : 0, p1 = linhaDist(ate) ? linhaDist(ate)[1] : 0;
-    dist.push({ tipo, de, ate, c, poder: p1 - p0 });
+    dist.push({ k, tipo, niveis, metas, c, poder, bonusAtual, bonusMeta });
   }
   const mats = MATERIAIS.filter(m => total[m] > 0).map(m => {
     const tem = parseNum(st.mat[m]);
@@ -1500,12 +1511,14 @@ function buildChefe() {
     tr.append(el("td", {}, `${t("ch." + k)} · ${nomeTropa(tipo)}`), a, b); te.append(tr);
   }
   const td = document.getElementById("t-dist"); td.replaceChildren();
-  const hd = el("tr"); [t("ch.dist"), t("px.de"), t("px.ate")].forEach(x => hd.append(el("th", {}, x))); td.append(hd);
-  for (const tipo of GAME.tropas) {
-    const d = state.dist[tipo], tr = el("tr"), a = el("td"), b = el("td");
-    a.append(selNivel(d.de, maxD, n => `${t("nv")} ${n}`, v => { d.de = v; }, `${nomeTropa(tipo)} · ${t("px.de")}`));
-    b.append(selNivel(d.ate, maxD, n => `${t("nv")} ${n}`, v => { d.ate = v; }, `${nomeTropa(tipo)} · ${t("px.ate")}`));
-    tr.append(el("td", {}, `${t("ch.dist")} · ${nomeTropa(tipo)}`), a, b); td.append(tr);
+  const hd = el("tr"); [t("ch.peca"), "1", "2", "3", t("ch.meta")].forEach(x => hd.append(el("th", {}, x))); td.append(hd);
+  const rotD = n => `${t("nv")} ${n}`;
+  for (const [k] of PECAS) {
+    const d = state.dist[k], tr = el("tr");
+    tr.append(el("td", {}, t("ch." + k)));
+    [0, 1, 2].forEach(i => { const c = el("td"); c.append(selNivel(d.b[i], maxD, rotD, v => { d.b[i] = v; }, `${t("ch." + k)} · ${t("ch.dist")} ${i + 1}`)); tr.append(c); });
+    const m = el("td"); m.append(selNivel(d.meta, maxD, rotD, v => { d.meta = v; }, `${t("ch." + k)} · ${t("ch.meta")}`)); tr.append(m);
+    td.append(tr);
   }
   const fm = document.getElementById("f-mat"); fm.replaceChildren();
   for (const m of MATERIAIS) { const l = el("label", {}, t("mat." + m)); l.append(input(state.mat[m], v => { state.mat[m] = v; })); fm.append(l); }
@@ -1737,14 +1750,20 @@ function renderChefe() {
     box.append(el("h3", { class: "sub" }, t("legend.equipChefe")));
     const tb = el("table"), h = el("tr");
     [t("ch.peca"), t("px.niveis"), t("mat.ferro"), t("mat.gel"), t("mat.projeto")].forEach((x, i) => h.append(el("th", { class: i > 1 ? "num" : "" }, x))); tb.append(h);
-    c.pecas.forEach(pc => { const tr = el("tr"); tr.append(el("td", {}, t("ch." + pc.k)), el("td", {}, `${pc.de} → ${pc.ate}`), el("td", { class: "num" }, fmt(pc.c.ferro)), el("td", { class: "num" }, fmt(pc.c.gel)), el("td", { class: "num" }, fmt(pc.c.projeto))); tb.append(tr); });
+    c.pecas.forEach(pc => { const tr = el("tr"); tr.append(el("td", {}, `${t("ch." + pc.k)} · ${nomeTropa(pc.tipo)}`), el("td", {}, `${rotuloEquip(pc.de)} → ${pc.ate}`), el("td", { class: "num" }, fmt(pc.c.ferro)), el("td", { class: "num" }, fmt(pc.c.gel)), el("td", { class: "num" }, fmt(pc.c.projeto))); tb.append(tr); });
     const sc = el("div", { class: "tbl-scroll" }); sc.append(tb); box.append(sc);
   }
   if (c.dist.length) {
     box.append(el("h3", { class: "sub" }, t("legend.distintivos")));
     const tb = el("table"), h = el("tr");
-    [t("ch.dist"), t("px.niveis"), t("mat.molde"), t("mat.autorizacao"), t("px.poder")].forEach((x, i) => h.append(el("th", { class: i > 1 ? "num" : "" }, x))); tb.append(h);
-    c.dist.forEach(d => { const tr = el("tr"); tr.append(el("td", {}, nomeTropa(d.tipo)), el("td", {}, `${d.de} → ${d.ate}`), el("td", { class: "num" }, fmt(d.c.molde)), el("td", { class: "num" }, fmt(d.c.autorizacao)), el("td", { class: "num" }, "+" + fmt(d.poder))); tb.append(tr); });
+    [t("ch.peca"), t("px.niveis"), t("ch.bonus"), t("mat.molde"), t("mat.autorizacao"), t("px.poder")].forEach((x, i) => h.append(el("th", { class: i > 1 ? "num" : "" }, x))); tb.append(h);
+    c.dist.forEach(d => {
+      const tr = el("tr"), nv = d.niveis.map(x => x ?? "—").join("·"), mt = d.metas.map(x => x ?? "—").join("·");
+      tr.append(el("td", {}, `${t("ch." + d.k)} · ${nomeTropa(d.tipo)}`), el("td", {}, nv === mt ? nv : `${nv} → ${mt}`),
+        el("td", { class: "num" }, d.bonusMeta > d.bonusAtual ? `${d.bonusAtual}% → ${d.bonusMeta}%` : `${d.bonusAtual}%`),
+        el("td", { class: "num" }, fmt(d.c.molde)), el("td", { class: "num" }, fmt(d.c.autorizacao)), el("td", { class: "num" }, "+" + fmt(d.poder)));
+      tb.append(tr);
+    });
     const sc = el("div", { class: "tbl-scroll" }); sc.append(tb); box.append(sc);
   }
   box.append(el("h3", { class: "sub" }, t("ch.total")));
