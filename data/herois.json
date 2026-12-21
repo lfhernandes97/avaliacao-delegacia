@@ -1,0 +1,4160 @@
+{
+ "fonte": "Wiki oficial de Police Chief (policechief-wiki.com/pt-br)",
+ "extraido_em": "2026-12-21",
+ "licenca": "Dados de jogo da wiki oficial, usados com crédito. Imagens e personagens pertencem aos respectivos titulares.",
+ "exp_por_nivel": {
+  "titulo": "Tabela de EXP de heróis",
+  "colunas": [
+   "Nível desejado",
+   "Nível mínimo do Gabinete do Chefe",
+   "EXP deste nível",
+   "EXP acumulada"
+  ],
+  "linhas": [
+   [
+    1,
+    "Sem restrição",
+    null,
+    0
+   ],
+   [
+    2,
+    "Sem restrição",
+    480,
+    480
+   ],
+   [
+    3,
+    "Sem restrição",
+    690,
+    1170
+   ],
+   [
+    4,
+    "Sem restrição",
+    920,
+    2090
+   ],
+   [
+    5,
+    "Sem restrição",
+    1200,
+    3290
+   ],
+   [
+    6,
+    "Sem restrição",
+    1500,
+    4790
+   ],
+   [
+    7,
+    "Sem restrição",
+    1800,
+    6590
+   ],
+   [
+    8,
+    "Sem restrição",
+    2200,
+    8790
+   ],
+   [
+    9,
+    "Sem restrição",
+    2600,
+    11390
+   ],
+   [
+    10,
+    "Sem restrição",
+    3100,
+    14490
+   ],
+   [
+    11,
+    "Sem restrição",
+    3800,
+    18290
+   ],
+   [
+    12,
+    "Sem restrição",
+    4200,
+    22490
+   ],
+   [
+    13,
+    "Sem restrição",
+    5100,
+    27590
+   ],
+   [
+    14,
+    "Sem restrição",
+    5700,
+    33290
+   ],
+   [
+    15,
+    "Sem restrição",
+    6800,
+    40090
+   ],
+   [
+    16,
+    "Sem restrição",
+    7800,
+    47890
+   ],
+   [
+    17,
+    "Sem restrição",
+    8900,
+    56790
+   ],
+   [
+    18,
+    "Sem restrição",
+    10000,
+    66790
+   ],
+   [
+    19,
+    "Sem restrição",
+    12000,
+    78790
+   ],
+   [
+    20,
+    "Sem restrição",
+    13000,
+    91790
+   ],
+   [
+    21,
+    10,
+    14000,
+    105790
+   ],
+   [
+    22,
+    10,
+    15000,
+    120790
+   ],
+   [
+    23,
+    11,
+    16000,
+    136790
+   ],
+   [
+    24,
+    11,
+    17000,
+    153790
+   ],
+   [
+    25,
+    11,
+    18000,
+    171790
+   ],
+   [
+    26,
+    12,
+    19000,
+    190790
+   ],
+   [
+    27,
+    12,
+    20000,
+    210790
+   ],
+   [
+    28,
+    12,
+    21000,
+    231790
+   ],
+   [
+    29,
+    13,
+    22000,
+    253790
+   ],
+   [
+    30,
+    13,
+    24000,
+    277790
+   ],
+   [
+    31,
+    13,
+    26000,
+    303790
+   ],
+   [
+    32,
+    14,
+    28000,
+    331790
+   ],
+   [
+    33,
+    14,
+    30000,
+    361790
+   ],
+   [
+    34,
+    14,
+    32000,
+    393790
+   ],
+   [
+    35,
+    15,
+    36000,
+    429790
+   ],
+   [
+    36,
+    15,
+    40000,
+    469790
+   ],
+   [
+    37,
+    15,
+    44000,
+    513790
+   ],
+   [
+    38,
+    16,
+    48000,
+    561790
+   ],
+   [
+    39,
+    16,
+    52000,
+    613790
+   ],
+   [
+    40,
+    16,
+    58000,
+    671790
+   ],
+   [
+    41,
+    17,
+    64000,
+    735790
+   ],
+   [
+    42,
+    17,
+    70000,
+    805790
+   ],
+   [
+    43,
+    17,
+    76000,
+    881790
+   ],
+   [
+    44,
+    18,
+    82000,
+    963790
+   ],
+   [
+    45,
+    18,
+    90000,
+    1053790
+   ],
+   [
+    46,
+    18,
+    98000,
+    1151790
+   ],
+   [
+    47,
+    19,
+    100000,
+    1251790
+   ],
+   [
+    48,
+    19,
+    110000,
+    1361790
+   ],
+   [
+    49,
+    19,
+    120000,
+    1481790
+   ],
+   [
+    50,
+    20,
+    130000,
+    1611790
+   ],
+   [
+    51,
+    20,
+    140000,
+    1751790
+   ],
+   [
+    52,
+    20,
+    150000,
+    1901790
+   ],
+   [
+    53,
+    20,
+    160000,
+    2061790
+   ],
+   [
+    54,
+    20,
+    170000,
+    2231790
+   ],
+   [
+    55,
+    21,
+    190000,
+    2421790
+   ],
+   [
+    56,
+    21,
+    210000,
+    2631790
+   ],
+   [
+    57,
+    21,
+    230000,
+    2861790
+   ],
+   [
+    58,
+    21,
+    250000,
+    3111790
+   ],
+   [
+    59,
+    21,
+    270000,
+    3381790
+   ],
+   [
+    60,
+    22,
+    300000,
+    3681790
+   ],
+   [
+    61,
+    22,
+    330000,
+    4011790
+   ],
+   [
+    62,
+    22,
+    360000,
+    4371790
+   ],
+   [
+    63,
+    22,
+    390000,
+    4761790
+   ],
+   [
+    64,
+    22,
+    420000,
+    5181790
+   ],
+   [
+    65,
+    23,
+    470000,
+    5651790
+   ],
+   [
+    66,
+    23,
+    520000,
+    6171790
+   ],
+   [
+    67,
+    23,
+    570000,
+    6741790
+   ],
+   [
+    68,
+    23,
+    620000,
+    7361790
+   ],
+   [
+    69,
+    23,
+    670000,
+    8031790
+   ],
+   [
+    70,
+    24,
+    770000,
+    8801790
+   ],
+   [
+    71,
+    24,
+    870000,
+    9671790
+   ],
+   [
+    72,
+    24,
+    970000,
+    10641790
+   ],
+   [
+    73,
+    24,
+    1000000,
+    11641790
+   ],
+   [
+    74,
+    24,
+    1100000,
+    12741790
+   ],
+   [
+    75,
+    25,
+    1300000,
+    14041790
+   ],
+   [
+    76,
+    25,
+    1500000,
+    15541790
+   ],
+   [
+    77,
+    25,
+    1700000,
+    17241790
+   ],
+   [
+    78,
+    25,
+    1900000,
+    19141790
+   ],
+   [
+    79,
+    25,
+    2100000,
+    21241790
+   ],
+   [
+    80,
+    25,
+    2400000,
+    23641790
+   ]
+  ],
+  "pagina": "https://policechief-wiki.com/pt-br/topics/hero-levels/"
+ },
+ "fragmentos_por_estrela": {
+  "titulo": "Fragmentos para estrelas",
+  "colunas": [
+   "Estrelas desejadas",
+   "Etapa 1",
+   "Etapa 2",
+   "Etapa 3",
+   "Etapa 4",
+   "Etapa 5",
+   "Etapa 6",
+   "Total desta estrela"
+  ],
+  "linhas": [
+   [
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    10
+   ],
+   [
+    2,
+    5,
+    5,
+    5,
+    5,
+    5,
+    15,
+    40
+   ],
+   [
+    3,
+    15,
+    15,
+    15,
+    15,
+    15,
+    40,
+    115
+   ],
+   [
+    4,
+    40,
+    40,
+    40,
+    40,
+    40,
+    100,
+    300
+   ],
+   [
+    5,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    600
+   ]
+  ],
+  "pagina": "https://policechief-wiki.com/pt-br/topics/fragments/"
+ },
+ "evolucao": [
+  {
+   "titulo": "Habilidades por raridade",
+   "colunas": [
+    "Qualidade",
+    "Habilidade de Patrulha",
+    "Habilidades de despacho",
+    "Total de habilidades",
+    "Nível máximo de habilidade"
+   ],
+   "linhas": [
+    [
+     "R",
+     2,
+     2,
+     4,
+     "Lv.5"
+    ],
+    [
+     "SR",
+     3,
+     2,
+     5,
+     "Lv.5"
+    ],
+    [
+     "SSR",
+     3,
+     3,
+     6,
+     "Lv.5"
+    ]
+   ],
+   "pagina": "https://policechief-wiki.com/pt-br/growth/"
+  },
+  {
+   "titulo": "Estrelas e etapas",
+   "colunas": [
+    "Etapas acumuladas",
+    "Estrelas completas",
+    "Progresso da estrela",
+    "Nível de talento"
+   ],
+   "linhas": [
+    [
+     0,
+     "0★",
+     "0/6",
+     "Desativado"
+    ],
+    [
+     1,
+     "0★",
+     "1/6",
+     "Desativado"
+    ],
+    [
+     2,
+     "0★",
+     "2/6",
+     "Desativado"
+    ],
+    [
+     3,
+     "0★",
+     "3/6",
+     "Desativado"
+    ],
+    [
+     4,
+     "0★",
+     "4/6",
+     "Desativado"
+    ],
+    [
+     5,
+     "0★",
+     "5/6",
+     "Desativado"
+    ],
+    [
+     6,
+     "1★",
+     "0/6",
+     "Lv.1"
+    ],
+    [
+     7,
+     "1★",
+     "1/6",
+     "Lv.1"
+    ],
+    [
+     8,
+     "1★",
+     "2/6",
+     "Lv.1"
+    ],
+    [
+     9,
+     "1★",
+     "3/6",
+     "Lv.1"
+    ],
+    [
+     10,
+     "1★",
+     "4/6",
+     "Lv.1"
+    ],
+    [
+     11,
+     "1★",
+     "5/6",
+     "Lv.1"
+    ],
+    [
+     12,
+     "2★",
+     "0/6",
+     "Lv.2"
+    ],
+    [
+     13,
+     "2★",
+     "1/6",
+     "Lv.2"
+    ],
+    [
+     14,
+     "2★",
+     "2/6",
+     "Lv.2"
+    ],
+    [
+     15,
+     "2★",
+     "3/6",
+     "Lv.2"
+    ],
+    [
+     16,
+     "2★",
+     "4/6",
+     "Lv.2"
+    ],
+    [
+     17,
+     "2★",
+     "5/6",
+     "Lv.2"
+    ],
+    [
+     18,
+     "3★",
+     "0/6",
+     "Lv.3"
+    ],
+    [
+     19,
+     "3★",
+     "1/6",
+     "Lv.3"
+    ],
+    [
+     20,
+     "3★",
+     "2/6",
+     "Lv.3"
+    ],
+    [
+     21,
+     "3★",
+     "3/6",
+     "Lv.3"
+    ],
+    [
+     22,
+     "3★",
+     "4/6",
+     "Lv.3"
+    ],
+    [
+     23,
+     "3★",
+     "5/6",
+     "Lv.3"
+    ],
+    [
+     24,
+     "4★",
+     "0/6",
+     "Lv.4"
+    ],
+    [
+     25,
+     "4★",
+     "1/6",
+     "Lv.4"
+    ],
+    [
+     26,
+     "4★",
+     "2/6",
+     "Lv.4"
+    ],
+    [
+     27,
+     "4★",
+     "3/6",
+     "Lv.4"
+    ],
+    [
+     28,
+     "4★",
+     "4/6",
+     "Lv.4"
+    ],
+    [
+     29,
+     "4★",
+     "5/6",
+     "Lv.4"
+    ],
+    [
+     30,
+     "5★",
+     "Estrelas Máx.",
+     "Lv.5"
+    ]
+   ],
+   "pagina": "https://policechief-wiki.com/pt-br/growth/"
+  },
+  {
+   "titulo": "Efeitos de níveis e estrelas",
+   "colunas": [
+    "Item",
+    "Nível Aumentou",
+    "Aumento de estrelas"
+   ],
+   "linhas": [
+    [
+     "Atributos de heróis e reforços",
+     "Afetado",
+     "Afetado"
+    ],
+    [
+     "Capacidade do esquadrão",
+     "Afetado",
+     "Não afetado"
+    ],
+    [
+     "Qtd. de Ajudantes",
+     "Afetado",
+     "Não afetado"
+    ],
+    [
+     "Requisitos de desbloqueio e melhoria",
+     null,
+     "Afetado"
+    ],
+    [
+     "Nível de talento",
+     null,
+     "Definido pelas estrelas completas"
+    ]
+   ],
+   "pagina": "https://policechief-wiki.com/pt-br/growth/"
+  }
+ ],
+ "equipamento": [
+  {
+   "titulo": "Requisitos de aprimoramento: Lv.0–100",
+   "colunas": [
+    "Nível",
+    "EXP deste nível"
+   ],
+   "linhas": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     10
+    ],
+    [
+     2,
+     15
+    ],
+    [
+     3,
+     20
+    ],
+    [
+     4,
+     25
+    ],
+    [
+     5,
+     30
+    ],
+    [
+     6,
+     35
+    ],
+    [
+     7,
+     40
+    ],
+    [
+     8,
+     45
+    ],
+    [
+     9,
+     50
+    ],
+    [
+     10,
+     55
+    ],
+    [
+     11,
+     60
+    ],
+    [
+     12,
+     65
+    ],
+    [
+     13,
+     70
+    ],
+    [
+     14,
+     75
+    ],
+    [
+     15,
+     80
+    ],
+    [
+     16,
+     85
+    ],
+    [
+     17,
+     90
+    ],
+    [
+     18,
+     95
+    ],
+    [
+     19,
+     100
+    ],
+    [
+     20,
+     105
+    ],
+    [
+     21,
+     110
+    ],
+    [
+     22,
+     115
+    ],
+    [
+     23,
+     120
+    ],
+    [
+     24,
+     125
+    ],
+    [
+     25,
+     130
+    ],
+    [
+     26,
+     135
+    ],
+    [
+     27,
+     140
+    ],
+    [
+     28,
+     145
+    ],
+    [
+     29,
+     150
+    ],
+    [
+     30,
+     160
+    ],
+    [
+     31,
+     170
+    ],
+    [
+     32,
+     180
+    ],
+    [
+     33,
+     190
+    ],
+    [
+     34,
+     200
+    ],
+    [
+     35,
+     210
+    ],
+    [
+     36,
+     220
+    ],
+    [
+     37,
+     230
+    ],
+    [
+     38,
+     240
+    ],
+    [
+     39,
+     250
+    ],
+    [
+     40,
+     270
+    ],
+    [
+     41,
+     290
+    ],
+    [
+     42,
+     310
+    ],
+    [
+     43,
+     330
+    ],
+    [
+     44,
+     350
+    ],
+    [
+     45,
+     370
+    ],
+    [
+     46,
+     390
+    ],
+    [
+     47,
+     410
+    ],
+    [
+     48,
+     430
+    ],
+    [
+     49,
+     450
+    ],
+    [
+     50,
+     470
+    ],
+    [
+     51,
+     490
+    ],
+    [
+     52,
+     510
+    ],
+    [
+     53,
+     530
+    ],
+    [
+     54,
+     550
+    ],
+    [
+     55,
+     570
+    ],
+    [
+     56,
+     590
+    ],
+    [
+     57,
+     610
+    ],
+    [
+     58,
+     630
+    ],
+    [
+     59,
+     650
+    ],
+    [
+     60,
+     680
+    ],
+    [
+     61,
+     710
+    ],
+    [
+     62,
+     740
+    ],
+    [
+     63,
+     770
+    ],
+    [
+     64,
+     800
+    ],
+    [
+     65,
+     830
+    ],
+    [
+     66,
+     860
+    ],
+    [
+     67,
+     890
+    ],
+    [
+     68,
+     920
+    ],
+    [
+     69,
+     950
+    ],
+    [
+     70,
+     990
+    ],
+    [
+     71,
+     1030
+    ],
+    [
+     72,
+     1070
+    ],
+    [
+     73,
+     1110
+    ],
+    [
+     74,
+     1150
+    ],
+    [
+     75,
+     1190
+    ],
+    [
+     76,
+     1230
+    ],
+    [
+     77,
+     1270
+    ],
+    [
+     78,
+     1310
+    ],
+    [
+     79,
+     1350
+    ],
+    [
+     80,
+     1400
+    ],
+    [
+     81,
+     1450
+    ],
+    [
+     82,
+     1500
+    ],
+    [
+     83,
+     1550
+    ],
+    [
+     84,
+     1600
+    ],
+    [
+     85,
+     1650
+    ],
+    [
+     86,
+     1700
+    ],
+    [
+     87,
+     1750
+    ],
+    [
+     88,
+     1800
+    ],
+    [
+     89,
+     1850
+    ],
+    [
+     90,
+     1900
+    ],
+    [
+     91,
+     1950
+    ],
+    [
+     92,
+     2000
+    ],
+    [
+     93,
+     2050
+    ],
+    [
+     94,
+     2100
+    ],
+    [
+     95,
+     2150
+    ],
+    [
+     96,
+     2200
+    ],
+    [
+     97,
+     2250
+    ],
+    [
+     98,
+     2300
+    ],
+    [
+     99,
+     2350
+    ],
+    [
+     100,
+     2400
+    ]
+   ],
+   "pagina": "https://policechief-wiki.com/pt-br/topics/hero-equipment/"
+  },
+  {
+   "titulo": "Evolução de Equipamento · Lv.101–200",
+   "colunas": [
+    "Nível total",
+    "EXP deste nível",
+    "Requisitos da forja especializada",
+    "Equipamento laranja consumido",
+    "Cristal Destemido"
+   ],
+   "linhas": [
+    [
+     101,
+     0,
+     10,
+     2,
+     0
+    ],
+    [
+     102,
+     2500,
+     null,
+     0,
+     0
+    ],
+    [
+     103,
+     2550,
+     null,
+     0,
+     0
+    ],
+    [
+     104,
+     2600,
+     null,
+     0,
+     0
+    ],
+    [
+     105,
+     2650,
+     null,
+     0,
+     0
+    ],
+    [
+     106,
+     2700,
+     null,
+     0,
+     0
+    ],
+    [
+     107,
+     2750,
+     null,
+     0,
+     0
+    ],
+    [
+     108,
+     2800,
+     null,
+     0,
+     0
+    ],
+    [
+     109,
+     2850,
+     null,
+     0,
+     0
+    ],
+    [
+     110,
+     2900,
+     null,
+     0,
+     0
+    ],
+    [
+     111,
+     2950,
+     null,
+     0,
+     0
+    ],
+    [
+     112,
+     3000,
+     null,
+     0,
+     0
+    ],
+    [
+     113,
+     3050,
+     null,
+     0,
+     0
+    ],
+    [
+     114,
+     3100,
+     null,
+     0,
+     0
+    ],
+    [
+     115,
+     3150,
+     null,
+     0,
+     0
+    ],
+    [
+     116,
+     3200,
+     null,
+     0,
+     0
+    ],
+    [
+     117,
+     3250,
+     null,
+     0,
+     0
+    ],
+    [
+     118,
+     3300,
+     null,
+     0,
+     0
+    ],
+    [
+     119,
+     3350,
+     null,
+     0,
+     0
+    ],
+    [
+     120,
+     0,
+     11,
+     3,
+     10
+    ],
+    [
+     121,
+     3450,
+     null,
+     0,
+     0
+    ],
+    [
+     122,
+     3500,
+     null,
+     0,
+     0
+    ],
+    [
+     123,
+     3550,
+     null,
+     0,
+     0
+    ],
+    [
+     124,
+     3600,
+     null,
+     0,
+     0
+    ],
+    [
+     125,
+     3650,
+     null,
+     0,
+     0
+    ],
+    [
+     126,
+     3700,
+     null,
+     0,
+     0
+    ],
+    [
+     127,
+     3750,
+     null,
+     0,
+     0
+    ],
+    [
+     128,
+     3800,
+     null,
+     0,
+     0
+    ],
+    [
+     129,
+     3850,
+     null,
+     0,
+     0
+    ],
+    [
+     130,
+     3900,
+     null,
+     0,
+     0
+    ],
+    [
+     131,
+     3950,
+     null,
+     0,
+     0
+    ],
+    [
+     132,
+     4000,
+     null,
+     0,
+     0
+    ],
+    [
+     133,
+     4050,
+     null,
+     0,
+     0
+    ],
+    [
+     134,
+     4100,
+     null,
+     0,
+     0
+    ],
+    [
+     135,
+     4150,
+     null,
+     0,
+     0
+    ],
+    [
+     136,
+     4200,
+     null,
+     0,
+     0
+    ],
+    [
+     137,
+     4250,
+     null,
+     0,
+     0
+    ],
+    [
+     138,
+     4300,
+     null,
+     0,
+     0
+    ],
+    [
+     139,
+     4350,
+     null,
+     0,
+     0
+    ],
+    [
+     140,
+     0,
+     12,
+     5,
+     20
+    ],
+    [
+     141,
+     4450,
+     null,
+     0,
+     0
+    ],
+    [
+     142,
+     4500,
+     null,
+     0,
+     0
+    ],
+    [
+     143,
+     4550,
+     null,
+     0,
+     0
+    ],
+    [
+     144,
+     4600,
+     null,
+     0,
+     0
+    ],
+    [
+     145,
+     4650,
+     null,
+     0,
+     0
+    ],
+    [
+     146,
+     4700,
+     null,
+     0,
+     0
+    ],
+    [
+     147,
+     4750,
+     null,
+     0,
+     0
+    ],
+    [
+     148,
+     4800,
+     null,
+     0,
+     0
+    ],
+    [
+     149,
+     4850,
+     null,
+     0,
+     0
+    ],
+    [
+     150,
+     4900,
+     null,
+     0,
+     0
+    ],
+    [
+     151,
+     4950,
+     null,
+     0,
+     0
+    ],
+    [
+     152,
+     5000,
+     null,
+     0,
+     0
+    ],
+    [
+     153,
+     5050,
+     null,
+     0,
+     0
+    ],
+    [
+     154,
+     5100,
+     null,
+     0,
+     0
+    ],
+    [
+     155,
+     5150,
+     null,
+     0,
+     0
+    ],
+    [
+     156,
+     5200,
+     null,
+     0,
+     0
+    ],
+    [
+     157,
+     5250,
+     null,
+     0,
+     0
+    ],
+    [
+     158,
+     5300,
+     null,
+     0,
+     0
+    ],
+    [
+     159,
+     5350,
+     null,
+     0,
+     0
+    ],
+    [
+     160,
+     0,
+     13,
+     5,
+     30
+    ],
+    [
+     161,
+     5500,
+     null,
+     0,
+     0
+    ],
+    [
+     162,
+     5600,
+     null,
+     0,
+     0
+    ],
+    [
+     163,
+     5700,
+     null,
+     0,
+     0
+    ],
+    [
+     164,
+     5800,
+     null,
+     0,
+     0
+    ],
+    [
+     165,
+     5900,
+     null,
+     0,
+     0
+    ],
+    [
+     166,
+     6000,
+     null,
+     0,
+     0
+    ],
+    [
+     167,
+     6100,
+     null,
+     0,
+     0
+    ],
+    [
+     168,
+     6200,
+     null,
+     0,
+     0
+    ],
+    [
+     169,
+     6300,
+     null,
+     0,
+     0
+    ],
+    [
+     170,
+     6400,
+     null,
+     0,
+     0
+    ],
+    [
+     171,
+     6500,
+     null,
+     0,
+     0
+    ],
+    [
+     172,
+     6600,
+     null,
+     0,
+     0
+    ],
+    [
+     173,
+     6700,
+     null,
+     0,
+     0
+    ],
+    [
+     174,
+     6800,
+     null,
+     0,
+     0
+    ],
+    [
+     175,
+     6900,
+     null,
+     0,
+     0
+    ],
+    [
+     176,
+     7000,
+     null,
+     0,
+     0
+    ],
+    [
+     177,
+     7100,
+     null,
+     0,
+     0
+    ],
+    [
+     178,
+     7200,
+     null,
+     0,
+     0
+    ],
+    [
+     179,
+     7300,
+     null,
+     0,
+     0
+    ],
+    [
+     180,
+     0,
+     14,
+     10,
+     40
+    ],
+    [
+     181,
+     7500,
+     null,
+     0,
+     0
+    ],
+    [
+     182,
+     7600,
+     null,
+     0,
+     0
+    ],
+    [
+     183,
+     7700,
+     null,
+     0,
+     0
+    ],
+    [
+     184,
+     7800,
+     null,
+     0,
+     0
+    ],
+    [
+     185,
+     7900,
+     null,
+     0,
+     0
+    ],
+    [
+     186,
+     8000,
+     null,
+     0,
+     0
+    ],
+    [
+     187,
+     8100,
+     null,
+     0,
+     0
+    ],
+    [
+     188,
+     8200,
+     null,
+     0,
+     0
+    ],
+    [
+     189,
+     8300,
+     null,
+     0,
+     0
+    ],
+    [
+     190,
+     8400,
+     null,
+     0,
+     0
+    ],
+    [
+     191,
+     8500,
+     null,
+     0,
+     0
+    ],
+    [
+     192,
+     8600,
+     null,
+     0,
+     0
+    ],
+    [
+     193,
+     8700,
+     null,
+     0,
+     0
+    ],
+    [
+     194,
+     8800,
+     null,
+     0,
+     0
+    ],
+    [
+     195,
+     8900,
+     null,
+     0,
+     0
+    ],
+    [
+     196,
+     9000,
+     null,
+     0,
+     0
+    ],
+    [
+     197,
+     9100,
+     null,
+     0,
+     0
+    ],
+    [
+     198,
+     9200,
+     null,
+     0,
+     0
+    ],
+    [
+     199,
+     9300,
+     null,
+     0,
+     0
+    ],
+    [
+     200,
+     0,
+     15,
+     10,
+     50
+    ]
+   ],
+   "pagina": "https://policechief-wiki.com/pt-br/topics/hero-equipment/"
+  },
+  {
+   "titulo": "Forja Especializada: Lv.1–20",
+   "colunas": [
+    "Nível desejado",
+    "Aço Temperado",
+    "Equipamento laranja"
+   ],
+   "linhas": [
+    [
+     1,
+     10,
+     0
+    ],
+    [
+     2,
+     20,
+     0
+    ],
+    [
+     3,
+     30,
+     0
+    ],
+    [
+     4,
+     40,
+     0
+    ],
+    [
+     5,
+     50,
+     0
+    ],
+    [
+     6,
+     60,
+     0
+    ],
+    [
+     7,
+     70,
+     0
+    ],
+    [
+     8,
+     80,
+     0
+    ],
+    [
+     9,
+     90,
+     0
+    ],
+    [
+     10,
+     100,
+     0
+    ],
+    [
+     11,
+     110,
+     1
+    ],
+    [
+     12,
+     120,
+     2
+    ],
+    [
+     13,
+     130,
+     3
+    ],
+    [
+     14,
+     140,
+     4
+    ],
+    [
+     15,
+     150,
+     5
+    ],
+    [
+     16,
+     160,
+     6
+    ],
+    [
+     17,
+     170,
+     7
+    ],
+    [
+     18,
+     180,
+     8
+    ],
+    [
+     19,
+     190,
+     9
+    ],
+    [
+     20,
+     200,
+     10
+    ]
+   ],
+   "pagina": "https://policechief-wiki.com/pt-br/topics/hero-equipment/"
+  }
+ ],
+ "catalogo": {
+  "brooke": {
+   "nome": "Justiceira Brooke",
+   "imagem": "https://policechief-wiki.com/assets/library/heroes/hero_list_50010.png",
+   "pagina": "https://policechief-wiki.com/pt-br/heroes/brooke/",
+   "habilidades": [
+    {
+     "titulo": "Habilidade de Patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Detonador Explosivo",
+       "Brooke lança um detonador e o explode com estilo. Causa ATQ x160%224% de Dano em área e atordoa inimigos por 1s.Valores completos Lv.1–5Lv.1160%Lv.2176%Lv.3192%Lv.4208%Lv.5224%"
+      ],
+      [
+       "Escopeta de Cano Duplo",
+       "Abaixa-se para disparar um tiro potente de escopeta. Causando ATQ x150%210% de dano ao alvo.Valores completos Lv.1–5Lv.1150%Lv.2165%Lv.3180%Lv.4195%Lv.5210%"
+      ],
+      [
+       "Cano Ardente",
+       "Ao receber Dano Brooke tem 10% de chance de aumentar Ataque em 4%12% por 3 segundos (acumula até 5 vezes).Valores completos Lv.1–5Lv.14%Lv.26%Lv.38%Lv.410%Lv.512%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Habilidades de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Espírito Inabalável",
+       "Brooke tem 8%40% de chance de reduzir em 50% o Dano recebido por nossos Policiais.Valores completos Lv.1–5Lv.18%Lv.216%Lv.324%Lv.432%Lv.540%"
+      ],
+      [
+       "Coração de Duelista",
+       "O Coração de Duelista de Brooke inspira toda a equipe aumentando o Ataque de todos os nossos Policiais em 5%25%.Valores completos Lv.1–5Lv.15%Lv.210%Lv.315%Lv.420%Lv.525%"
+      ],
+      [
+       "Tiro Certeiro",
+       "Brooke nunca erra o alvo aumentando a Letalidade de todos os nossos Policiais em 5%25%.Valores completos Lv.1–5Lv.15%Lv.210%Lv.315%Lv.420%Lv.525%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Habilidade de talento",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Dia do Julgamento",
+       "Inspira um moral elevado em todo o exército. Independentemente de Brooke estar em Despacho ou não o Ataque e a Defesa da sua Equipe aumentam em 2%10%Valores completos Lv.1–5Lv.12%Lv.24%Lv.36%Lv.48%Lv.510%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Atributos do equipamento exclusivo",
+     "colunas": [
+      "Atributos do Equipamento",
+      "Na ativação",
+      "+10"
+     ],
+     "linhas": [
+      [
+       "Ataque do herói",
+       50,
+       379
+      ],
+      [
+       "Defesa do herói",
+       66,
+       495
+      ],
+      [
+       "PV",
+       990,
+       7425
+      ],
+      [
+       "Ataque do Suporte",
+       16,
+       126
+      ],
+      [
+       "Defesa do Suporte",
+       22,
+       165
+      ],
+      [
+       "PV do Suporte",
+       330,
+       2475
+      ],
+      [
+       "Guarda · Vida",
+       "5.5%",
+       "55%"
+      ],
+      [
+       "Guarda · Letalidade",
+       "5.5%",
+       "55%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Equipamento exclusivo · Habilidade de patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Pólvora Potente",
+       "Brooke usa pólvora de alta pureza aumentando o Dano causado em 10%30%.Valores completos Lv.1–5Lv.110%Lv.215%Lv.320%Lv.425%Lv.530%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Equipamento exclusivo · Habilidade de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Lei da Selva",
+       "Brooke conhece bem as leis de sobrevivência do Interior aumentando a Letalidade da Equipe ao Mobilizar em 5%15%.Valores completos Lv.1–5Lv.15%Lv.27.5%Lv.310%Lv.412.5%Lv.515%Este é um efeito de esquadrão separado dos atributos fixos do equipamento exclusivo."
+      ]
+     ]
+    },
+    {
+     "titulo": "Equipamento exclusivo · peças por etapa",
+     "colunas": [
+      "Etapa de referência",
+      "Peças desta etapa",
+      "Total com ativação"
+     ],
+     "linhas": [
+      [
+       "Ativar",
+       5,
+       5
+      ],
+      [
+       "Lv.1→2",
+       10,
+       15
+      ],
+      [
+       "Lv.2→3",
+       15,
+       30
+      ],
+      [
+       "Lv.3→4",
+       20,
+       50
+      ],
+      [
+       "Lv.4→5",
+       25,
+       75
+      ],
+      [
+       "Lv.5→6",
+       30,
+       105
+      ],
+      [
+       "Lv.6→7",
+       35,
+       140
+      ],
+      [
+       "Lv.7→8",
+       40,
+       180
+      ],
+      [
+       "Lv.8→9",
+       45,
+       225
+      ],
+      [
+       "Lv.9→10",
+       50,
+       275
+      ]
+     ]
+    }
+   ]
+  },
+  "andre": {
+   "nome": "Titã Andre",
+   "imagem": "https://policechief-wiki.com/assets/library/heroes/hero_list_50011.png",
+   "pagina": "https://policechief-wiki.com/pt-br/heroes/andre/",
+   "habilidades": [
+    {
+     "titulo": "Habilidade de Patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Golpe Triplo",
+       "Lança os inimigos em uma determinada área e desfere três golpes cada um causando Dano equivalente a 160%224% do Ataque.Valores completos Lv.1–5Lv.1160%Lv.2176%Lv.3192%Lv.4208%Lv.5224%"
+      ],
+      [
+       "Força Bruta",
+       "Cada Ataque básico possui alta Penetração causando Dano de 15%23% a inimigos em uma área retangular à frente.Valores completos Lv.1–5Lv.115%Lv.217%Lv.319%Lv.421%Lv.523%"
+      ],
+      [
+       "Vantagem Esmagadora",
+       "O orgulhoso Andre sempre consegue ser mais valente quando está em vantagem. Quando a Vida estiver acima de 50% o Ataque aumenta em 16%48%.Valores completos Lv.1–5Lv.116%Lv.224%Lv.332%Lv.440%Lv.548%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Habilidades de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Grito de Guerra",
+       "Andre ergue o punho e grita antes da batalha aumentando a Letalidade de todos os nossos Policiais em 5%25%.Valores completos Lv.1–5Lv.15%Lv.210%Lv.315%Lv.420%Lv.525%"
+      ],
+      [
+       "Instrução Tática",
+       "Ensina técnicas de ataque aumentando o Ataque de todos os nossos Policiais em 5%25%.Valores completos Lv.1–5Lv.15%Lv.210%Lv.315%Lv.420%Lv.525%"
+      ],
+      [
+       "Golpe Poderoso",
+       "Andre costuma encontrar os pontos fracos dos inimigos e desferir um Golpe Poderoso com 8%40% de chance de aumentar em 50% o Dano dos nossos Policiais.Valores completos Lv.1–5Lv.18%Lv.216%Lv.324%Lv.432%Lv.540%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Habilidade de talento",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Líder Nato",
+       "Inspira todo o exército com seu carisma de liderança. Independentemente de Andre estar em Despacho ou não a Letalidade e a Vida da sua Equipe aumentam em 3%15%Valores completos Lv.1–5Lv.13%Lv.26%Lv.39%Lv.412%Lv.515%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Atributos do equipamento exclusivo",
+     "colunas": [
+      "Atributos do Equipamento",
+      "Na ativação",
+      "+10"
+     ],
+     "linhas": [
+      [
+       "Ataque do herói",
+       57,
+       431
+      ],
+      [
+       "Defesa do herói",
+       75,
+       562
+      ],
+      [
+       "PV",
+       1125,
+       8437
+      ],
+      [
+       "Ataque do Suporte",
+       18,
+       143
+      ],
+      [
+       "Defesa do Suporte",
+       25,
+       187
+      ],
+      [
+       "PV do Suporte",
+       375,
+       2812
+      ],
+      [
+       "Guarda · Vida",
+       "6.25%",
+       "62.5%"
+      ],
+      [
+       "Guarda · Letalidade",
+       "6.25%",
+       "62.5%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Equipamento exclusivo · Habilidade de patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Corpo de Aço",
+       "Uma excelente condição física aliada ao uso de Liga Metálica em seu Equipamento reduz o Dano recebido em 10%30%.Valores completos Lv.1–5Lv.110%Lv.215%Lv.320%Lv.425%Lv.530%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Equipamento exclusivo · Habilidade de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Pronto pra Luta",
+       "Os Policiais de Andre nunca temem enfrentar o inimigo; o Ataque dos Policiais ao Mobilizar aumenta em 5%15%.Valores completos Lv.1–5Lv.15%Lv.27.5%Lv.310%Lv.412.5%Lv.515%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Equipamento exclusivo · peças por etapa",
+     "colunas": [
+      "Etapa de referência",
+      "Peças desta etapa",
+      "Total com ativação"
+     ],
+     "linhas": [
+      [
+       "Ativar",
+       5,
+       5
+      ],
+      [
+       "Lv.1→2",
+       10,
+       15
+      ],
+      [
+       "Lv.2→3",
+       15,
+       30
+      ],
+      [
+       "Lv.3→4",
+       20,
+       50
+      ],
+      [
+       "Lv.4→5",
+       25,
+       75
+      ],
+      [
+       "Lv.5→6",
+       30,
+       105
+      ],
+      [
+       "Lv.6→7",
+       35,
+       140
+      ],
+      [
+       "Lv.7→8",
+       40,
+       180
+      ],
+      [
+       "Lv.8→9",
+       45,
+       225
+      ],
+      [
+       "Lv.9→10",
+       50,
+       275
+      ]
+     ]
+    }
+   ]
+  },
+  "scarlett": {
+   "nome": "Dupla Pistola Scarlett",
+   "imagem": "https://policechief-wiki.com/assets/library/heroes/hero_list_50012.png",
+   "pagina": "https://policechief-wiki.com/pt-br/heroes/scarlett/",
+   "habilidades": [
+    {
+     "titulo": "Habilidade de Patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Momento Letal",
+       "Salta no ar para desferir um golpe fatal causando 180%252% de Dano aos alvos em uma área circular e causando Atordoamento por 15 segundo.Valores completos Lv.1–5Lv.1180%Lv.2198%Lv.3216%Lv.4234%Lv.5252%"
+      ],
+      [
+       "Investida Lateral",
+       "Dispara uma bala de prata lateralmente. Causa ATQ x150%210% de dano ao alvoValores completos Lv.1–5Lv.1150%Lv.2165%Lv.3180%Lv.4195%Lv.5210%"
+      ],
+      [
+       "Espírito Resiliente",
+       "A adversidade desperta o potencial infinito de Scarlett. Quando a Vida estiver abaixo de 50% a Velocidade de Ataque aumenta em 20%60%.Valores completos Lv.1–5Lv.120%Lv.230%Lv.340%Lv.450%Lv.560%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Habilidades de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Véu Fantasma",
+       "O rastro de Scarlett é imprevisível com 8%40% de chance de reduzir em 50% o Dano recebido por todos os nossos Policiais.Valores completos Lv.1–5Lv.18%Lv.216%Lv.324%Lv.432%Lv.540%"
+      ],
+      [
+       "Ataque Surpresa",
+       "Scarlett lidera a Equipe em um Ataque veloz fazendo com que toda a nossa Equipe tenha 50% de chance de causar 10%50% de Dano extra ao realizar um Ataque.Valores completos Lv.1–5Lv.110%Lv.220%Lv.330%Lv.440%Lv.550%"
+      ],
+      [
+       "Espírito de Luta",
+       "A Letalidade de todos os nossos Policiais aumenta em 5%25%.Valores completos Lv.1–5Lv.15%Lv.210%Lv.315%Lv.420%Lv.525%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Atributos do equipamento exclusivo",
+     "colunas": [
+      "Atributos do Equipamento",
+      "+1",
+      "+10"
+     ],
+     "linhas": [
+      [
+       "Ataque do herói",
+       60,
+       450
+      ],
+      [
+       "Defesa do herói",
+       60,
+       450
+      ],
+      [
+       "PV",
+       600,
+       4500
+      ],
+      [
+       "Ataque do Suporte",
+       20,
+       150
+      ],
+      [
+       "Defesa do Suporte",
+       20,
+       150
+      ],
+      [
+       "PV do Suporte",
+       200,
+       1500
+      ],
+      [
+       "Motociclista · Vida",
+       "5.0%",
+       "50.0%"
+      ],
+      [
+       "Motociclista · Letalidade",
+       "5.0%",
+       "50.0%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Equipamento exclusivo · Habilidade de patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Arma Melhorada",
+       "Melhora as armas de fogo aumentando o Dano causado em 10%30%.Valores completos Lv.1–5Lv.110%Lv.215%Lv.320%Lv.425%Lv.530%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Equipamento exclusivo · Habilidade de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Defesa Ofensiva",
+       "Para Scarlett atacar é a melhor defesa. Aumenta a Letalidade do Policial de guarda na cidade em 5%15%.Valores completos Lv.1–5Lv.15%Lv.27.5%Lv.310%Lv.412.5%Lv.515%Este é um efeito de esquadrão separado dos atributos fixos do equipamento exclusivo."
+      ]
+     ]
+    },
+    {
+     "titulo": "Equipamento exclusivo · peças por etapa",
+     "colunas": [
+      "Etapa de referência",
+      "Peças desta etapa",
+      "Total com ativação"
+     ],
+     "linhas": [
+      [
+       "Ativar",
+       5,
+       5
+      ],
+      [
+       "Lv.1→2",
+       10,
+       15
+      ],
+      [
+       "Lv.2→3",
+       15,
+       30
+      ],
+      [
+       "Lv.3→4",
+       20,
+       50
+      ],
+      [
+       "Lv.4→5",
+       25,
+       75
+      ],
+      [
+       "Lv.5→6",
+       30,
+       105
+      ],
+      [
+       "Lv.6→7",
+       35,
+       140
+      ],
+      [
+       "Lv.7→8",
+       40,
+       180
+      ],
+      [
+       "Lv.8→9",
+       45,
+       225
+      ],
+      [
+       "Lv.9→10",
+       50,
+       275
+      ]
+     ]
+    }
+   ]
+  },
+  "tony": {
+   "nome": "Tec Tony",
+   "imagem": "https://policechief-wiki.com/assets/library/heroes/hero_list_50013.png",
+   "pagina": "https://policechief-wiki.com/pt-br/heroes/tony/",
+   "habilidades": [
+    {
+     "titulo": "Habilidade de Patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Fogo Cruzado",
+       "Controla um drone para realizar fogo cruzado no alvo causando 55%75% de Dano de Ataque a cada vez e atordoando o alvo por 2 segundos.Valores completos Lv.1–5Lv.155%Lv.260%Lv.365%Lv.470%Lv.575%"
+      ],
+      [
+       "Modo Defensivo",
+       "Quando a Vida estiver abaixo de 50% o drone entra em Modo Defensivo aumentando a própria Defesa em 50%150%.Valores completos Lv.1–5Lv.150%Lv.275%Lv.3100%Lv.4125%Lv.5150%"
+      ],
+      [
+       "Modo Turbo",
+       "Controla o drone para entrar no Modo Turbo aumentando a Velocidade de Ataque em 10%30%.Valores completos Lv.1–5Lv.110%Lv.215%Lv.320%Lv.425%Lv.530%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Habilidades de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Defesa Impenetrável",
+       "A linha de defesa construída por Tony é sólida e confiável aumentando a Defesa de todos os aliados em 2%10% e a Vida em 2%10%.Valores completos Lv.1–5Lv.12%Lv.24%Lv.36%Lv.48%Lv.510%"
+      ],
+      [
+       "Arquitetura",
+       "Tony pode controlar o fluxo de construção de forma racional reduzindo os Recursos básicos consumidos pela Construção em 3%15% (Munição Dinheiro Energia Gasolina) e aumentando a velocidade para Melhorar a Construção em 3%15%.Valores completos Lv.1–5Lv.13%Lv.26%Lv.39%Lv.412%Lv.515%"
+      ],
+      [
+       "Especialista em Posição",
+       "Tony ajustou antecipadamente os drones para a formação de guerra de posição aumentando a Letalidade de todos os nossos Policiais em 5%25%Valores completos Lv.1–5Lv.15%Lv.210%Lv.315%Lv.420%Lv.525%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Atributos do equipamento exclusivo",
+     "colunas": [
+      "Atributos do Equipamento",
+      "Na ativação",
+      "+10"
+     ],
+     "linhas": [
+      [
+       "Ataque do herói",
+       72,
+       546
+      ],
+      [
+       "Defesa do herói",
+       60,
+       450
+      ],
+      [
+       "PV",
+       450,
+       3375
+      ],
+      [
+       "Ataque do Suporte",
+       24,
+       182
+      ],
+      [
+       "Defesa do Suporte",
+       20,
+       150
+      ],
+      [
+       "PV do Suporte",
+       150,
+       1125
+      ],
+      [
+       "Atirador · Vida",
+       "5.0%",
+       "50.0%"
+      ],
+      [
+       "Atirador · Letalidade",
+       "5.0%",
+       "50.0%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Equipamento exclusivo · Habilidade de patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Modo Combate",
+       "O drone entra no Modo Combate aumentando o Ataque em 8%24%.Valores completos Lv.1–5Lv.18%Lv.212%Lv.316%Lv.420%Lv.524%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Equipamento exclusivo · Habilidade de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Estratégia Precisa",
+       "Tony utiliza drones para planejar o layout defensivo com antecedência aumentando o Ataque da Equipe de Defesa em 5%15%Valores completos Lv.1–5Lv.15%Lv.27.5%Lv.310%Lv.412.5%Lv.515%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Equipamento exclusivo · peças por etapa",
+     "colunas": [
+      "Etapa de referência",
+      "Peças desta etapa",
+      "Total com ativação"
+     ],
+     "linhas": [
+      [
+       "Ativar",
+       5,
+       5
+      ],
+      [
+       "Lv.1→2",
+       10,
+       15
+      ],
+      [
+       "Lv.2→3",
+       15,
+       30
+      ],
+      [
+       "Lv.3→4",
+       20,
+       50
+      ],
+      [
+       "Lv.4→5",
+       25,
+       75
+      ],
+      [
+       "Lv.5→6",
+       30,
+       105
+      ],
+      [
+       "Lv.6→7",
+       35,
+       140
+      ],
+      [
+       "Lv.7→8",
+       40,
+       180
+      ],
+      [
+       "Lv.8→9",
+       45,
+       225
+      ],
+      [
+       "Lv.9→10",
+       50,
+       275
+      ]
+     ]
+    }
+   ]
+  },
+  "samuel": {
+   "nome": "Coração de Fogo · Samuel",
+   "imagem": "https://policechief-wiki.com/assets/library/heroes/hero_list_50014.png",
+   "pagina": "https://policechief-wiki.com/pt-br/heroes/samuel/",
+   "habilidades": [
+    {
+     "titulo": "Habilidade de Patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Canhão Hidráulico",
+       "Dispara um jato de água de alta pressão para esmagar os inimigos causando Dano equivalente a 60%84% do Ataque a cada 05 segundo e aumentando o Dano recebido pelo alvo em 10%30% por 2 segundos.Valores completos Lv.1–5Lv.1Multiplicador de Ataque 60% / Aumento de dano recebido 10%Lv.2Multiplicador de Ataque 66% / Aumento de dano recebido 15%Lv.3Multiplicador de Ataque 72% / Aumento de dano recebido 20%Lv.4Multiplicador de Ataque 78% / Aumento de dano recebido 25%Lv.5Multiplicador de Ataque 84% / Aumento de dano recebido 30%"
+      ],
+      [
+       "Estímulo de Combate",
+       "O fogo despertou uma determinação infinita. Quando a Vida estiver abaixo de 50% recupera imediatamente 20%40% da Vida Máxima. Este efeito só pode ser ativado 1 vez por batalha.Valores completos Lv.1–5Lv.120%Lv.225%Lv.330%Lv.435%Lv.540%"
+      ],
+      [
+       "Coração de Fogo",
+       "Coração de Fogo despertou o espírito de luta dos aliados aumentando a velocidade de Ataque de todos os nossos Heróis em 3%7%.Valores completos Lv.1–5Lv.13%Lv.24%Lv.35%Lv.46%Lv.57%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Habilidades de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Avanço Hidráulico",
+       "O Dano causado pelos Guardas sob o comando do Herói Bombeiro aumenta em 20%100%.Valores completos Lv.1–5Lv.120%Lv.240%Lv.360%Lv.480%Lv.5100%"
+      ],
+      [
+       "Tempestade de Resgate",
+       "O jato de água dissipou as chamas trazendo a paixão da batalha. O Ataque de toda a nossa Equipe aumenta em 5%25%.Valores completos Lv.1–5Lv.15%Lv.210%Lv.315%Lv.420%Lv.525%"
+      ],
+      [
+       "Arma de Água Perfurante",
+       "A pistola de água apagará todo o perigo! A Letalidade de toda a nossa Equipe aumenta em 5%25%.Valores completos Lv.1–5Lv.15%Lv.210%Lv.315%Lv.420%Lv.525%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Equipamento exclusivo · Habilidade de patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Moral Inabalável",
+       "O Estímulo de Combate é o combustível que acende a vontade de lutar. Após ativar o efeito \"Estímulo de Combate\" o Ataque aumenta em 8%24% até o fim da batalha.Valores completos Lv.1–5Lv.18%Lv.212%Lv.316%Lv.420%Lv.524%Valores de habilidades Lv.1–5 não do equipamento exclusivo Lv.1–10."
+      ]
+     ]
+    },
+    {
+     "titulo": "Equipamento exclusivo · Habilidade de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Torrente de Supressão",
+       "Melhoria nos canhões de água de alta pressão usados na defesa aumentando o Ataque da Equipe de Defesa em 5%15%.Valores completos Lv.1–5Lv.15%Lv.27.5%Lv.310%Lv.412.5%Lv.515%Valores de habilidades Lv.1–5 não do equipamento exclusivo Lv.1–10."
+      ]
+     ]
+    },
+    {
+     "titulo": "Equipamento exclusivo · peças por etapa",
+     "colunas": [
+      "Etapa de referência",
+      "Peças desta etapa",
+      "Total com ativação"
+     ],
+     "linhas": [
+      [
+       "Ativar",
+       5,
+       5
+      ],
+      [
+       "Lv.1→2",
+       10,
+       15
+      ],
+      [
+       "Lv.2→3",
+       15,
+       30
+      ],
+      [
+       "Lv.3→4",
+       20,
+       50
+      ],
+      [
+       "Lv.4→5",
+       25,
+       75
+      ],
+      [
+       "Lv.5→6",
+       30,
+       105
+      ],
+      [
+       "Lv.6→7",
+       35,
+       140
+      ],
+      [
+       "Lv.7→8",
+       40,
+       180
+      ],
+      [
+       "Lv.8→9",
+       45,
+       225
+      ],
+      [
+       "Lv.9→10",
+       50,
+       275
+      ]
+     ]
+    }
+   ]
+  },
+  "pamela": {
+   "nome": "Paramédica · Pamela",
+   "imagem": "https://policechief-wiki.com/assets/library/heroes/hero_list_50015.png",
+   "pagina": "https://policechief-wiki.com/pt-br/heroes/pamela/",
+   "habilidades": [
+    {
+     "titulo": "Habilidade de Patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Primeiros Socorros",
+       "Com sua técnica médica refinada restaura imediatamente a Vida de todos os Heróis aliados em um valor equivalente a 200%280% do seu Ataque.Valores completos Lv.1–5Lv.1200%Lv.2220%Lv.3240%Lv.4260%Lv.5280%O site de guias informa recarga de 10 segundos."
+      ],
+      [
+       "Mãos Curativas",
+       "Arremessa uma poção de cura restaurando a Vida do Herói aliado com a menor porcentagem de Vida em um valor equivalente a 100%140% do seu Ataque.Valores completos Lv.1–5Lv.1100%Lv.2110%Lv.3120%Lv.4130%Lv.5140%O site de guias informa recarga de 5 segundos."
+      ],
+      [
+       "Agente Paralisante",
+       "Arremessa um Agente Paralisante. Causa ATQ x140%196%de dano a um único inimigo e impede o alvo de agir por 1 segundo.Valores completos Lv.1–5Lv.1140%Lv.2154%Lv.3168%Lv.4182%Lv.5196%O site de guias informa recarga de 8 segundos."
+      ]
+     ]
+    },
+    {
+     "titulo": "Habilidades de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Segredo da Vitalidade",
+       "O atendimento médico profissional fortalece os companheiros aumentando o Ataque de toda a Equipe em 3%15% e a Defesa em 2%10%.Valores completos Lv.1–5Lv.1Ataque 3% / Defesa 2%Lv.2Ataque 6% / Defesa 4%Lv.3Ataque 9% / Defesa 6%Lv.4Ataque 12% / Defesa 8%Lv.5Ataque 15% / Defesa 10%"
+      ],
+      [
+       "Estimulante",
+       "A poção secreta preparada fortalece as funções corporais fazendo com que toda a Equipe tenha 25% de chance de causar 120%200% de Dano ao realizar um Ataque.Valores completos Lv.1–5Lv.1120%Lv.2140%Lv.3160%Lv.4180%Lv.5200%A versão japonesa diz “120% de dano”; a combinação com ataques básicos não foi confirmada."
+      ],
+      [
+       "Energético",
+       "O elixir secreto preparado aumenta o foco em combate com 40% de chance de reduzir o Dano recebido por toda a nossa Equipe em 10%50%.Valores completos Lv.1–5Lv.110%Lv.220%Lv.330%Lv.440%Lv.550%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Equipamento exclusivo · Habilidade de patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Extração de Essência",
+       "Refinar os reagentes para fortalecer o efeito curativo aumenta em 30%70% o efeito da Habilidade de recuperação de Vida.Valores completos Lv.1–5Lv.130%Lv.240%Lv.350%Lv.460%Lv.570%O alcance do bônus de cura não foi confirmado; pode não afetar todas as curas da equipe. Valores de habilidades Lv.1–5 não do equipamento exclusivo Lv.1–10."
+      ]
+     ]
+    },
+    {
+     "titulo": "Equipamento exclusivo · Habilidade de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Treino de Primeiros Socorros",
+       "Ensina técnicas simples de primeiros socorros e enfermagem a todos aumentando a Vida da Equipe de Defesa em 3%15%.Valores completos Lv.1–5Lv.13%Lv.26%Lv.39%Lv.412%Lv.515%Valores de habilidades Lv.1–5 não do equipamento exclusivo Lv.1–10."
+      ]
+     ]
+    },
+    {
+     "titulo": "Equipamento exclusivo · peças por etapa",
+     "colunas": [
+      "Etapa de referência",
+      "Peças desta etapa",
+      "Total com ativação"
+     ],
+     "linhas": [
+      [
+       "Ativar",
+       5,
+       5
+      ],
+      [
+       "Lv.1→2",
+       10,
+       15
+      ],
+      [
+       "Lv.2→3",
+       15,
+       30
+      ],
+      [
+       "Lv.3→4",
+       20,
+       50
+      ],
+      [
+       "Lv.4→5",
+       25,
+       75
+      ],
+      [
+       "Lv.5→6",
+       30,
+       105
+      ],
+      [
+       "Lv.6→7",
+       35,
+       140
+      ],
+      [
+       "Lv.7→8",
+       40,
+       180
+      ],
+      [
+       "Lv.8→9",
+       45,
+       225
+      ],
+      [
+       "Lv.9→10",
+       50,
+       275
+      ]
+     ]
+    }
+   ]
+  },
+  "franklin": {
+   "nome": "Furioso Franklin",
+   "imagem": "https://policechief-wiki.com/assets/library/heroes/hero_list_50016.png",
+   "pagina": "https://policechief-wiki.com/pt-br/heroes/franklin/",
+   "habilidades": [
+    {
+     "titulo": "Habilidade de Patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Fogo de Supressão",
+       "Dispara para o alto fazendo chover balas que causam 200%280% de Dano de área de Ataque e fazem o alvo inimigo Atordoar por 15s.Valores completos Lv.1–5Lv.1200%Lv.2220%Lv.3240%Lv.4260%Lv.5280%O site de guias informa recarga de 10 segundos."
+      ],
+      [
+       "Fogo Massivo",
+       "Dispara um poder de fogo avassalador contra o alvo. Causa ATQ x50%70% de dano em área.Valores completos Lv.1–5Lv.150%Lv.255%Lv.360%Lv.465%Lv.570%O site de guias informa recarga de 5 segundos."
+      ],
+      [
+       "Granada de Atordoamento",
+       "A cada 85 ataques básicos o próximo Ataque disparará uma ogiva pesada fazendo o alvo Atordoar por 0.20.5 segundos.Valores completos Lv.1–5Lv.1Ataques básicos 8 vezes / Atordoamento 0.2 sLv.2Ataques básicos 7 vezes / Atordoamento 0.2 sLv.3Ataques básicos 7 vezes / Atordoamento 0.4 sLv.4Ataques básicos 6 vezes / Atordoamento 0.4 sLv.5Ataques básicos 5 vezes / Atordoamento 0.5 sAtiva no próximo ataque após a quantidade exigida de ataques básicos."
+      ]
+     ]
+    },
+    {
+     "titulo": "Habilidades de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Chuva de Balas",
+       "O fogo de cobertura total da Gatling é intimidador com 40% de chance de aumentar a Letalidade de toda a nossa Equipe em 10%50%.Valores completos Lv.1–5Lv.110%Lv.220%Lv.330%Lv.440%Lv.550%"
+      ],
+      [
+       "Comando Tático",
+       "Usa a experiência de veterano para comandar a Equipe concedendo a todas as nossas Equipes 20% de chance de reduzir o Dano do inimigo em 10%50% ao realizar um Ataque por 2 rodadas.Valores completos Lv.1–5Lv.110%Lv.220%Lv.330%Lv.440%Lv.550%"
+      ],
+      [
+       "Regra de Ferro",
+       "Nossa Equipe tem 50% de chance de aumentar este Dano em 10%50% ao realizar um Ataque.Valores completos Lv.1–5Lv.110%Lv.220%Lv.330%Lv.440%Lv.550%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Equipamento exclusivo · Habilidade de patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Apoio de Defesa",
+       "Cada ataque básico restaura a Vida do Herói aliado com a menor Vida em um valor equivalente a 5%15% do Ataque de Franklin.Valores completos Lv.1–5Lv.15%Lv.27.5%Lv.310%Lv.412.5%Lv.515%A fonte diz “aliado com menos Vida”; não está confirmado se usa a porcentagem de Vida. Valores de habilidades Lv.1–5 não do equipamento exclusivo Lv.1–10."
+      ]
+     ]
+    },
+    {
+     "titulo": "Equipamento exclusivo · Habilidade de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Calibração Precisa",
+       "Realiza uma melhoria completa nas armas da Equipe aumentando a Letalidade da Equipe ao Mobilizar em 5%15%.Valores completos Lv.1–5Lv.15%Lv.27.5%Lv.310%Lv.412.5%Lv.515%Valores de habilidades Lv.1–5 não do equipamento exclusivo Lv.1–10."
+      ]
+     ]
+    },
+    {
+     "titulo": "Equipamento exclusivo · peças por etapa",
+     "colunas": [
+      "Etapa de referência",
+      "Peças desta etapa",
+      "Total com ativação"
+     ],
+     "linhas": [
+      [
+       "Ativar",
+       5,
+       5
+      ],
+      [
+       "Lv.1→2",
+       10,
+       15
+      ],
+      [
+       "Lv.2→3",
+       15,
+       30
+      ],
+      [
+       "Lv.3→4",
+       20,
+       50
+      ],
+      [
+       "Lv.4→5",
+       25,
+       75
+      ],
+      [
+       "Lv.5→6",
+       30,
+       105
+      ],
+      [
+       "Lv.6→7",
+       35,
+       140
+      ],
+      [
+       "Lv.7→8",
+       40,
+       180
+      ],
+      [
+       "Lv.8→9",
+       45,
+       225
+      ],
+      [
+       "Lv.9→10",
+       50,
+       275
+      ]
+     ]
+    }
+   ]
+  },
+  "marcus": {
+   "nome": "Terremoto Marcus",
+   "imagem": "https://policechief-wiki.com/assets/library/heroes/hero_list_50020.png",
+   "pagina": "https://policechief-wiki.com/pt-br/heroes/marcus/",
+   "habilidades": [
+    {
+     "titulo": "Habilidades de patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeito"
+     ],
+     "linhas": [
+      [
+       "Terremoto",
+       "Golpeia o chão com um martelo pesado causando Dano de Ataque*120%168% aos alvos à frente e reduzindo a Velocidade de Ataque deles em 50% por 4 segundos.Valores completos dos nv.1–5Lv.1120%Lv.2132%Lv.3144%Lv.4156%Lv.5168%"
+      ],
+      [
+       "Armadura de Aço",
+       "A armadura de Marcus oferece proteção incrível. Ao sofrer um Ataque tem 8%16% de chance de aumentar a Defesa em 8%20% por 2 segundos acumulando até 5 vezes.Chance / DefesaValores completos dos nv.1–5Lv.18% / 8%Lv.210% / 11%Lv.312% / 14%Lv.414% / 17%Lv.516% / 20%"
+      ],
+      [
+       "Marretada Ciclone",
+       "Gira o martelo motorizado causando Dano de Ataque*80%112% aos alvos em cone com 30% de chance de Atordoar por 1 s.Valores completos dos nv.1–5Lv.180%Lv.288%Lv.396%Lv.4104%Lv.5112%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Habilidades de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeito"
+     ],
+     "linhas": [
+      [
+       "Intimidação Pesada",
+       "Marcus intimida o campo de batalha com uma marreta reduzindo o Ataque de toda a Equipe inimiga em 4%20%.Valores completos dos nv.1–5Lv.14%Lv.28%Lv.312%Lv.416%Lv.520%"
+      ],
+      [
+       "Marreta de Contenção",
+       "Marcus empunha o martelo pesado e estabiliza a linha de frente reduzindo o Dano recebido por toda a nossa Equipe em 4%20%.Valores completos dos nv.1–5Lv.14%Lv.28%Lv.312%Lv.416%Lv.520%"
+      ],
+      [
+       "Presença Imponente",
+       "O carisma de líder nato de Marcus inspira todos aliados aumentando a Vida da Equipe em 5%25%.Valores completos dos nv.1–5Lv.15%Lv.210%Lv.315%Lv.420%Lv.525%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Atributos do equipamento exclusivo",
+     "colunas": [
+      "Atributo",
+      "Inicial",
+      "+10"
+     ],
+     "linhas": [
+      [
+       "Poder",
+       42000,
+       315000
+      ],
+      [
+       "Ataque",
+       64,
+       482
+      ],
+      [
+       "Defesa",
+       84,
+       630
+      ],
+      [
+       "PV",
+       1260,
+       9450
+      ],
+      [
+       "Ataque do Suporte",
+       21,
+       161
+      ],
+      [
+       "Defesa do Suporte",
+       28,
+       210
+      ],
+      [
+       "PV do Suporte",
+       420,
+       3150
+      ],
+      [
+       "Vida de Guardas",
+       "7.0%",
+       "70.0%"
+      ],
+      [
+       "Letalidade de Guardas",
+       "7.0%",
+       "70.0%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Equipamento exclusivo · Habilidade de patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeito"
+     ],
+     "linhas": [
+      [
+       "Bônus de Poder",
+       "O martelo de Marcus recebeu um Bônus de Poder aumentando o Dano causado em 10%30%.Valores completos dos nv.1–5Lv.110%Lv.215%Lv.320%Lv.425%Lv.530%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Equipamento exclusivo · Habilidade de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeito"
+     ],
+     "linhas": [
+      [
+       "Defesa Inabalável",
+       "Bloqueia a investida com uma marreta pesada e defende cada palmo do perímetro aumentando a Defesa da Equipe em Guarnição em 5%15%.Valores completos dos nv.1–5Lv.15%Lv.27.5%Lv.310%Lv.412.5%Lv.515%"
+      ]
+     ]
+    }
+   ]
+  },
+  "duke": {
+   "nome": "Susafonista Duke",
+   "imagem": "https://policechief-wiki.com/assets/library/heroes/hero_list_50021.png",
+   "pagina": "https://policechief-wiki.com/pt-br/heroes/duke/",
+   "habilidades": [
+    {
+     "titulo": "Habilidades de patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeito"
+     ],
+     "linhas": [
+      [
+       "Nota gigante",
+       "Toca uma Nota gigante que causa Dano equivalente a 160%224% do Ataque aos inimigos na área e os atordoa por 2 segundos.Valores completos dos nv.1–5Lv.1160%Lv.2176%Lv.3192%Lv.4208%Lv.5224%"
+      ],
+      [
+       "Questão de gosto",
+       "O gosto musical varia. A apresentação de Duke pode soar repulsiva ou agradável ao inimigo. Se for repulsiva causa Dano equivalente ao Ataque de Duke*220%300%; se for agradável restaura Vida equivalente a 50% do Ataque de Duke.Valores completos dos nv.1–5Lv.1220%Lv.2240%Lv.3260%Lv.4280%Lv.5300%"
+      ],
+      [
+       "Estrondo perturbador",
+       "Emite um ruído agudo que aumenta em 10%30% o Dano recebido pelos inimigos por 3 segundos.Valores completos dos nv.1–5Lv.110%Lv.215%Lv.320%Lv.425%Lv.530%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Habilidades de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeito"
+     ],
+     "linhas": [
+      [
+       "Batida Dourada",
+       "Duke anima todos com uma batida vibrante com 20% de chance de aumentar o Dano da Equipe em 8%40% por 3 turnos.Valores completos dos nv.1–5Lv.18%Lv.216%Lv.324%Lv.432%Lv.540%"
+      ],
+      [
+       "Variações Disruptivas",
+       "A variação de Duke quebra o ritmo de ataque inimigo. Quando nossa Equipe ataca há 20% de chance de reduzir em 10%50% a Letalidade causada pelo inimigo por 2 rodadas.Valores completos dos nv.1–5Lv.110%Lv.220%Lv.330%Lv.440%Lv.550%"
+      ],
+      [
+       "Encore!",
+       "Duke usa um toque acolhedor de seu instrumento para aliviar o cansaço aumentando a Vida da Equipe em 5%25%.Valores completos dos nv.1–5Lv.15%Lv.210%Lv.315%Lv.420%Lv.525%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Atributos do equipamento exclusivo",
+     "colunas": [
+      "Atributo",
+      "Inicial",
+      "+10"
+     ],
+     "linhas": [
+      [
+       "Poder",
+       42000,
+       315000
+      ],
+      [
+       "Ataque",
+       100,
+       764
+      ],
+      [
+       "Defesa",
+       84,
+       630
+      ],
+      [
+       "PV",
+       630,
+       4725
+      ],
+      [
+       "Ataque do Suporte",
+       33,
+       254
+      ],
+      [
+       "Defesa do Suporte",
+       28,
+       210
+      ],
+      [
+       "PV do Suporte",
+       210,
+       1575
+      ],
+      [
+       "Vida do Atirador",
+       "7.0%",
+       "70.0%"
+      ],
+      [
+       "Letalidade do Atirador",
+       "7.0%",
+       "70.0%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Equipamento exclusivo · Habilidade de patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeito"
+     ],
+     "linhas": [
+      [
+       "Tuba Grave",
+       "Emite graves intensos silenciando inimigos por 35 s e impedindo o uso de Habilidades já ativadas não são afetadas; causa ao alvo Dano igual a Ataque*220%300%.Duração do silêncio (s) / DanoValores completos dos nv.1–5Lv.13 / 220%Lv.23.5 / 240%Lv.34 / 260%Lv.44.5 / 280%Lv.55 / 300%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Equipamento exclusivo · Habilidade de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeito"
+     ],
+     "linhas": [
+      [
+       "Hino Dourado",
+       "Duke entoa um hino de guerra e aumenta a Vida da Equipe em Mobilização em 5%15%.Valores completos dos nv.1–5Lv.15%Lv.27.5%Lv.310%Lv.412.5%Lv.515%"
+      ]
+     ]
+    }
+   ]
+  },
+  "lexie": {
+   "nome": "Fantasma Lexie",
+   "imagem": "https://policechief-wiki.com/assets/library/heroes/hero_list_50022.png",
+   "pagina": "https://policechief-wiki.com/pt-br/heroes/lexie/",
+   "habilidades": [
+    {
+     "titulo": "Habilidades de patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeito"
+     ],
+     "linhas": [
+      [
+       "Comando Aleatório",
+       "Executa um programa aleatório causando Dano equivalente a 270%378% do Ataque e aplicando um destes efeitos: reduz o Ataque do alvo em 20% por 2 segundos ou Atordoa por 15 segundo.Valores completos dos nv.1–5Lv.1270%Lv.2297%Lv.3324%Lv.4351%Lv.5378%"
+      ],
+      [
+       "Comando Viral",
+       "Cria um vírus que usa o Ataque de Lexie x50%70% como valor base e causa Dano variável ao alvo. O Dano final é um valor aleatório entre 5% e 600% do valor base.Valores completos dos nv.1–5Lv.150%Lv.255%Lv.360%Lv.465%Lv.570%"
+      ],
+      [
+       "Comando de Guarda",
+       "Cria um programa de proteção que restaura a Vida do Herói aliado com a menor porcentagem de Vida restante. Usa o Ataque de Lexie x 100%140% como valor-base. A restauração final varia aleatoriamente entre 5% e 400% do valor-base.Valores completos dos nv.1–5Lv.1100%Lv.2110%Lv.3120%Lv.4130%Lv.5140%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Habilidades de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeito"
+     ],
+     "linhas": [
+      [
+       "Avaliação de Ameaças",
+       "Lexie reúne a inteligência inimiga e avalia a melhor rota de avanço; ao atacar há 50% de chance de o dano recebido pelo inimigo aumentar em 10%50%.Valores completos dos nv.1–5Lv.110%Lv.220%Lv.330%Lv.440%Lv.550%"
+      ],
+      [
+       "Ajuste do poder de fogo",
+       "Lexie identifica o tipo de Equipamento inimigo e adapta armas mais eficazes. Quando nossa Equipe ataca há 50% de chance de o Dano deste ataque aumentar em 10%50%.Valores completos dos nv.1–5Lv.110%Lv.220%Lv.330%Lv.440%Lv.550%"
+      ],
+      [
+       "Evasão de emergência",
+       "Lexie detecta movimentos anormais do inimigo; o alarme dela tem 40% de chance de reduzir o Dano recebido por toda a nossa Equipe em 10%50%.Valores completos dos nv.1–5Lv.110%Lv.220%Lv.330%Lv.440%Lv.550%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Atributos do equipamento exclusivo",
+     "colunas": [
+      "Atributo",
+      "Inicial",
+      "+10"
+     ],
+     "linhas": [
+      [
+       "Poder",
+       42000,
+       315000
+      ],
+      [
+       "Ataque",
+       84,
+       630
+      ],
+      [
+       "Defesa",
+       84,
+       630
+      ],
+      [
+       "PV",
+       840,
+       6300
+      ],
+      [
+       "Ataque do Suporte",
+       28,
+       210
+      ],
+      [
+       "Defesa do Suporte",
+       28,
+       210
+      ],
+      [
+       "PV do Suporte",
+       280,
+       2100
+      ],
+      [
+       "Vida de Motociclistas",
+       "7.0%",
+       "70.0%"
+      ],
+      [
+       "Letalidade de Motociclistas",
+       "7.0%",
+       "70.0%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Equipamento exclusivo · Habilidade de patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeito"
+     ],
+     "linhas": [
+      [
+       "Variável Instável",
+       "A Variável Instável nas instruções de Lexie aumenta em 30%150% os limites máximo e mínimo de variação de todas as Habilidades com efeito variável.Valores completos dos nv.1–5Lv.130%Lv.260%Lv.390%Lv.4120%Lv.5150%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Equipamento exclusivo · Habilidade de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeito"
+     ],
+     "linhas": [
+      [
+       "Simulação de Dados",
+       "A Simulação de Dados da Lexie aumenta o Ataque da Equipe Mobilizada em 5%15%.Valores completos dos nv.1–5Lv.15%Lv.27.5%Lv.310%Lv.412.5%Lv.515%"
+      ]
+     ]
+    }
+   ]
+  },
+  "leon": {
+   "nome": "Aegis Leon",
+   "imagem": "https://policechief-wiki.com/assets/library/heroes/hero_list_50005.png",
+   "pagina": "https://policechief-wiki.com/pt-br/heroes/leon/",
+   "habilidades": [
+    {
+     "titulo": "Habilidade de Patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Golpe de Escudo",
+       "Atinge inimigos com o escudo causando Dano em Área de 200%280% e empurrando o alvo.Valores completos Lv.1–5Lv.1200%Lv.2220%Lv.3240%Lv.4260%Lv.5280%"
+      ],
+      [
+       "Defesa Conjunta",
+       "Leon lidera a todos na construção de uma linha de defesa aumentando em 5%15% a Defesa de todos os Heróis.Valores completos Lv.1–5Lv.15%Lv.27.5%Lv.310%Lv.412.5%Lv.515%"
+      ],
+      [
+       "Resistência de Escudo",
+       "Reforça o escudo reduzindo o Dano recebido em 10%30%.Valores completos Lv.1–5Lv.110%Lv.215%Lv.320%Lv.425%Lv.530%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Habilidades de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Escudo Protetor",
+       "Leon usa seu escudo para proteger nosso esquadrão reduzindo o Dano recebido por todos os nossos Policiais em 4%20%.Valores completos Lv.1–5Lv.14%Lv.28%Lv.312%Lv.416%Lv.520%"
+      ],
+      [
+       "Golpe Debilitante",
+       "Leon pode reduzir o Ataque de todas as Equipes inimigas em 4%20%.Valores completos Lv.1–5Lv.14%Lv.28%Lv.312%Lv.416%Lv.520%"
+      ]
+     ]
+    }
+   ]
+  },
+  "gary": {
+   "nome": "Chef Gary",
+   "imagem": "https://policechief-wiki.com/assets/library/heroes/hero_list_50006.png",
+   "pagina": "https://policechief-wiki.com/pt-br/heroes/gary/",
+   "habilidades": [
+    {
+     "titulo": "Habilidade de Patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Banquete de Churrasco",
+       "Usa um banquete farto para restaurar a Vida de todos os aliados em uma quantidade equivalente a 200%280% do Ataque de Gary e aumenta o Ataque de todos os aliados em 5%7%. Dura 4 segundos.Valores completos Lv.1–5Lv.1200% · 5%Lv.2220% · 5.5%Lv.3240% · 6%Lv.4260% · 6.5%Lv.5280% · 7%"
+      ],
+      [
+       "Cozinha Caótica",
+       "A vida caótica na cozinha fez com que o cozinheiro se acostumasse com o perigo. O Dano recebido por si próprio é reduzido em 10%30%.Valores completos Lv.1–5Lv.110%Lv.215%Lv.320%Lv.425%Lv.530%"
+      ],
+      [
+       "Ração de Emergência",
+       "Gary usa o que estiver na geladeira para restaurar 50%70% de Vida a cada 5 segundos. (Baseado em seu Ataque)Valores completos Lv.1–5Lv.150%Lv.255%Lv.360%Lv.465%Lv.570%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Habilidades de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Bônus de Refeição",
+       "As deliciosas iguarias preparadas por Gary inspiram todo o grupo aumentando a Vida de toda a nossa Equipe em 5%25%.Valores completos Lv.1–5Lv.15%Lv.210%Lv.315%Lv.420%Lv.525%"
+      ],
+      [
+       "Provocação",
+       "Além da comida a Provocação de Gary também pode despertar o espírito de luta e o potencial aumentando o Ataque de toda a nossa Equipe em 5%25%.Valores completos Lv.1–5Lv.15%Lv.210%Lv.315%Lv.420%Lv.525%"
+      ]
+     ]
+    }
+   ]
+  },
+  "lucy": {
+   "nome": "Sunshine Lucy",
+   "imagem": "https://policechief-wiki.com/assets/library/heroes/hero_list_50007.png",
+   "pagina": "https://policechief-wiki.com/pt-br/heroes/lucy/",
+   "habilidades": [
+    {
+     "titulo": "Habilidade de Patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Tiro na Cabeça",
+       "As Pistolas de Lucy podem causar 400%560% de Dano de Ataque aos inimigosValores completos Lv.1–5Lv.1400%Lv.2440%Lv.3480%Lv.4520%Lv.5560%"
+      ],
+      [
+       "Resposta Rápida",
+       "A vasta experiência de campo de Lucy aumenta sua velocidade de Ataque em 10%30%.Valores completos Lv.1–5Lv.110%Lv.215%Lv.320%Lv.425%Lv.530%"
+      ],
+      [
+       "Precisão",
+       "A Precisão de Lucy aumenta o Dano em 10%30%.Valores completos Lv.1–5Lv.110%Lv.215%Lv.320%Lv.425%Lv.530%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Habilidades de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Percepção de Perigo",
+       "Lucy consegue perceber o perigo à frente e tomar contramedidas reduzindo o Dano recebido por toda a nossa Equipe em 4%20%.Valores completos Lv.1–5Lv.14%Lv.28%Lv.312%Lv.416%Lv.520%"
+      ],
+      [
+       "Sorriso Doce",
+       "Lucy contagia a todos com seu sorriso doce fazendo com que toda a nossa Equipe tenha 50% de chance de causar 10%50% de Dano extra ao realizar um Ataque.Valores completos Lv.1–5Lv.110%Lv.220%Lv.330%Lv.440%Lv.550%"
+      ]
+     ]
+    }
+   ]
+  },
+  "vixen": {
+   "nome": "Velocity Vixen",
+   "imagem": "https://policechief-wiki.com/assets/library/heroes/hero_list_50008.png",
+   "pagina": "https://policechief-wiki.com/pt-br/heroes/vixen/",
+   "habilidades": [
+    {
+     "titulo": "Habilidade de Patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Rajada Alternada",
+       "Saca as pistolas e dispara alternadamente a cada 05 segundo causando 55%75% de Dano de Ataque aos inimigos ao redor do alvo por 2 segundos.Valores completos Lv.1–5Lv.155%Lv.260%Lv.365%Lv.470%Lv.575%"
+      ],
+      [
+       "Armadura Modificada",
+       "Modifica a armadura aumenta Defesa em 25%70%.Valores completos Lv.1–5Lv.125%Lv.237.5%Lv.350%Lv.462.5%Lv.570%"
+      ],
+      [
+       "Arma Modificada",
+       "Modifica a arma aumenta o Ataque em 8%24%.Valores completos Lv.1–5Lv.18%Lv.212%Lv.316%Lv.420%Lv.524%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Habilidades de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Totalmente Armado",
+       "Vixen aprimora nossas armas aumentando a Letalidade de toda a nossa Equipe em 5%25%.Valores completos Lv.1–5Lv.15%Lv.210%Lv.315%Lv.420%Lv.525%"
+      ],
+      [
+       "Boa Proteção",
+       "Vixen aprimora nossas armaduras reduzindo o Dano recebido por toda a nossa Equipe em 4%20%.Valores completos Lv.1–5Lv.14%Lv.28%Lv.312%Lv.416%Lv.520%"
+      ]
+     ]
+    }
+   ]
+  },
+  "rix": {
+   "nome": "Ranger Rix",
+   "imagem": "https://policechief-wiki.com/assets/library/heroes/hero_list_50009.png",
+   "pagina": "https://policechief-wiki.com/pt-br/heroes/rix/",
+   "habilidades": [
+    {
+     "titulo": "Habilidade de Patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Munição Explosiva",
+       "Dispara uma Munição Explosiva contra um inimigo causando Dano de Ataque de 210%290% e Dano de Ataque de 70%98% a inimigos em uma pequena área ao redor.Valores completos Lv.1–5Lv.1210% · 70%Lv.2230% · 77%Lv.3250% · 84%Lv.4270% · 91%Lv.5290% · 98%"
+      ],
+      [
+       "Tiro Rápido",
+       "Rix saca a arma rapidamente aumentando a Velocidade de Ataque em 10%30%.Valores completos Lv.1–5Lv.110%Lv.215%Lv.320%Lv.425%Lv.530%"
+      ],
+      [
+       "Instinto de Cowboy",
+       "Identifica com precisão os pontos fracos do inimigo aumentando a Chance de Crítico em 7%20%.Valores completos Lv.1–5Lv.17%Lv.210%Lv.313%Lv.416%Lv.520%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Habilidades de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Vigor Físico",
+       "O método de treino exclusivo do caubói reduz o consumo de Energia em 10%20%.Valores completos Lv.1–5Lv.110%Lv.212%Lv.315%Lv.418%Lv.520%"
+      ],
+      [
+       "Ação Rápida",
+       "Rix é ágil e a velocidade de perseguição aumenta em 20%100%.Valores completos Lv.1–5Lv.120%Lv.240%Lv.360%Lv.480%Lv.5100%"
+      ]
+     ]
+    }
+   ]
+  },
+  "sea-ah": {
+   "nome": "Flash Sea-ah",
+   "imagem": "https://policechief-wiki.com/assets/library/heroes/hero_list_50019.png",
+   "pagina": "https://policechief-wiki.com/pt-br/heroes/sea-ah/",
+   "habilidades": [
+    {
+     "titulo": "Habilidade de Patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Tiro Múltiplo",
+       "Após mirar com precisão dispara três balas em sequência que causam respectivamente Dano de 100% do Ataque 125%175% e 150%210%. A terceira causa Dano em área.Valores completos Lv.1–5Lv.1Disparo 2 125% / Disparo 3 150%Lv.2Disparo 2 137.5% / Disparo 3 165%Lv.3Disparo 2 150% / Disparo 3 180%Lv.4Disparo 2 162.5% / Disparo 3 195%Lv.5Disparo 2 175% / Disparo 3 210%"
+      ],
+      [
+       "Fogo de supressão",
+       "Com mira precisa e Fogo de supressão poderoso causa Dano de Ataque x100%140% ao alvo e reduz sua Velocidade de Ataque em 30%50% por 2 s.Valores completos Lv.1–5Lv.1Dano 100% / Redução da velocidade de ataque 30%Lv.2Dano 110% / Redução da velocidade de ataque 35%Lv.3Dano 120% / Redução da velocidade de ataque 40%Lv.4Dano 130% / Redução da velocidade de ataque 45%Lv.5Dano 140% / Redução da velocidade de ataque 50%"
+      ],
+      [
+       "Tiro Instintivo",
+       "Pontaria impecável já faz parte do instinto de Sea-ah. Aumenta o próprio Ataque em 8%24%.Valores completos Lv.1–5Lv.18%Lv.212%Lv.316%Lv.420%Lv.524%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Habilidades de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Calibração de Poder de Fogo",
+       "Sea-ah domina a estrutura interna de várias armas e extrai ao máximo seu desempenho aumentando a Letalidade de todas as Equipes em 5%25%.Valores completos Lv.1–5Lv.15%Lv.210%Lv.315%Lv.420%Lv.525%"
+      ],
+      [
+       "Simulação do plano",
+       "Sea-ah simula repetidamente os projetos de armas antes do desenvolvimento para eliminar antecipadamente problemas de design aumentando a velocidade da Pesquisa de Tecnologia em 3%15%.Valores completos Lv.1–5Lv.13%Lv.26%Lv.39%Lv.412%Lv.515%"
+      ]
+     ]
+    }
+   ]
+  },
+  "dmitry": {
+   "nome": "Cão de Caça Dmitry",
+   "imagem": "https://policechief-wiki.com/assets/library/heroes/hero_list_50018.png",
+   "pagina": "https://policechief-wiki.com/pt-br/heroes/dmitry/",
+   "habilidades": [
+    {
+     "titulo": "Habilidade de Patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Rugido Selvagem",
+       "Solta um grito de guerra e afugenta os inimigos. Reduz o Ataque de todos os inimigos em 1%5% por 2 segundos.Valores completos Lv.1–5Lv.11%Lv.22%Lv.33%Lv.44%Lv.55%"
+      ],
+      [
+       "Grito de Guerra",
+       "Ao usar Rugido Selvagem aumenta o próprio Ataque e o das unidades aliadas próximas em 15%35% por 2 s.Valores completos Lv.1–5Lv.115%Lv.220%Lv.325%Lv.430%Lv.535%"
+      ],
+      [
+       "Instinto de Caça",
+       "Anos perseguindo assassinos deram a Dmitry reflexos ágeis. Sua velocidade de ataque aumenta em 10%30%.Valores completos Lv.1–5Lv.110%Lv.215%Lv.320%Lv.425%Lv.530%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Habilidades de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Faro de Caçador",
+       "Dmitry detecta com antecedência a intenção de atacar do inimigo e reduz a letalidade de toda a Equipe inimiga em 4%20%.Valores completos Lv.1–5Lv.14%Lv.28%Lv.312%Lv.416%Lv.520%"
+      ],
+      [
+       "Perseguição Instintiva",
+       "A vasta experiência de Perseguição permite que Dmitry identifique rapidamente a rota de fuga do Criminoso aumentando a Velocidade de Perseguição em 20%100%.Valores completos Lv.1–5Lv.120%Lv.240%Lv.360%Lv.480%Lv.5100%"
+      ]
+     ]
+    }
+   ]
+  },
+  "hikari": {
+   "nome": "Guia Hikari",
+   "imagem": "https://policechief-wiki.com/assets/library/heroes/hero_list_50017.png",
+   "pagina": "https://policechief-wiki.com/pt-br/heroes/hikari/",
+   "habilidades": [
+    {
+     "titulo": "Habilidade de Patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Voz da Ordem",
+       "Sopra um apito estridente para coordenar aumentando o Ataque de todos os nossos Heróis e Ajudantes em 1.5%3.5% e a Velocidade de Ataque em 2.5%4.5% por 4 s.Valores completos Lv.1–5Lv.1Ataque 1.5% / Velocidade de Ataque 2.5%Lv.2Ataque 2% / Velocidade de Ataque 3%Lv.3Ataque 2.5% / Velocidade de Ataque 3.5%Lv.4Ataque 3% / Velocidade de Ataque 4%Lv.5Ataque 3.5% / Velocidade de Ataque 4.5%"
+      ],
+      [
+       "Golpe Rápido",
+       "Mira no ponto vital do alvo e arremessa as algemas com toda a força. Causa dano igual a ataque x150%210%.Valores completos Lv.1–5Lv.1150%Lv.2165%Lv.3180%Lv.4195%Lv.5210%"
+      ],
+      [
+       "Despacho Rápido",
+       "O apito acelera; a cada 3 Ataques Comuns de Hikari sua velocidade de ataque aumenta em 1%5% até o fim da batalha.Valores completos Lv.1–5Lv.11%Lv.22%Lv.33%Lv.44%Lv.55%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Habilidades de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Ao meu sinal!",
+       "A sirene da luz de alerta transmite ordens aumentando o Ataque de todas as nossas Equipes em 5%25%.Valores completos Lv.1–5Lv.15%Lv.210%Lv.315%Lv.420%Lv.525%"
+      ],
+      [
+       "Coração apaixonado",
+       "O calor e o carinho da lâmpada sempre acompanham cada ferido aumentando a Velocidade de Cura do Hospital em 10%50%.Valores completos Lv.1–5Lv.110%Lv.220%Lv.330%Lv.440%Lv.550%"
+      ]
+     ]
+    }
+   ]
+  },
+  "cassie": {
+   "nome": "Cash Money Cassie",
+   "imagem": "https://policechief-wiki.com/assets/library/heroes/hero_list_50001.png",
+   "pagina": "https://policechief-wiki.com/pt-br/heroes/cassie/",
+   "habilidades": [
+    {
+     "titulo": "Habilidade de Patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Tempestade Financeira",
+       "Gira rapidamente uma maleta de Dinheiro causando Dano de Ataque de 80%110% a inimigos próximos a cada 05 segundo. A Habilidade dura 3 segundos.Valores completos Lv.1–5Lv.180%Lv.288%Lv.396%Lv.4104%Lv.5110%"
+      ],
+      [
+       "Poder do Dinheiro",
+       "Coloque mais Dinheiro na caixa para aumentar o Dano em 10%30%.Valores completos Lv.1–5Lv.110%Lv.215%Lv.320%Lv.425%Lv.530%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Habilidades de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Mestre das Finanças",
+       "Com a vasta experiência financeira de Cassie a Produção de Dinheiro na Delegacia aumenta em 5%25%.Valores completos Lv.1–5Lv.15%Lv.210%Lv.315%Lv.420%Lv.525%"
+      ],
+      [
+       "Visão de Negócios",
+       "Cassie tem uma Visão de Negócios excepcional; aumenta a velocidade de Confisco de Dinheiro em 5%25% quando em Despacho.Valores completos Lv.1–5Lv.15%Lv.210%Lv.315%Lv.420%Lv.525%"
+      ]
+     ]
+    }
+   ]
+  },
+  "gus": {
+   "nome": "Gasolina Gus",
+   "imagem": "https://policechief-wiki.com/assets/library/heroes/hero_list_50002.png",
+   "pagina": "https://policechief-wiki.com/pt-br/heroes/gus/",
+   "habilidades": [
+    {
+     "titulo": "Habilidade de Patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Golpe de Barril",
+       "Levanta o barril de óleo e o esmaga contra o chão causando Dano de Ataque de 200%280% aos inimigos em uma área em forma de leque à frente.Valores completos Lv.1–5Lv.1200%Lv.2220%Lv.3240%Lv.4260%Lv.5280%"
+      ],
+      [
+       "Armadura Melhorada",
+       "Reforça a armadura reduzindo o Dano recebido em 10%30%.Valores completos Lv.1–5Lv.110%Lv.215%Lv.320%Lv.425%Lv.530%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Habilidades de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Alta Motivação",
+       "Transmite o entusiasmo pelo trabalho de abastecimento a todos aumentando a Produção do Posto de Combustível na Delegacia em 5%25%.Valores completos Lv.1–5Lv.15%Lv.210%Lv.315%Lv.420%Lv.525%"
+      ],
+      [
+       "Extração de Gasolina",
+       "Gus é muito sensível ao cheiro de gasolina; ao participar de um Despacho aumenta a velocidade de Confisco de Gasolina em 5%25%.Valores completos Lv.1–5Lv.15%Lv.210%Lv.315%Lv.420%Lv.525%"
+      ]
+     ]
+    }
+   ]
+  },
+  "alvin": {
+   "nome": "Ammo Alvin",
+   "imagem": "https://policechief-wiki.com/assets/library/heroes/hero_list_50003.png",
+   "pagina": "https://policechief-wiki.com/pt-br/heroes/alvin/",
+   "habilidades": [
+    {
+     "titulo": "Habilidade de Patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Bombardeio",
+       "Lança um explosivo superpotente caseiro causando Dano de Ataque de 140%196% ao alvo e aos inimigos ao redor.Valores completos Lv.1–5Lv.1140%Lv.2154%Lv.3168%Lv.4182%Lv.5196%"
+      ],
+      [
+       "Granada Explosiva",
+       "A granada arremessada tem 10%20% de chance de atordoar o alvo causando 0.51.5 segundos de atordoamento.Valores completos Lv.1–5Lv.110% · 0.5 sLv.215% · 0.5 sLv.315% · 1 sLv.420% · 1 sLv.520% · 1.5 s"
+      ]
+     ]
+    },
+    {
+     "titulo": "Habilidades de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Especialista em Munição",
+       "A técnica de fabricação de Munição de Alvin atingiu a perfeição aumentando a Produção do Arsenal na Delegacia em 5%25%.Valores completos Lv.1–5Lv.15%Lv.210%Lv.315%Lv.420%Lv.525%"
+      ],
+      [
+       "Coleta de Munição",
+       "Alvin adora colecionar diversos tipos de munição; ao participar de um Despacho aumenta a velocidade de Confisco de Munição em 5%25%.Valores completos Lv.1–5Lv.15%Lv.210%Lv.315%Lv.420%Lv.525%"
+      ]
+     ]
+    }
+   ]
+  },
+  "zoc": {
+   "nome": "Doc Zoc",
+   "imagem": "https://policechief-wiki.com/assets/library/heroes/hero_list_50004.png",
+   "pagina": "https://policechief-wiki.com/pt-br/heroes/zoc/",
+   "habilidades": [
+    {
+     "titulo": "Habilidade de Patrulha",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Canhão Eletromagnético",
+       "Dispara o Canhão Eletromagnético causando Dano em área de 180%252% do Ataque.Valores completos Lv.1–5Lv.1180%Lv.2198%Lv.3216%Lv.4234%Lv.5252%"
+      ],
+      [
+       "Amplificação de Energia",
+       "Aumenta a Energia da arma de choque aumentando o Dano causado em 10%30%.Valores completos Lv.1–5Lv.110%Lv.215%Lv.320%Lv.425%Lv.530%"
+      ]
+     ]
+    },
+    {
+     "titulo": "Habilidades de despacho",
+     "colunas": [
+      "Habilidade",
+      "Efeitos da habilidade"
+     ],
+     "linhas": [
+      [
+       "Especialista em Energia",
+       "Zoc é um famoso Especialista em Energia na Delegacia aumentando a Produção da Sala do Gerador em 5%25%.Valores completos Lv.1–5Lv.15%Lv.210%Lv.315%Lv.420%Lv.525%"
+      ],
+      [
+       "Coleta de Energia",
+       "Zoc possui uma teoria eletromagnética extremamente refinada aumentando a velocidade de Confisco de Energia em 5%25% durante o Despacho.Valores completos Lv.1–5Lv.15%Lv.210%Lv.315%Lv.420%Lv.525%"
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

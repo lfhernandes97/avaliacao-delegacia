@@ -1,0 +1,41 @@
+{
+ "fonte": "Wiki oficial de Police Chief (policechief-wiki.com/pt-br)",
+ "extraido_em": "2026-12-21",
+ "licenca": "Dados de jogo da wiki oficial, usados com crédito. Imagens e personagens pertencem aos respectivos titulares.",
+ "habilidades": {
+  "titulo": "Consulta de habilidades",
+  "colunas": [
+   "Habilidade",
+   "Efeito (inicial–máximo)",
+   "Recarga"
+  ],
+  "linhas": [
+   [
+    "Ajudante de Construção",
+    "Velocidade de Construção +5～15% · 5 min",
+    "23 h"
+   ],
+   [
+    "Suprimento Doce",
+    "Restaura 35–60 de energia",
+    "23 h"
+   ],
+   [
+    "Escolta Leal",
+    "Coleta instantânea de recursos",
+    "35 → 15 h"
+   ],
+   [
+    "Procura do Radar",
+    "300–1500 de Ração Especial K9",
+    "23 h"
+   ],
+   [
+    "intimidação das Autoridades",
+    "Vida das tropas inimigas −1.5～5% · 2 h",
+    "20 h"
+   ]
+  ],
+  "pagina": "https://policechief-wiki.com/pt-br/police-dogs/"
+ }
+}

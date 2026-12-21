@@ -1,0 +1,8148 @@
+{
+ "fonte": "Wiki oficial de Police Chief (policechief-wiki.com/pt-br)",
+ "extraido_em": "2026-12-21",
+ "licenca": "Dados de jogo da wiki oficial, usados com crédito. Imagens e personagens pertencem aos respectivos titulares.",
+ "obs": "Tempo base em segundos, sem bônus. custo = recursos para atingir o nível.",
+ "edificios": {
+  "office": {
+   "nome": "Gabinete do Chefe",
+   "icone": "https://policechief-wiki.com/assets/library/buildings/building_icon_chief.png",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-office/index.html",
+   "niveis": [
+    {
+     "nv": 1,
+     "req": [],
+     "custo": null,
+     "tempo_s": null,
+     "poder": 2000
+    },
+    {
+     "nv": 2,
+     "req": [
+      {
+       "edificio": "Cela de Detenção",
+       "nv": 1,
+       "slug": "detention"
+      }
+     ],
+     "custo": {
+      "dinheiro": 180
+     },
+     "tempo_s": 6,
+     "poder": 3800
+    },
+    {
+     "nv": 3,
+     "req": [
+      {
+       "edificio": "Recepção",
+       "nv": 2,
+       "slug": "reception"
+      }
+     ],
+     "custo": {
+      "dinheiro": 805
+     },
+     "tempo_s": 60,
+     "poder": 6500
+    },
+    {
+     "nv": 4,
+     "req": [
+      {
+       "edificio": "Sala do Gerador",
+       "nv": 3,
+       "slug": "generator"
+      }
+     ],
+     "custo": {
+      "dinheiro": 1800,
+      "energia": 360
+     },
+     "tempo_s": 180,
+     "poder": 10100
+    },
+    {
+     "nv": 5,
+     "req": [
+      {
+       "edificio": "Salão dos Heróis",
+       "nv": 1,
+       "slug": null
+      }
+     ],
+     "custo": {
+      "dinheiro": 7600,
+      "energia": 1500
+     },
+     "tempo_s": 600,
+     "poder": 15500
+    },
+    {
+     "nv": 6,
+     "req": [
+      {
+       "edificio": "Posto de Combustível",
+       "nv": 5,
+       "slug": "gas-station"
+      }
+     ],
+     "custo": {
+      "dinheiro": 19000,
+      "energia": 3800,
+      "gasolina": 960
+     },
+     "tempo_s": 1800,
+     "poder": 23600
+    },
+    {
+     "nv": 7,
+     "req": [
+      {
+       "edificio": "Arsenal",
+       "nv": 6,
+       "slug": "equipment"
+      }
+     ],
+     "custo": {
+      "dinheiro": 69000,
+      "energia": 13000,
+      "gasolina": 3400
+     },
+     "tempo_s": 3600,
+     "poder": 35300
+    },
+    {
+     "nv": 8,
+     "req": [
+      {
+       "edificio": "Divisão de Guardas",
+       "nv": 7,
+       "slug": "guard-barracks"
+      }
+     ],
+     "custo": {
+      "dinheiro": 120000,
+      "energia": 25000,
+      "gasolina": 6300
+     },
+     "tempo_s": 9000,
+     "poder": 47000
+    },
+    {
+     "nv": 9,
+     "req": [
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 8,
+       "slug": "embassy"
+      },
+      {
+       "edificio": "Hospital",
+       "nv": 1,
+       "slug": "hospital"
+      }
+     ],
+     "custo": {
+      "dinheiro": 260000,
+      "energia": 52000,
+      "gasolina": 13000
+     },
+     "tempo_s": 16200,
+     "poder": 58700
+    },
+    {
+     "nv": 10,
+     "req": [
+      {
+       "edificio": "Divisão de Atiradores",
+       "nv": 9,
+       "slug": "shooter-barracks"
+      },
+      {
+       "edificio": "Centro de Pesquisa",
+       "nv": 1,
+       "slug": "research-center"
+      }
+     ],
+     "custo": {
+      "dinheiro": 460000,
+      "energia": 92000,
+      "gasolina": 23000
+     },
+     "tempo_s": 21600,
+     "poder": 75700
+    },
+    {
+     "nv": 11,
+     "req": [
+      {
+       "edificio": "Divisão de Motociclistas",
+       "nv": 10,
+       "slug": "biker-barracks"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 10,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "municao": 1300000,
+      "dinheiro": 1300000,
+      "energia": 260000,
+      "gasolina": 65000
+     },
+     "tempo_s": 27000,
+     "poder": 92700
+    },
+    {
+     "nv": 12,
+     "req": [
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 11,
+       "slug": "embassy"
+      },
+      {
+       "edificio": "Centro de Comando",
+       "nv": 1,
+       "slug": "command"
+      }
+     ],
+     "custo": {
+      "municao": 1600000,
+      "dinheiro": 1600000,
+      "energia": 330000,
+      "gasolina": 84000
+     },
+     "tempo_s": 32400,
+     "poder": 109700
+    },
+    {
+     "nv": 13,
+     "req": [
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 12,
+       "slug": "embassy"
+      },
+      {
+       "edificio": "Divisão de Guardas",
+       "nv": 12,
+       "slug": "guard-barracks"
+      }
+     ],
+     "custo": {
+      "municao": 2300000,
+      "dinheiro": 2300000,
+      "energia": 470000,
+      "gasolina": 110000
+     },
+     "tempo_s": 39600,
+     "poder": 138400
+    },
+    {
+     "nv": 14,
+     "req": [
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 13,
+       "slug": "embassy"
+      },
+      {
+       "edificio": "Divisão de Atiradores",
+       "nv": 13,
+       "slug": "shooter-barracks"
+      }
+     ],
+     "custo": {
+      "municao": 3100000,
+      "dinheiro": 3100000,
+      "energia": 630000,
+      "gasolina": 150000
+     },
+     "tempo_s": 50400,
+     "poder": 167100
+    },
+    {
+     "nv": 15,
+     "req": [
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 14,
+       "slug": "embassy"
+      },
+      {
+       "edificio": "Divisão de Motociclistas",
+       "nv": 14,
+       "slug": "biker-barracks"
+      }
+     ],
+     "custo": {
+      "municao": 4600000,
+      "dinheiro": 4600000,
+      "energia": 930000,
+      "gasolina": 230000
+     },
+     "tempo_s": 64800,
+     "poder": 195800
+    },
+    {
+     "nv": 16,
+     "req": [
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 15,
+       "slug": "embassy"
+      },
+      {
+       "edificio": "Centro de Pesquisa",
+       "nv": 15,
+       "slug": "research-center"
+      }
+     ],
+     "custo": {
+      "municao": 5900000,
+      "dinheiro": 5900000,
+      "energia": 1100000,
+      "gasolina": 290000
+     },
+     "tempo_s": 109680,
+     "poder": 236200
+    },
+    {
+     "nv": 17,
+     "req": [
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 16,
+       "slug": "embassy"
+      },
+      {
+       "edificio": "Divisão de Guardas",
+       "nv": 16,
+       "slug": "guard-barracks"
+      }
+     ],
+     "custo": {
+      "municao": 9300000,
+      "dinheiro": 9300000,
+      "energia": 1800000,
+      "gasolina": 460000
+     },
+     "tempo_s": 131640,
+     "poder": 276600
+    },
+    {
+     "nv": 18,
+     "req": [
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 17,
+       "slug": "embassy"
+      },
+      {
+       "edificio": "Divisão de Atiradores",
+       "nv": 17,
+       "slug": "shooter-barracks"
+      }
+     ],
+     "custo": {
+      "municao": 12000000,
+      "dinheiro": 12000000,
+      "energia": 2500000,
+      "gasolina": 620000
+     },
+     "tempo_s": 157980,
+     "poder": 317000
+    },
+    {
+     "nv": 19,
+     "req": [
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 18,
+       "slug": "embassy"
+      },
+      {
+       "edificio": "Divisão de Motociclistas",
+       "nv": 18,
+       "slug": "biker-barracks"
+      }
+     ],
+     "custo": {
+      "municao": 15000000,
+      "dinheiro": 15000000,
+      "energia": 3100000,
+      "gasolina": 780000
+     },
+     "tempo_s": 237000,
+     "poder": 374400
+    },
+    {
+     "nv": 20,
+     "req": [
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 19,
+       "slug": "embassy"
+      },
+      {
+       "edificio": "Centro de Pesquisa",
+       "nv": 19,
+       "slug": "research-center"
+      }
+     ],
+     "custo": {
+      "municao": 21000000,
+      "dinheiro": 21000000,
+      "energia": 4300000,
+      "gasolina": 1000000
+     },
+     "tempo_s": 296280,
+     "poder": 431800
+    },
+    {
+     "nv": 21,
+     "req": [
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 20,
+       "slug": "embassy"
+      },
+      {
+       "edificio": "Divisão de Guardas",
+       "nv": 20,
+       "slug": "guard-barracks"
+      }
+     ],
+     "custo": {
+      "municao": 27000000,
+      "dinheiro": 27000000,
+      "energia": 5400000,
+      "gasolina": 1300000
+     },
+     "tempo_s": 385140,
+     "poder": 489200
+    },
+    {
+     "nv": 22,
+     "req": [
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 21,
+       "slug": "embassy"
+      },
+      {
+       "edificio": "Divisão de Atiradores",
+       "nv": 21,
+       "slug": "shooter-barracks"
+      }
+     ],
+     "custo": {
+      "municao": 36000000,
+      "dinheiro": 36000000,
+      "energia": 7200000,
+      "gasolina": 1800000
+     },
+     "tempo_s": 577740,
+     "poder": 575300
+    },
+    {
+     "nv": 23,
+     "req": [
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 22,
+       "slug": "embassy"
+      },
+      {
+       "edificio": "Divisão de Motociclistas",
+       "nv": 22,
+       "slug": "biker-barracks"
+      }
+     ],
+     "custo": {
+      "municao": 44000000,
+      "dinheiro": 44000000,
+      "energia": 8900000,
+      "gasolina": 2200000
+     },
+     "tempo_s": 808800,
+     "poder": 661400
+    },
+    {
+     "nv": 24,
+     "req": [
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 23,
+       "slug": "embassy"
+      },
+      {
+       "edificio": "Centro de Pesquisa",
+       "nv": 23,
+       "slug": "research-center"
+      }
+     ],
+     "custo": {
+      "municao": 60000000,
+      "dinheiro": 60000000,
+      "energia": 12000000,
+      "gasolina": 3000000
+     },
+     "tempo_s": 1132380,
+     "poder": 747500
+    },
+    {
+     "nv": 25,
+     "req": [
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 24,
+       "slug": "embassy"
+      },
+      {
+       "edificio": "Divisão de Guardas",
+       "nv": 24,
+       "slug": "guard-barracks"
+      }
+     ],
+     "custo": {
+      "municao": 81000000,
+      "dinheiro": 81000000,
+      "energia": 16000000,
+      "gasolina": 4000000
+     },
+     "tempo_s": 1585320,
+     "poder": 833600
+    },
+    {
+     "nv": 26,
+     "req": [
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 25,
+       "slug": "embassy"
+      },
+      {
+       "edificio": "Divisão de Atiradores",
+       "nv": 25,
+       "slug": "shooter-barracks"
+      }
+     ],
+     "custo": {
+      "municao": 100000000,
+      "dinheiro": 100000000,
+      "energia": 21000000,
+      "gasolina": 5200000
+     },
+     "tempo_s": 1823160,
+     "poder": 960100
+    },
+    {
+     "nv": 27,
+     "req": [
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 26,
+       "slug": "embassy"
+      },
+      {
+       "edificio": "Divisão de Motociclistas",
+       "nv": 26,
+       "slug": "biker-barracks"
+      }
+     ],
+     "custo": {
+      "municao": 140000000,
+      "dinheiro": 140000000,
+      "energia": 29000000,
+      "gasolina": 7400000
+     },
+     "tempo_s": 2187780,
+     "poder": 1086600
+    },
+    {
+     "nv": 28,
+     "req": [
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 27,
+       "slug": "embassy"
+      },
+      {
+       "edificio": "Centro de Pesquisa",
+       "nv": 27,
+       "slug": "research-center"
+      }
+     ],
+     "custo": {
+      "municao": 190000000,
+      "dinheiro": 190000000,
+      "energia": 39000000,
+      "gasolina": 9900000
+     },
+     "tempo_s": 2515920,
+     "poder": 1213100
+    },
+    {
+     "nv": 29,
+     "req": [
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 28,
+       "slug": "embassy"
+      },
+      {
+       "edificio": "Divisão de Guardas",
+       "nv": 28,
+       "slug": "guard-barracks"
+      }
+     ],
+     "custo": {
+      "municao": 240000000,
+      "dinheiro": 240000000,
+      "energia": 49000000,
+      "gasolina": 12000000
+     },
+     "tempo_s": 2893320,
+     "poder": 1339600
+    },
+    {
+     "nv": 30,
+     "req": [
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 29,
+       "slug": "embassy"
+      },
+      {
+       "edificio": "Divisão de Atiradores",
+       "nv": 29,
+       "slug": "shooter-barracks"
+      }
+     ],
+     "custo": {
+      "municao": 300000000,
+      "dinheiro": 300000000,
+      "energia": 60000000,
+      "gasolina": 15000000
+     },
+     "tempo_s": 3472020,
+     "poder": 1523500
+    }
+   ]
+  },
+  "command": {
+   "nome": "Centro de Comando",
+   "icone": "https://policechief-wiki.com/assets/library/buildings/building_icon_command.png",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-command/index.html",
+   "niveis": [
+    {
+     "nv": 1,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 10,
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 1,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "dinheiro": 20
+     },
+     "tempo_s": 2,
+     "poder": 280
+    },
+    {
+     "nv": 2,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 10,
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 2,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "dinheiro": 125
+     },
+     "tempo_s": 8,
+     "poder": 532
+    },
+    {
+     "nv": 3,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 10,
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 3,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "dinheiro": 565
+     },
+     "tempo_s": 35,
+     "poder": 910
+    },
+    {
+     "nv": 4,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 10,
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 4,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "dinheiro": 1200,
+      "energia": 250
+     },
+     "tempo_s": 105,
+     "poder": 1414
+    },
+    {
+     "nv": 5,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 10,
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 5,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "dinheiro": 5300,
+      "energia": 1000
+     },
+     "tempo_s": 215,
+     "poder": 2170
+    },
+    {
+     "nv": 6,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 10,
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 6,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "dinheiro": 13000,
+      "energia": 2600,
+      "gasolina": 670
+     },
+     "tempo_s": 430,
+     "poder": 3304
+    },
+    {
+     "nv": 7,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 10,
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 7,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "dinheiro": 48000,
+      "energia": 9600,
+      "gasolina": 2400
+     },
+     "tempo_s": 840,
+     "poder": 4942
+    },
+    {
+     "nv": 8,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 10,
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 8,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "dinheiro": 88000,
+      "energia": 17000,
+      "gasolina": 4400
+     },
+     "tempo_s": 1290,
+     "poder": 6580
+    },
+    {
+     "nv": 9,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 10,
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 9,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "dinheiro": 180000,
+      "energia": 36000,
+      "gasolina": 9100
+     },
+     "tempo_s": 1920,
+     "poder": 8218
+    },
+    {
+     "nv": 10,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 10,
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 10,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "dinheiro": 320000,
+      "energia": 64000,
+      "gasolina": 16000
+     },
+     "tempo_s": 2580,
+     "poder": 10598
+    },
+    {
+     "nv": 11,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 11,
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 11,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "municao": 390000,
+      "dinheiro": 390000,
+      "energia": 79000,
+      "gasolina": 19000
+     },
+     "tempo_s": 3240,
+     "poder": 12978
+    },
+    {
+     "nv": 12,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 12,
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 12,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "municao": 500000,
+      "dinheiro": 500000,
+      "energia": 100000,
+      "gasolina": 25000
+     },
+     "tempo_s": 3870,
+     "poder": 15358
+    },
+    {
+     "nv": 13,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 13,
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 13,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "municao": 710000,
+      "dinheiro": 710000,
+      "energia": 140000,
+      "gasolina": 35000
+     },
+     "tempo_s": 4740,
+     "poder": 19376
+    },
+    {
+     "nv": 14,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 14,
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 14,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "municao": 940000,
+      "dinheiro": 940000,
+      "energia": 180000,
+      "gasolina": 47000
+     },
+     "tempo_s": 6030,
+     "poder": 23394
+    },
+    {
+     "nv": 15,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 15,
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 15,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "municao": 1300000,
+      "dinheiro": 1300000,
+      "energia": 270000,
+      "gasolina": 69000
+     },
+     "tempo_s": 7770,
+     "poder": 27412
+    },
+    {
+     "nv": 16,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 16,
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 16,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "municao": 1700000,
+      "dinheiro": 1700000,
+      "energia": 350000,
+      "gasolina": 89000
+     },
+     "tempo_s": 13140,
+     "poder": 33068
+    },
+    {
+     "nv": 17,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 17,
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 17,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "municao": 2700000,
+      "dinheiro": 2700000,
+      "energia": 550000,
+      "gasolina": 130000
+     },
+     "tempo_s": 15780,
+     "poder": 38724
+    },
+    {
+     "nv": 18,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 18,
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 18,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "municao": 3700000,
+      "dinheiro": 3700000,
+      "energia": 750000,
+      "gasolina": 180000
+     },
+     "tempo_s": 18960,
+     "poder": 44380
+    },
+    {
+     "nv": 19,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 19,
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 19,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "municao": 4700000,
+      "dinheiro": 4700000,
+      "energia": 940000,
+      "gasolina": 230000
+     },
+     "tempo_s": 28440,
+     "poder": 52416
+    },
+    {
+     "nv": 20,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 20,
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 20,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "municao": 6400000,
+      "dinheiro": 6400000,
+      "energia": 1200000,
+      "gasolina": 320000
+     },
+     "tempo_s": 35550,
+     "poder": 60452
+    },
+    {
+     "nv": 21,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 21,
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 21,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "municao": 8100000,
+      "dinheiro": 8100000,
+      "energia": 1600000,
+      "gasolina": 400000
+     },
+     "tempo_s": 46200,
+     "poder": 68488
+    },
+    {
+     "nv": 22,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 22,
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 22,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "municao": 10000000,
+      "dinheiro": 10000000,
+      "energia": 2100000,
+      "gasolina": 540000
+     },
+     "tempo_s": 69330,
+     "poder": 80542
+    },
+    {
+     "nv": 23,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 23,
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 23,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "municao": 13000000,
+      "dinheiro": 13000000,
+      "energia": 2600000,
+      "gasolina": 670000
+     },
+     "tempo_s": 97020,
+     "poder": 92596
+    },
+    {
+     "nv": 24,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 24,
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 24,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "municao": 18000000,
+      "dinheiro": 18000000,
+      "energia": 3600000,
+      "gasolina": 900000
+     },
+     "tempo_s": 135840,
+     "poder": 104650
+    },
+    {
+     "nv": 25,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 25,
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 25,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "municao": 24000000,
+      "dinheiro": 24000000,
+      "energia": 4900000,
+      "gasolina": 1200000
+     },
+     "tempo_s": 190200,
+     "poder": 116704
+    },
+    {
+     "nv": 26,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 26,
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 26,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "municao": 31000000,
+      "dinheiro": 31000000,
+      "energia": 6300000,
+      "gasolina": 1500000
+     },
+     "tempo_s": 218760,
+     "poder": 134414
+    },
+    {
+     "nv": 27,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 27,
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 27,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "municao": 44000000,
+      "dinheiro": 44000000,
+      "energia": 8900000,
+      "gasolina": 2200000
+     },
+     "tempo_s": 262500,
+     "poder": 152124
+    },
+    {
+     "nv": 28,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 28,
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 28,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "municao": 59000000,
+      "dinheiro": 59000000,
+      "energia": 11000000,
+      "gasolina": 2900000
+     },
+     "tempo_s": 301860,
+     "poder": 169834
+    },
+    {
+     "nv": 29,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 29,
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 29,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "municao": 73000000,
+      "dinheiro": 73000000,
+      "energia": 14000000,
+      "gasolina": 3600000
+     },
+     "tempo_s": 347160,
+     "poder": 187544
+    },
+    {
+     "nv": 30,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 30,
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 30,
+       "slug": "embassy"
+      }
+     ],
+     "custo": {
+      "municao": 90000000,
+      "dinheiro": 90000000,
+      "energia": 18000000,
+      "gasolina": 4500000
+     },
+     "tempo_s": 416640,
+     "poder": 213290
+    }
+   ]
+  },
+  "research-center": {
+   "nome": "Centro de Pesquisa",
+   "icone": "https://policechief-wiki.com/assets/library/buildings/building_icon_tech.png",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-research-center/index.html",
+   "niveis": [
+    {
+     "nv": 1,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 20
+     },
+     "tempo_s": 2,
+     "poder": 440
+    },
+    {
+     "nv": 2,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 160
+     },
+     "tempo_s": 9,
+     "poder": 836
+    },
+    {
+     "nv": 3,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 725
+     },
+     "tempo_s": 45,
+     "poder": 1430
+    },
+    {
+     "nv": 4,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 1600,
+      "energia": 320
+     },
+     "tempo_s": 135,
+     "poder": 2222
+    },
+    {
+     "nv": 5,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 6800,
+      "energia": 1300
+     },
+     "tempo_s": 270,
+     "poder": 3410
+    },
+    {
+     "nv": 6,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 17000,
+      "energia": 3400,
+      "gasolina": 860
+     },
+     "tempo_s": 540,
+     "poder": 5192
+    },
+    {
+     "nv": 7,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 62000,
+      "energia": 12000,
+      "gasolina": 3100
+     },
+     "tempo_s": 1080,
+     "poder": 7766
+    },
+    {
+     "nv": 8,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 110000,
+      "energia": 22000,
+      "gasolina": 5600
+     },
+     "tempo_s": 1620,
+     "poder": 10340
+    },
+    {
+     "nv": 9,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 230000,
+      "energia": 47000,
+      "gasolina": 11000
+     },
+     "tempo_s": 2430,
+     "poder": 12914
+    },
+    {
+     "nv": 10,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 10,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 410000,
+      "energia": 82000,
+      "gasolina": 20000
+     },
+     "tempo_s": 3240,
+     "poder": 16654
+    },
+    {
+     "nv": 11,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 11,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 520000,
+      "dinheiro": 520000,
+      "energia": 100000,
+      "gasolina": 26000
+     },
+     "tempo_s": 4050,
+     "poder": 20394
+    },
+    {
+     "nv": 12,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 12,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 670000,
+      "dinheiro": 670000,
+      "energia": 130000,
+      "gasolina": 33000
+     },
+     "tempo_s": 4860,
+     "poder": 24134
+    },
+    {
+     "nv": 13,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 13,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 950000,
+      "dinheiro": 950000,
+      "energia": 190000,
+      "gasolina": 47000
+     },
+     "tempo_s": 5940,
+     "poder": 30448
+    },
+    {
+     "nv": 14,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 14,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 1200000,
+      "dinheiro": 1200000,
+      "energia": 250000,
+      "gasolina": 63000
+     },
+     "tempo_s": 7560,
+     "poder": 36762
+    },
+    {
+     "nv": 15,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 15,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 1800000,
+      "dinheiro": 1800000,
+      "energia": 370000,
+      "gasolina": 93000
+     },
+     "tempo_s": 9720,
+     "poder": 43076
+    },
+    {
+     "nv": 16,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 16,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 2300000,
+      "dinheiro": 2300000,
+      "energia": 470000,
+      "gasolina": 110000
+     },
+     "tempo_s": 16440,
+     "poder": 51964
+    },
+    {
+     "nv": 17,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 17,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 3700000,
+      "dinheiro": 3700000,
+      "energia": 740000,
+      "gasolina": 180000
+     },
+     "tempo_s": 19740,
+     "poder": 60852
+    },
+    {
+     "nv": 18,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 18,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 5000000,
+      "dinheiro": 5000000,
+      "energia": 1000000,
+      "gasolina": 250000
+     },
+     "tempo_s": 23700,
+     "poder": 69740
+    },
+    {
+     "nv": 19,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 19,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 6200000,
+      "dinheiro": 6200000,
+      "energia": 1200000,
+      "gasolina": 310000
+     },
+     "tempo_s": 35550,
+     "poder": 82368
+    },
+    {
+     "nv": 20,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 20,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 8600000,
+      "dinheiro": 8600000,
+      "energia": 1700000,
+      "gasolina": 430000
+     },
+     "tempo_s": 44430,
+     "poder": 94996
+    },
+    {
+     "nv": 21,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 21,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 10000000,
+      "dinheiro": 10000000,
+      "energia": 2100000,
+      "gasolina": 540000
+     },
+     "tempo_s": 57750,
+     "poder": 107624
+    },
+    {
+     "nv": 22,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 22,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 14000000,
+      "dinheiro": 14000000,
+      "energia": 2800000,
+      "gasolina": 720000
+     },
+     "tempo_s": 86640,
+     "poder": 126566
+    },
+    {
+     "nv": 23,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 23,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 17000000,
+      "dinheiro": 17000000,
+      "energia": 3500000,
+      "gasolina": 890000
+     },
+     "tempo_s": 121320,
+     "poder": 145508
+    },
+    {
+     "nv": 24,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 24,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 24000000,
+      "dinheiro": 24000000,
+      "energia": 4800000,
+      "gasolina": 1200000
+     },
+     "tempo_s": 169860,
+     "poder": 164450
+    },
+    {
+     "nv": 25,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 25,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 32000000,
+      "dinheiro": 32000000,
+      "energia": 6500000,
+      "gasolina": 1600000
+     },
+     "tempo_s": 237780,
+     "poder": 183392
+    },
+    {
+     "nv": 26,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 26,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 42000000,
+      "dinheiro": 42000000,
+      "energia": 8400000,
+      "gasolina": 2100000
+     },
+     "tempo_s": 273420,
+     "poder": 211222
+    },
+    {
+     "nv": 27,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 27,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 59000000,
+      "dinheiro": 59000000,
+      "energia": 11000000,
+      "gasolina": 2900000
+     },
+     "tempo_s": 328140,
+     "poder": 239052
+    },
+    {
+     "nv": 28,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 28,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 79000000,
+      "dinheiro": 79000000,
+      "energia": 15000000,
+      "gasolina": 3900000
+     },
+     "tempo_s": 377340,
+     "poder": 266882
+    },
+    {
+     "nv": 29,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 29,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 98000000,
+      "dinheiro": 98000000,
+      "energia": 19000000,
+      "gasolina": 4900000
+     },
+     "tempo_s": 433980,
+     "poder": 294712
+    },
+    {
+     "nv": 30,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 30,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 120000000,
+      "dinheiro": 120000000,
+      "energia": 24000000,
+      "gasolina": 6000000
+     },
+     "tempo_s": 520800,
+     "poder": 335170
+    }
+   ]
+  },
+  "embassy": {
+   "nome": "Centro de Comunicações",
+   "icone": "https://policechief-wiki.com/assets/library/buildings/building_icon_communication.png",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-embassy/index.html",
+   "niveis": [
+    {
+     "nv": 1,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 20
+     },
+     "tempo_s": 2,
+     "poder": 440
+    },
+    {
+     "nv": 2,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 90
+     },
+     "tempo_s": 10,
+     "poder": 836
+    },
+    {
+     "nv": 3,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 400
+     },
+     "tempo_s": 60,
+     "poder": 1430
+    },
+    {
+     "nv": 4,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 900,
+      "energia": 180
+     },
+     "tempo_s": 120,
+     "poder": 2222
+    },
+    {
+     "nv": 5,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 3800,
+      "energia": 760
+     },
+     "tempo_s": 400,
+     "poder": 3410
+    },
+    {
+     "nv": 6,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 9600,
+      "energia": 1900,
+      "gasolina": 480
+     },
+     "tempo_s": 800,
+     "poder": 5192
+    },
+    {
+     "nv": 7,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 34000,
+      "energia": 6900,
+      "gasolina": 1700
+     },
+     "tempo_s": 1500,
+     "poder": 7766
+    },
+    {
+     "nv": 8,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 63000,
+      "energia": 12000,
+      "gasolina": 3100
+     },
+     "tempo_s": 2700,
+     "poder": 10340
+    },
+    {
+     "nv": 9,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 130000,
+      "energia": 26000,
+      "gasolina": 6500
+     },
+     "tempo_s": 7200,
+     "poder": 12914
+    },
+    {
+     "nv": 10,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 10,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 230000,
+      "energia": 46000,
+      "gasolina": 11000
+     },
+     "tempo_s": 14250,
+     "poder": 16654
+    },
+    {
+     "nv": 11,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 11,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 260000,
+      "dinheiro": 260000,
+      "energia": 52000,
+      "gasolina": 13000
+     },
+     "tempo_s": 17820,
+     "poder": 20394
+    },
+    {
+     "nv": 12,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 12,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 330000,
+      "dinheiro": 330000,
+      "energia": 67000,
+      "gasolina": 16000
+     },
+     "tempo_s": 21360,
+     "poder": 24134
+    },
+    {
+     "nv": 13,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 13,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 470000,
+      "dinheiro": 470000,
+      "energia": 95000,
+      "gasolina": 23000
+     },
+     "tempo_s": 26130,
+     "poder": 30448
+    },
+    {
+     "nv": 14,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 14,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 630000,
+      "dinheiro": 630000,
+      "energia": 120000,
+      "gasolina": 31000
+     },
+     "tempo_s": 33240,
+     "poder": 36762
+    },
+    {
+     "nv": 15,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 15,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 930000,
+      "dinheiro": 930000,
+      "energia": 180000,
+      "gasolina": 46000
+     },
+     "tempo_s": 42750,
+     "poder": 43076
+    },
+    {
+     "nv": 16,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 16,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 1100000,
+      "dinheiro": 1100000,
+      "energia": 230000,
+      "gasolina": 59000
+     },
+     "tempo_s": 72420,
+     "poder": 51964
+    },
+    {
+     "nv": 17,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 17,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 1800000,
+      "dinheiro": 1800000,
+      "energia": 370000,
+      "gasolina": 93000
+     },
+     "tempo_s": 86880,
+     "poder": 60852
+    },
+    {
+     "nv": 18,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 18,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 2500000,
+      "dinheiro": 2500000,
+      "energia": 500000,
+      "gasolina": 120000
+     },
+     "tempo_s": 104280,
+     "poder": 69740
+    },
+    {
+     "nv": 19,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 19,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 3100000,
+      "dinheiro": 3100000,
+      "energia": 620000,
+      "gasolina": 150000
+     },
+     "tempo_s": 156420,
+     "poder": 82368
+    },
+    {
+     "nv": 20,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 20,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 4300000,
+      "dinheiro": 4300000,
+      "energia": 860000,
+      "gasolina": 210000
+     },
+     "tempo_s": 195540,
+     "poder": 94996
+    },
+    {
+     "nv": 21,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 21,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 5400000,
+      "dinheiro": 5400000,
+      "energia": 1000000,
+      "gasolina": 270000
+     },
+     "tempo_s": 254160,
+     "poder": 107624
+    },
+    {
+     "nv": 22,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 22,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 7200000,
+      "dinheiro": 7200000,
+      "energia": 1400000,
+      "gasolina": 360000
+     },
+     "tempo_s": 381300,
+     "poder": 126566
+    },
+    {
+     "nv": 23,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 23,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 8900000,
+      "dinheiro": 8900000,
+      "energia": 1700000,
+      "gasolina": 440000
+     },
+     "tempo_s": 533820,
+     "poder": 145508
+    },
+    {
+     "nv": 24,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 24,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 12000000,
+      "dinheiro": 12000000,
+      "energia": 2400000,
+      "gasolina": 600000
+     },
+     "tempo_s": 747360,
+     "poder": 164450
+    },
+    {
+     "nv": 25,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 25,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 16000000,
+      "dinheiro": 16000000,
+      "energia": 3200000,
+      "gasolina": 810000
+     },
+     "tempo_s": 1046280,
+     "poder": 183392
+    },
+    {
+     "nv": 26,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 26,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 21000000,
+      "dinheiro": 21000000,
+      "energia": 4200000,
+      "gasolina": 1000000
+     },
+     "tempo_s": 1203240,
+     "poder": 211222
+    },
+    {
+     "nv": 27,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 27,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 29000000,
+      "dinheiro": 29000000,
+      "energia": 5900000,
+      "gasolina": 1400000
+     },
+     "tempo_s": 1443900,
+     "poder": 239052
+    },
+    {
+     "nv": 28,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 28,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 39000000,
+      "dinheiro": 39000000,
+      "energia": 7900000,
+      "gasolina": 1900000
+     },
+     "tempo_s": 1660500,
+     "poder": 266882
+    },
+    {
+     "nv": 29,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 29,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 49000000,
+      "dinheiro": 49000000,
+      "energia": 9800000,
+      "gasolina": 2400000
+     },
+     "tempo_s": 1909560,
+     "poder": 294712
+    },
+    {
+     "nv": 30,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 30,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 60000000,
+      "dinheiro": 60000000,
+      "energia": 12000000,
+      "gasolina": 3000000
+     },
+     "tempo_s": 2291520,
+     "poder": 335170
+    }
+   ]
+  },
+  "warehouse": {
+   "nome": "Armazém",
+   "icone": "https://policechief-wiki.com/assets/library/buildings/building_icon_storehouse.png",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-warehouse/index.html",
+   "niveis": [
+    {
+     "nv": 1,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 20
+     },
+     "tempo_s": 2,
+     "poder": 440
+    },
+    {
+     "nv": 2,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 90
+     },
+     "tempo_s": 9,
+     "poder": 836
+    },
+    {
+     "nv": 3,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 400
+     },
+     "tempo_s": 45,
+     "poder": 1430
+    },
+    {
+     "nv": 4,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 900,
+      "energia": 180
+     },
+     "tempo_s": 135,
+     "poder": 2222
+    },
+    {
+     "nv": 5,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 3800,
+      "energia": 760
+     },
+     "tempo_s": 270,
+     "poder": 3410
+    },
+    {
+     "nv": 6,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 9600,
+      "energia": 1900,
+      "gasolina": 480
+     },
+     "tempo_s": 540,
+     "poder": 5192
+    },
+    {
+     "nv": 7,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 34000,
+      "energia": 6900,
+      "gasolina": 1700
+     },
+     "tempo_s": 1080,
+     "poder": 7766
+    },
+    {
+     "nv": 8,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 63000,
+      "energia": 12000,
+      "gasolina": 3100
+     },
+     "tempo_s": 1620,
+     "poder": 10340
+    },
+    {
+     "nv": 9,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 130000,
+      "energia": 26000,
+      "gasolina": 6500
+     },
+     "tempo_s": 2430,
+     "poder": 12914
+    },
+    {
+     "nv": 10,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 10,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 230000,
+      "energia": 46000,
+      "gasolina": 11000
+     },
+     "tempo_s": 3240,
+     "poder": 16654
+    },
+    {
+     "nv": 11,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 11,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 280000,
+      "dinheiro": 280000,
+      "energia": 57000,
+      "gasolina": 14000
+     },
+     "tempo_s": 4050,
+     "poder": 20394
+    },
+    {
+     "nv": 12,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 12,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 370000,
+      "dinheiro": 370000,
+      "energia": 74000,
+      "gasolina": 18000
+     },
+     "tempo_s": 4860,
+     "poder": 24134
+    },
+    {
+     "nv": 13,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 13,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 520000,
+      "dinheiro": 520000,
+      "energia": 100000,
+      "gasolina": 26000
+     },
+     "tempo_s": 5940,
+     "poder": 30448
+    },
+    {
+     "nv": 14,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 14,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 690000,
+      "dinheiro": 690000,
+      "energia": 130000,
+      "gasolina": 34000
+     },
+     "tempo_s": 7560,
+     "poder": 36762
+    },
+    {
+     "nv": 15,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 15,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 1000000,
+      "dinheiro": 1000000,
+      "energia": 200000,
+      "gasolina": 51000
+     },
+     "tempo_s": 9720,
+     "poder": 43076
+    },
+    {
+     "nv": 16,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 16,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 1300000,
+      "dinheiro": 1300000,
+      "energia": 260000,
+      "gasolina": 65000
+     },
+     "tempo_s": 16440,
+     "poder": 51964
+    },
+    {
+     "nv": 17,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 17,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 2000000,
+      "dinheiro": 2000000,
+      "energia": 400000,
+      "gasolina": 100000
+     },
+     "tempo_s": 19740,
+     "poder": 60852
+    },
+    {
+     "nv": 18,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 18,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 2700000,
+      "dinheiro": 2700000,
+      "energia": 550000,
+      "gasolina": 130000
+     },
+     "tempo_s": 23700,
+     "poder": 69740
+    },
+    {
+     "nv": 19,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 19,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 3400000,
+      "dinheiro": 3400000,
+      "energia": 690000,
+      "gasolina": 170000
+     },
+     "tempo_s": 35550,
+     "poder": 82368
+    },
+    {
+     "nv": 20,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 20,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 4700000,
+      "dinheiro": 4700000,
+      "energia": 940000,
+      "gasolina": 230000
+     },
+     "tempo_s": 44430,
+     "poder": 94996
+    },
+    {
+     "nv": 21,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 21,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 6000000,
+      "dinheiro": 6000000,
+      "energia": 1200000,
+      "gasolina": 300000
+     },
+     "tempo_s": 57750,
+     "poder": 107624
+    },
+    {
+     "nv": 22,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 22,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 7900000,
+      "dinheiro": 7900000,
+      "energia": 1500000,
+      "gasolina": 390000
+     },
+     "tempo_s": 86640,
+     "poder": 126566
+    },
+    {
+     "nv": 23,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 23,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 9800000,
+      "dinheiro": 9800000,
+      "energia": 1900000,
+      "gasolina": 490000
+     },
+     "tempo_s": 121320,
+     "poder": 145508
+    },
+    {
+     "nv": 24,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 24,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 13000000,
+      "dinheiro": 13000000,
+      "energia": 2600000,
+      "gasolina": 660000
+     },
+     "tempo_s": 169860,
+     "poder": 164450
+    },
+    {
+     "nv": 25,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 25,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 17000000,
+      "dinheiro": 17000000,
+      "energia": 3500000,
+      "gasolina": 890000
+     },
+     "tempo_s": 237780,
+     "poder": 183392
+    },
+    {
+     "nv": 26,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 26,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 23000000,
+      "dinheiro": 23000000,
+      "energia": 4600000,
+      "gasolina": 1100000
+     },
+     "tempo_s": 273420,
+     "poder": 211222
+    },
+    {
+     "nv": 27,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 27,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 32000000,
+      "dinheiro": 32000000,
+      "energia": 6500000,
+      "gasolina": 1600000
+     },
+     "tempo_s": 328140,
+     "poder": 239052
+    },
+    {
+     "nv": 28,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 28,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 43000000,
+      "dinheiro": 43000000,
+      "energia": 8700000,
+      "gasolina": 2100000
+     },
+     "tempo_s": 377340,
+     "poder": 266882
+    },
+    {
+     "nv": 29,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 29,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 54000000,
+      "dinheiro": 54000000,
+      "energia": 10000000,
+      "gasolina": 2700000
+     },
+     "tempo_s": 433980,
+     "poder": 294712
+    },
+    {
+     "nv": 30,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 30,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 66000000,
+      "dinheiro": 66000000,
+      "energia": 13000000,
+      "gasolina": 3300000
+     },
+     "tempo_s": 520800,
+     "poder": 335170
+    }
+   ]
+  },
+  "guard-barracks": {
+   "nome": "Divisão de Guardas",
+   "icone": "https://policechief-wiki.com/assets/library/buildings/building_icon_guard.png",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-guard-barracks/index.html",
+   "niveis": [
+    {
+     "nv": 1,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 7,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 20
+     },
+     "tempo_s": 2,
+     "poder": 400
+    },
+    {
+     "nv": 2,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 7,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 140
+     },
+     "tempo_s": 9,
+     "poder": 760
+    },
+    {
+     "nv": 3,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 7,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 645
+     },
+     "tempo_s": 45,
+     "poder": 1300
+    },
+    {
+     "nv": 4,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 7,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 1400,
+      "energia": 285
+     },
+     "tempo_s": 135,
+     "poder": 2020
+    },
+    {
+     "nv": 5,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 7,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 6000,
+      "energia": 1200
+     },
+     "tempo_s": 270,
+     "poder": 3100
+    },
+    {
+     "nv": 6,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 7,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 15000,
+      "energia": 3000,
+      "gasolina": 765
+     },
+     "tempo_s": 540,
+     "poder": 4720
+    },
+    {
+     "nv": 7,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 7,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 55000,
+      "energia": 11000,
+      "gasolina": 2700
+     },
+     "tempo_s": 1080,
+     "poder": 7060
+    },
+    {
+     "nv": 8,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 100000,
+      "energia": 20000,
+      "gasolina": 5000
+     },
+     "tempo_s": 1620,
+     "poder": 9400
+    },
+    {
+     "nv": 9,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 200000,
+      "energia": 41000,
+      "gasolina": 10000
+     },
+     "tempo_s": 2430,
+     "poder": 11740
+    },
+    {
+     "nv": 10,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 10,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 360000,
+      "energia": 73000,
+      "gasolina": 18000
+     },
+     "tempo_s": 3240,
+     "poder": 15140
+    },
+    {
+     "nv": 11,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 11,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 460000,
+      "dinheiro": 460000,
+      "energia": 92000,
+      "gasolina": 23000
+     },
+     "tempo_s": 4050,
+     "poder": 18540
+    },
+    {
+     "nv": 12,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 12,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 580000,
+      "dinheiro": 580000,
+      "energia": 110000,
+      "gasolina": 29000
+     },
+     "tempo_s": 4860,
+     "poder": 21940
+    },
+    {
+     "nv": 13,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 13,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 830000,
+      "dinheiro": 830000,
+      "energia": 160000,
+      "gasolina": 41000
+     },
+     "tempo_s": 5940,
+     "poder": 27680
+    },
+    {
+     "nv": 14,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 14,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 1100000,
+      "dinheiro": 1100000,
+      "energia": 220000,
+      "gasolina": 55000
+     },
+     "tempo_s": 7560,
+     "poder": 33420
+    },
+    {
+     "nv": 15,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 15,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 1600000,
+      "dinheiro": 1600000,
+      "energia": 320000,
+      "gasolina": 81000
+     },
+     "tempo_s": 9720,
+     "poder": 39160
+    },
+    {
+     "nv": 16,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 16,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 2000000,
+      "dinheiro": 2000000,
+      "energia": 410000,
+      "gasolina": 100000
+     },
+     "tempo_s": 16440,
+     "poder": 47240
+    },
+    {
+     "nv": 17,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 17,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 3200000,
+      "dinheiro": 3200000,
+      "energia": 650000,
+      "gasolina": 160000
+     },
+     "tempo_s": 19740,
+     "poder": 55320
+    },
+    {
+     "nv": 18,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 18,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 4300000,
+      "dinheiro": 4300000,
+      "energia": 870000,
+      "gasolina": 210000
+     },
+     "tempo_s": 23700,
+     "poder": 63400
+    },
+    {
+     "nv": 19,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 19,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 5400000,
+      "dinheiro": 5400000,
+      "energia": 1000000,
+      "gasolina": 270000
+     },
+     "tempo_s": 35550,
+     "poder": 74880
+    },
+    {
+     "nv": 20,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 20,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 7500000,
+      "dinheiro": 7500000,
+      "energia": 1500000,
+      "gasolina": 370000
+     },
+     "tempo_s": 44430,
+     "poder": 86360
+    },
+    {
+     "nv": 21,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 21,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 9500000,
+      "dinheiro": 9500000,
+      "energia": 1900000,
+      "gasolina": 470000
+     },
+     "tempo_s": 57750,
+     "poder": 97840
+    },
+    {
+     "nv": 22,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 22,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 12000000,
+      "dinheiro": 12000000,
+      "energia": 2500000,
+      "gasolina": 630000
+     },
+     "tempo_s": 86640,
+     "poder": 115060
+    },
+    {
+     "nv": 23,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 23,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 15000000,
+      "dinheiro": 15000000,
+      "energia": 3100000,
+      "gasolina": 780000
+     },
+     "tempo_s": 121320,
+     "poder": 132280
+    },
+    {
+     "nv": 24,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 24,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 21000000,
+      "dinheiro": 21000000,
+      "energia": 4200000,
+      "gasolina": 1000000
+     },
+     "tempo_s": 169860,
+     "poder": 149500
+    },
+    {
+     "nv": 25,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 25,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 28000000,
+      "dinheiro": 28000000,
+      "energia": 5700000,
+      "gasolina": 1400000
+     },
+     "tempo_s": 237780,
+     "poder": 166720
+    },
+    {
+     "nv": 26,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 26,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 36000000,
+      "dinheiro": 36000000,
+      "energia": 7300000,
+      "gasolina": 1800000
+     },
+     "tempo_s": 273420,
+     "poder": 192020
+    },
+    {
+     "nv": 27,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 27,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 52000000,
+      "dinheiro": 52000000,
+      "energia": 10000000,
+      "gasolina": 2600000
+     },
+     "tempo_s": 328140,
+     "poder": 217320
+    },
+    {
+     "nv": 28,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 28,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 69000000,
+      "dinheiro": 69000000,
+      "energia": 13000000,
+      "gasolina": 3400000
+     },
+     "tempo_s": 377340,
+     "poder": 242620
+    },
+    {
+     "nv": 29,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 29,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 86000000,
+      "dinheiro": 86000000,
+      "energia": 17000000,
+      "gasolina": 4300000
+     },
+     "tempo_s": 433980,
+     "poder": 267920
+    },
+    {
+     "nv": 30,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 30,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 100000000,
+      "dinheiro": 100000000,
+      "energia": 21000000,
+      "gasolina": 5200000
+     },
+     "tempo_s": 520800,
+     "poder": 304700
+    }
+   ]
+  },
+  "biker-barracks": {
+   "nome": "Divisão de Motociclistas",
+   "icone": "https://policechief-wiki.com/assets/library/buildings/building_icon_biker.png",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-biker-barracks/index.html",
+   "niveis": [
+    {
+     "nv": 1,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 20
+     },
+     "tempo_s": 2,
+     "poder": 400
+    },
+    {
+     "nv": 2,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 140
+     },
+     "tempo_s": 9,
+     "poder": 760
+    },
+    {
+     "nv": 3,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 645
+     },
+     "tempo_s": 45,
+     "poder": 1300
+    },
+    {
+     "nv": 4,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 1400,
+      "energia": 285
+     },
+     "tempo_s": 135,
+     "poder": 2020
+    },
+    {
+     "nv": 5,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 6000,
+      "energia": 1200
+     },
+     "tempo_s": 270,
+     "poder": 3100
+    },
+    {
+     "nv": 6,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 15000,
+      "energia": 3000,
+      "gasolina": 765
+     },
+     "tempo_s": 540,
+     "poder": 4720
+    },
+    {
+     "nv": 7,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 55000,
+      "energia": 11000,
+      "gasolina": 2700
+     },
+     "tempo_s": 1080,
+     "poder": 7060
+    },
+    {
+     "nv": 8,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 100000,
+      "energia": 20000,
+      "gasolina": 5000
+     },
+     "tempo_s": 1620,
+     "poder": 9400
+    },
+    {
+     "nv": 9,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 200000,
+      "energia": 41000,
+      "gasolina": 10000
+     },
+     "tempo_s": 2430,
+     "poder": 11740
+    },
+    {
+     "nv": 10,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 10,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 360000,
+      "energia": 73000,
+      "gasolina": 18000
+     },
+     "tempo_s": 3240,
+     "poder": 15140
+    },
+    {
+     "nv": 11,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 11,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 460000,
+      "dinheiro": 460000,
+      "energia": 92000,
+      "gasolina": 23000
+     },
+     "tempo_s": 4050,
+     "poder": 18540
+    },
+    {
+     "nv": 12,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 12,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 580000,
+      "dinheiro": 580000,
+      "energia": 110000,
+      "gasolina": 29000
+     },
+     "tempo_s": 4860,
+     "poder": 21940
+    },
+    {
+     "nv": 13,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 13,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 830000,
+      "dinheiro": 830000,
+      "energia": 160000,
+      "gasolina": 41000
+     },
+     "tempo_s": 5940,
+     "poder": 27680
+    },
+    {
+     "nv": 14,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 14,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 1100000,
+      "dinheiro": 1100000,
+      "energia": 220000,
+      "gasolina": 55000
+     },
+     "tempo_s": 7560,
+     "poder": 33420
+    },
+    {
+     "nv": 15,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 15,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 1600000,
+      "dinheiro": 1600000,
+      "energia": 320000,
+      "gasolina": 81000
+     },
+     "tempo_s": 9720,
+     "poder": 39160
+    },
+    {
+     "nv": 16,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 16,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 2000000,
+      "dinheiro": 2000000,
+      "energia": 410000,
+      "gasolina": 100000
+     },
+     "tempo_s": 16440,
+     "poder": 47240
+    },
+    {
+     "nv": 17,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 17,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 3200000,
+      "dinheiro": 3200000,
+      "energia": 650000,
+      "gasolina": 160000
+     },
+     "tempo_s": 19740,
+     "poder": 55320
+    },
+    {
+     "nv": 18,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 18,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 4300000,
+      "dinheiro": 4300000,
+      "energia": 870000,
+      "gasolina": 210000
+     },
+     "tempo_s": 23700,
+     "poder": 63400
+    },
+    {
+     "nv": 19,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 19,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 5400000,
+      "dinheiro": 5400000,
+      "energia": 1000000,
+      "gasolina": 270000
+     },
+     "tempo_s": 35550,
+     "poder": 74880
+    },
+    {
+     "nv": 20,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 20,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 7500000,
+      "dinheiro": 7500000,
+      "energia": 1500000,
+      "gasolina": 370000
+     },
+     "tempo_s": 44430,
+     "poder": 86360
+    },
+    {
+     "nv": 21,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 21,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 9500000,
+      "dinheiro": 9500000,
+      "energia": 1900000,
+      "gasolina": 470000
+     },
+     "tempo_s": 57750,
+     "poder": 97840
+    },
+    {
+     "nv": 22,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 22,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 12000000,
+      "dinheiro": 12000000,
+      "energia": 2500000,
+      "gasolina": 630000
+     },
+     "tempo_s": 86640,
+     "poder": 115060
+    },
+    {
+     "nv": 23,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 23,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 15000000,
+      "dinheiro": 15000000,
+      "energia": 3100000,
+      "gasolina": 780000
+     },
+     "tempo_s": 121320,
+     "poder": 132280
+    },
+    {
+     "nv": 24,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 24,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 21000000,
+      "dinheiro": 21000000,
+      "energia": 4200000,
+      "gasolina": 1000000
+     },
+     "tempo_s": 169860,
+     "poder": 149500
+    },
+    {
+     "nv": 25,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 25,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 28000000,
+      "dinheiro": 28000000,
+      "energia": 5700000,
+      "gasolina": 1400000
+     },
+     "tempo_s": 237780,
+     "poder": 166720
+    },
+    {
+     "nv": 26,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 26,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 36000000,
+      "dinheiro": 36000000,
+      "energia": 7300000,
+      "gasolina": 1800000
+     },
+     "tempo_s": 273420,
+     "poder": 192020
+    },
+    {
+     "nv": 27,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 27,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 52000000,
+      "dinheiro": 52000000,
+      "energia": 10000000,
+      "gasolina": 2600000
+     },
+     "tempo_s": 328140,
+     "poder": 217320
+    },
+    {
+     "nv": 28,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 28,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 69000000,
+      "dinheiro": 69000000,
+      "energia": 13000000,
+      "gasolina": 3400000
+     },
+     "tempo_s": 377340,
+     "poder": 242620
+    },
+    {
+     "nv": 29,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 29,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 86000000,
+      "dinheiro": 86000000,
+      "energia": 17000000,
+      "gasolina": 4300000
+     },
+     "tempo_s": 433980,
+     "poder": 267920
+    },
+    {
+     "nv": 30,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 30,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 100000000,
+      "dinheiro": 100000000,
+      "energia": 21000000,
+      "gasolina": 5200000
+     },
+     "tempo_s": 520800,
+     "poder": 304700
+    }
+   ]
+  },
+  "shooter-barracks": {
+   "nome": "Divisão de Atiradores",
+   "icone": "https://policechief-wiki.com/assets/library/buildings/building_icon_marksman.png",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-shooter-barracks/index.html",
+   "niveis": [
+    {
+     "nv": 1,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 20
+     },
+     "tempo_s": 2,
+     "poder": 400
+    },
+    {
+     "nv": 2,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 140
+     },
+     "tempo_s": 9,
+     "poder": 760
+    },
+    {
+     "nv": 3,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 645
+     },
+     "tempo_s": 45,
+     "poder": 1300
+    },
+    {
+     "nv": 4,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 1400,
+      "energia": 285
+     },
+     "tempo_s": 135,
+     "poder": 2020
+    },
+    {
+     "nv": 5,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 6000,
+      "energia": 1200
+     },
+     "tempo_s": 270,
+     "poder": 3100
+    },
+    {
+     "nv": 6,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 15000,
+      "energia": 3000,
+      "gasolina": 765
+     },
+     "tempo_s": 540,
+     "poder": 4720
+    },
+    {
+     "nv": 7,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 55000,
+      "energia": 11000,
+      "gasolina": 2700
+     },
+     "tempo_s": 1080,
+     "poder": 7060
+    },
+    {
+     "nv": 8,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 100000,
+      "energia": 20000,
+      "gasolina": 5000
+     },
+     "tempo_s": 1620,
+     "poder": 9400
+    },
+    {
+     "nv": 9,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 200000,
+      "energia": 41000,
+      "gasolina": 10000
+     },
+     "tempo_s": 2430,
+     "poder": 11740
+    },
+    {
+     "nv": 10,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 10,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 360000,
+      "energia": 73000,
+      "gasolina": 18000
+     },
+     "tempo_s": 3240,
+     "poder": 15140
+    },
+    {
+     "nv": 11,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 11,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 460000,
+      "dinheiro": 460000,
+      "energia": 92000,
+      "gasolina": 23000
+     },
+     "tempo_s": 4050,
+     "poder": 18540
+    },
+    {
+     "nv": 12,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 12,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 580000,
+      "dinheiro": 580000,
+      "energia": 110000,
+      "gasolina": 29000
+     },
+     "tempo_s": 4860,
+     "poder": 21940
+    },
+    {
+     "nv": 13,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 13,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 830000,
+      "dinheiro": 830000,
+      "energia": 160000,
+      "gasolina": 41000
+     },
+     "tempo_s": 5940,
+     "poder": 27680
+    },
+    {
+     "nv": 14,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 14,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 1100000,
+      "dinheiro": 1100000,
+      "energia": 220000,
+      "gasolina": 55000
+     },
+     "tempo_s": 7560,
+     "poder": 33420
+    },
+    {
+     "nv": 15,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 15,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 1600000,
+      "dinheiro": 1600000,
+      "energia": 320000,
+      "gasolina": 81000
+     },
+     "tempo_s": 9720,
+     "poder": 39160
+    },
+    {
+     "nv": 16,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 16,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 2000000,
+      "dinheiro": 2000000,
+      "energia": 410000,
+      "gasolina": 100000
+     },
+     "tempo_s": 16440,
+     "poder": 47240
+    },
+    {
+     "nv": 17,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 17,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 3200000,
+      "dinheiro": 3200000,
+      "energia": 650000,
+      "gasolina": 160000
+     },
+     "tempo_s": 19740,
+     "poder": 55320
+    },
+    {
+     "nv": 18,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 18,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 4300000,
+      "dinheiro": 4300000,
+      "energia": 870000,
+      "gasolina": 210000
+     },
+     "tempo_s": 23700,
+     "poder": 63400
+    },
+    {
+     "nv": 19,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 19,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 5400000,
+      "dinheiro": 5400000,
+      "energia": 1000000,
+      "gasolina": 270000
+     },
+     "tempo_s": 35550,
+     "poder": 74880
+    },
+    {
+     "nv": 20,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 20,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 7500000,
+      "dinheiro": 7500000,
+      "energia": 1500000,
+      "gasolina": 370000
+     },
+     "tempo_s": 44430,
+     "poder": 86360
+    },
+    {
+     "nv": 21,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 21,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 9500000,
+      "dinheiro": 9500000,
+      "energia": 1900000,
+      "gasolina": 470000
+     },
+     "tempo_s": 57750,
+     "poder": 97840
+    },
+    {
+     "nv": 22,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 22,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 12000000,
+      "dinheiro": 12000000,
+      "energia": 2500000,
+      "gasolina": 630000
+     },
+     "tempo_s": 86640,
+     "poder": 115060
+    },
+    {
+     "nv": 23,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 23,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 15000000,
+      "dinheiro": 15000000,
+      "energia": 3100000,
+      "gasolina": 780000
+     },
+     "tempo_s": 121320,
+     "poder": 132280
+    },
+    {
+     "nv": 24,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 24,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 21000000,
+      "dinheiro": 21000000,
+      "energia": 4200000,
+      "gasolina": 1000000
+     },
+     "tempo_s": 169860,
+     "poder": 149500
+    },
+    {
+     "nv": 25,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 25,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 28000000,
+      "dinheiro": 28000000,
+      "energia": 5700000,
+      "gasolina": 1400000
+     },
+     "tempo_s": 237780,
+     "poder": 166720
+    },
+    {
+     "nv": 26,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 26,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 36000000,
+      "dinheiro": 36000000,
+      "energia": 7300000,
+      "gasolina": 1800000
+     },
+     "tempo_s": 273420,
+     "poder": 192020
+    },
+    {
+     "nv": 27,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 27,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 52000000,
+      "dinheiro": 52000000,
+      "energia": 10000000,
+      "gasolina": 2600000
+     },
+     "tempo_s": 328140,
+     "poder": 217320
+    },
+    {
+     "nv": 28,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 28,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 69000000,
+      "dinheiro": 69000000,
+      "energia": 13000000,
+      "gasolina": 3400000
+     },
+     "tempo_s": 377340,
+     "poder": 242620
+    },
+    {
+     "nv": 29,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 29,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 86000000,
+      "dinheiro": 86000000,
+      "energia": 17000000,
+      "gasolina": 4300000
+     },
+     "tempo_s": 433980,
+     "poder": 267920
+    },
+    {
+     "nv": 30,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 30,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 100000000,
+      "dinheiro": 100000000,
+      "energia": 21000000,
+      "gasolina": 5200000
+     },
+     "tempo_s": 520800,
+     "poder": 304700
+    }
+   ]
+  },
+  "wall": {
+   "nome": "Muro",
+   "icone": "https://policechief-wiki.com/assets/library/buildings/building_icon_wall.png",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-wall/index.html",
+   "niveis": [
+    {
+     "nv": 1,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 7,
+       "slug": "office"
+      }
+     ],
+     "custo": null,
+     "tempo_s": null,
+     "poder": 400
+    },
+    {
+     "nv": 2,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 7,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 5300,
+      "energia": 1000
+     },
+     "tempo_s": 10,
+     "poder": 3100
+    },
+    {
+     "nv": 3,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 10,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 88000,
+      "energia": 17000,
+      "gasolina": 4400
+     },
+     "tempo_s": 1290,
+     "poder": 9400
+    },
+    {
+     "nv": 4,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 13,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 420000,
+      "dinheiro": 420000,
+      "energia": 84000,
+      "gasolina": 21000
+     },
+     "tempo_s": 3870,
+     "poder": 21940
+    },
+    {
+     "nv": 5,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 16,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 1400000,
+      "dinheiro": 1400000,
+      "energia": 290000,
+      "gasolina": 74000
+     },
+     "tempo_s": 13140,
+     "poder": 47240
+    },
+    {
+     "nv": 6,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 20,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 5300000,
+      "dinheiro": 5300000,
+      "energia": 1000000,
+      "gasolina": 260000
+     },
+     "tempo_s": 35550,
+     "poder": 86360
+    },
+    {
+     "nv": 7,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 24,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 15000000,
+      "dinheiro": 15000000,
+      "energia": 3000000,
+      "gasolina": 750000
+     },
+     "tempo_s": 135840,
+     "poder": 149500
+    },
+    {
+     "nv": 8,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 27,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 37000000,
+      "dinheiro": 37000000,
+      "energia": 7400000,
+      "gasolina": 1800000
+     },
+     "tempo_s": 262500,
+     "poder": 217320
+    },
+    {
+     "nv": 9,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 29,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 61000000,
+      "dinheiro": 61000000,
+      "energia": 12000000,
+      "gasolina": 3000000
+     },
+     "tempo_s": 347160,
+     "poder": 267920
+    },
+    {
+     "nv": 10,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 30,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 75000000,
+      "dinheiro": 75000000,
+      "energia": 15000000,
+      "gasolina": 3700000
+     },
+     "tempo_s": 416640,
+     "poder": 304700
+    }
+   ]
+  },
+  "hospital": {
+   "nome": "Hospital",
+   "icone": "https://policechief-wiki.com/assets/library/buildings/building_icon_hospital.png",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-hospital/index.html",
+   "niveis": [
+    {
+     "nv": 1,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 20
+     },
+     "tempo_s": 2,
+     "poder": 300
+    },
+    {
+     "nv": 2,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 100
+     },
+     "tempo_s": 9,
+     "poder": 570
+    },
+    {
+     "nv": 3,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 460
+     },
+     "tempo_s": 40,
+     "poder": 975
+    },
+    {
+     "nv": 4,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 1000,
+      "energia": 205
+     },
+     "tempo_s": 125,
+     "poder": 1515
+    },
+    {
+     "nv": 5,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 4300,
+      "energia": 865
+     },
+     "tempo_s": 250,
+     "poder": 2325
+    },
+    {
+     "nv": 6,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 10000,
+      "energia": 2100,
+      "gasolina": 545
+     },
+     "tempo_s": 500,
+     "poder": 3540
+    },
+    {
+     "nv": 7,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 39000,
+      "energia": 7800,
+      "gasolina": 1900
+     },
+     "tempo_s": 990,
+     "poder": 5295
+    },
+    {
+     "nv": 8,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 72000,
+      "energia": 14000,
+      "gasolina": 3600
+     },
+     "tempo_s": 1500,
+     "poder": 7050
+    },
+    {
+     "nv": 9,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 140000,
+      "energia": 29000,
+      "gasolina": 7400
+     },
+     "tempo_s": 2250,
+     "poder": 8805
+    },
+    {
+     "nv": 10,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 10,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 260000,
+      "energia": 52000,
+      "gasolina": 13000
+     },
+     "tempo_s": 3000,
+     "poder": 11355
+    },
+    {
+     "nv": 11,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 11,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 320000,
+      "dinheiro": 320000,
+      "energia": 65000,
+      "gasolina": 16000
+     },
+     "tempo_s": 3780,
+     "poder": 13905
+    },
+    {
+     "nv": 12,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 12,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 420000,
+      "dinheiro": 420000,
+      "energia": 84000,
+      "gasolina": 21000
+     },
+     "tempo_s": 4530,
+     "poder": 16455
+    },
+    {
+     "nv": 13,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 13,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 590000,
+      "dinheiro": 590000,
+      "energia": 110000,
+      "gasolina": 29000
+     },
+     "tempo_s": 5520,
+     "poder": 20760
+    },
+    {
+     "nv": 14,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 14,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 780000,
+      "dinheiro": 780000,
+      "energia": 150000,
+      "gasolina": 39000
+     },
+     "tempo_s": 7050,
+     "poder": 25065
+    },
+    {
+     "nv": 15,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 15,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 1100000,
+      "dinheiro": 1100000,
+      "energia": 230000,
+      "gasolina": 58000
+     },
+     "tempo_s": 9060,
+     "poder": 29370
+    },
+    {
+     "nv": 16,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 16,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 1400000,
+      "dinheiro": 1400000,
+      "energia": 290000,
+      "gasolina": 74000
+     },
+     "tempo_s": 15360,
+     "poder": 35430
+    },
+    {
+     "nv": 17,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 17,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 2300000,
+      "dinheiro": 2300000,
+      "energia": 460000,
+      "gasolina": 110000
+     },
+     "tempo_s": 18420,
+     "poder": 41490
+    },
+    {
+     "nv": 18,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 18,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 3100000,
+      "dinheiro": 3100000,
+      "energia": 620000,
+      "gasolina": 150000
+     },
+     "tempo_s": 22110,
+     "poder": 47550
+    },
+    {
+     "nv": 19,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 19,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 3900000,
+      "dinheiro": 3900000,
+      "energia": 780000,
+      "gasolina": 190000
+     },
+     "tempo_s": 33180,
+     "poder": 56160
+    },
+    {
+     "nv": 20,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 20,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 5300000,
+      "dinheiro": 5300000,
+      "energia": 1000000,
+      "gasolina": 260000
+     },
+     "tempo_s": 41460,
+     "poder": 64770
+    },
+    {
+     "nv": 21,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 21,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 6800000,
+      "dinheiro": 6800000,
+      "energia": 1300000,
+      "gasolina": 340000
+     },
+     "tempo_s": 53910,
+     "poder": 73380
+    },
+    {
+     "nv": 22,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 22,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 9000000,
+      "dinheiro": 9000000,
+      "energia": 1800000,
+      "gasolina": 450000
+     },
+     "tempo_s": 80880,
+     "poder": 86295
+    },
+    {
+     "nv": 23,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 23,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 11000000,
+      "dinheiro": 11000000,
+      "energia": 2200000,
+      "gasolina": 560000
+     },
+     "tempo_s": 113220,
+     "poder": 99210
+    },
+    {
+     "nv": 24,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 24,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 15000000,
+      "dinheiro": 15000000,
+      "energia": 3000000,
+      "gasolina": 750000
+     },
+     "tempo_s": 158520,
+     "poder": 112125
+    },
+    {
+     "nv": 25,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 25,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 20000000,
+      "dinheiro": 20000000,
+      "energia": 4000000,
+      "gasolina": 1000000
+     },
+     "tempo_s": 221940,
+     "poder": 125040
+    },
+    {
+     "nv": 26,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 26,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 26000000,
+      "dinheiro": 26000000,
+      "energia": 5200000,
+      "gasolina": 1300000
+     },
+     "tempo_s": 255240,
+     "poder": 144015
+    },
+    {
+     "nv": 27,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 27,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 37000000,
+      "dinheiro": 37000000,
+      "energia": 7400000,
+      "gasolina": 1800000
+     },
+     "tempo_s": 306240,
+     "poder": 162990
+    },
+    {
+     "nv": 28,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 28,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 49000000,
+      "dinheiro": 49000000,
+      "energia": 9900000,
+      "gasolina": 2400000
+     },
+     "tempo_s": 352200,
+     "poder": 181965
+    },
+    {
+     "nv": 29,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 29,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 61000000,
+      "dinheiro": 61000000,
+      "energia": 12000000,
+      "gasolina": 3000000
+     },
+     "tempo_s": 405060,
+     "poder": 200940
+    },
+    {
+     "nv": 30,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 30,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 75000000,
+      "dinheiro": 75000000,
+      "energia": 15000000,
+      "gasolina": 3700000
+     },
+     "tempo_s": 486060,
+     "poder": 228525
+    }
+   ]
+  },
+  "reception": {
+   "nome": "Recepção",
+   "icone": "https://policechief-wiki.com/assets/library/buildings/building_icon_reception.png",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-reception/index.html",
+   "niveis": [
+    {
+     "nv": 1,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 1,
+       "slug": "office"
+      }
+     ],
+     "custo": null,
+     "tempo_s": null,
+     "poder": 100
+    },
+    {
+     "nv": 2,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 2,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 50
+     },
+     "tempo_s": 9,
+     "poder": 190
+    },
+    {
+     "nv": 3,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 3,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 240
+     },
+     "tempo_s": 45,
+     "poder": 325
+    },
+    {
+     "nv": 4,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 4,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 540,
+      "energia": 105
+     },
+     "tempo_s": 135,
+     "poder": 505
+    },
+    {
+     "nv": 5,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 5,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 2200,
+      "energia": 455
+     },
+     "tempo_s": 270,
+     "poder": 775
+    },
+    {
+     "nv": 6,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 6,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 5700,
+      "energia": 1100,
+      "gasolina": 285
+     },
+     "tempo_s": 540,
+     "poder": 1180
+    },
+    {
+     "nv": 7,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 7,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 20000,
+      "energia": 4100,
+      "gasolina": 1000
+     },
+     "tempo_s": 1080,
+     "poder": 1765
+    },
+    {
+     "nv": 8,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 37000,
+      "energia": 7500,
+      "gasolina": 1800
+     },
+     "tempo_s": 1620,
+     "poder": 2350
+    },
+    {
+     "nv": 9,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 78000,
+      "energia": 15000,
+      "gasolina": 3900
+     },
+     "tempo_s": 2430,
+     "poder": 2935
+    },
+    {
+     "nv": 10,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 10,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 130000,
+      "energia": 27000,
+      "gasolina": 6900
+     },
+     "tempo_s": 3240,
+     "poder": 3785
+    }
+   ]
+  },
+  "detective": {
+   "nome": "Divisão de Detetives",
+   "icone": "https://policechief-wiki.com/assets/library/buildings/building_icon_detective.png",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-detective/index.html",
+   "niveis": [
+    {
+     "nv": 1,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 1,
+       "slug": "office"
+      }
+     ],
+     "custo": null,
+     "tempo_s": null,
+     "poder": 100
+    },
+    {
+     "nv": 2,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 2,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 50
+     },
+     "tempo_s": 9,
+     "poder": 190
+    },
+    {
+     "nv": 3,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 3,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 240
+     },
+     "tempo_s": 45,
+     "poder": 325
+    },
+    {
+     "nv": 4,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 4,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 540,
+      "energia": 105
+     },
+     "tempo_s": 135,
+     "poder": 505
+    },
+    {
+     "nv": 5,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 5,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 2200,
+      "energia": 455
+     },
+     "tempo_s": 270,
+     "poder": 775
+    },
+    {
+     "nv": 6,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 6,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 5700,
+      "energia": 1100,
+      "gasolina": 285
+     },
+     "tempo_s": 540,
+     "poder": 1180
+    },
+    {
+     "nv": 7,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 7,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 20000,
+      "energia": 4100,
+      "gasolina": 1000
+     },
+     "tempo_s": 1080,
+     "poder": 1765
+    },
+    {
+     "nv": 8,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 37000,
+      "energia": 7500,
+      "gasolina": 1800
+     },
+     "tempo_s": 1620,
+     "poder": 2350
+    },
+    {
+     "nv": 9,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 78000,
+      "energia": 15000,
+      "gasolina": 3900
+     },
+     "tempo_s": 2430,
+     "poder": 2935
+    },
+    {
+     "nv": 10,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 10,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 130000,
+      "energia": 27000,
+      "gasolina": 6900
+     },
+     "tempo_s": 3240,
+     "poder": 3785
+    }
+   ]
+  },
+  "patrol": {
+   "nome": "Setor de Patrulha",
+   "icone": "https://policechief-wiki.com/assets/library/buildings/building_icon_patrol.png",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-patrol/index.html",
+   "niveis": [
+    {
+     "nv": 1,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 1,
+       "slug": "office"
+      }
+     ],
+     "custo": null,
+     "tempo_s": null,
+     "poder": 100
+    },
+    {
+     "nv": 2,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 2,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 35
+     },
+     "tempo_s": 9,
+     "poder": 190
+    },
+    {
+     "nv": 3,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 3,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 160
+     },
+     "tempo_s": 45,
+     "poder": 325
+    },
+    {
+     "nv": 4,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 4,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 360,
+      "energia": 70
+     },
+     "tempo_s": 135,
+     "poder": 505
+    },
+    {
+     "nv": 5,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 5,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 1500,
+      "energia": 300
+     },
+     "tempo_s": 270,
+     "poder": 775
+    },
+    {
+     "nv": 6,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 6,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 3800,
+      "energia": 765,
+      "gasolina": 190
+     },
+     "tempo_s": 540,
+     "poder": 1180
+    },
+    {
+     "nv": 7,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 7,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 13000,
+      "energia": 2700,
+      "gasolina": 690
+     },
+     "tempo_s": 1080,
+     "poder": 1765
+    },
+    {
+     "nv": 8,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 25000,
+      "energia": 5000,
+      "gasolina": 1200
+     },
+     "tempo_s": 1620,
+     "poder": 2350
+    },
+    {
+     "nv": 9,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 52000,
+      "energia": 10000,
+      "gasolina": 2600
+     },
+     "tempo_s": 2430,
+     "poder": 2935
+    },
+    {
+     "nv": 10,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 10,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 92000,
+      "energia": 18000,
+      "gasolina": 4600
+     },
+     "tempo_s": 3240,
+     "poder": 3785
+    }
+   ]
+  },
+  "garage": {
+   "nome": "Garagem",
+   "icone": "https://policechief-wiki.com/assets/library/buildings/building_icon_garage.png",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-garage/index.html",
+   "niveis": [
+    {
+     "nv": 1,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 1,
+       "slug": "office"
+      }
+     ],
+     "custo": null,
+     "tempo_s": null,
+     "poder": 100
+    },
+    {
+     "nv": 2,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 2,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 35
+     },
+     "tempo_s": 9,
+     "poder": 190
+    },
+    {
+     "nv": 3,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 3,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 160
+     },
+     "tempo_s": 45,
+     "poder": 325
+    },
+    {
+     "nv": 4,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 4,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 360,
+      "energia": 70
+     },
+     "tempo_s": 135,
+     "poder": 505
+    },
+    {
+     "nv": 5,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 5,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 1500,
+      "energia": 300
+     },
+     "tempo_s": 270,
+     "poder": 775
+    },
+    {
+     "nv": 6,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 6,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 3800,
+      "energia": 765,
+      "gasolina": 190
+     },
+     "tempo_s": 540,
+     "poder": 1180
+    },
+    {
+     "nv": 7,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 7,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 13000,
+      "energia": 2700,
+      "gasolina": 690
+     },
+     "tempo_s": 1080,
+     "poder": 1765
+    },
+    {
+     "nv": 8,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 25000,
+      "energia": 5000,
+      "gasolina": 1200
+     },
+     "tempo_s": 1620,
+     "poder": 2350
+    },
+    {
+     "nv": 9,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 52000,
+      "energia": 10000,
+      "gasolina": 2600
+     },
+     "tempo_s": 2430,
+     "poder": 2935
+    },
+    {
+     "nv": 10,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 10,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 92000,
+      "energia": 18000,
+      "gasolina": 4600
+     },
+     "tempo_s": 3240,
+     "poder": 3785
+    }
+   ]
+  },
+  "equipment": {
+   "nome": "Arsenal",
+   "icone": "https://policechief-wiki.com/assets/library/buildings/building_icon_armory.png",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-equipment/index.html",
+   "niveis": [
+    {
+     "nv": 1,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 2,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 20
+     },
+     "tempo_s": 2,
+     "poder": 40
+    },
+    {
+     "nv": 2,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 2,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 45
+     },
+     "tempo_s": 3,
+     "poder": 76
+    },
+    {
+     "nv": 3,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 3,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 200
+     },
+     "tempo_s": 10,
+     "poder": 130
+    },
+    {
+     "nv": 4,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 4,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 450,
+      "energia": 90
+     },
+     "tempo_s": 35,
+     "poder": 202
+    },
+    {
+     "nv": 5,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 5,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 1900,
+      "energia": 380
+     },
+     "tempo_s": 70,
+     "poder": 310
+    },
+    {
+     "nv": 6,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 6,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 4800,
+      "energia": 960,
+      "gasolina": 240
+     },
+     "tempo_s": 140,
+     "poder": 472
+    },
+    {
+     "nv": 7,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 7,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 17000,
+      "energia": 3400,
+      "gasolina": 865
+     },
+     "tempo_s": 285,
+     "poder": 706
+    },
+    {
+     "nv": 8,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 31000,
+      "energia": 6300,
+      "gasolina": 1500
+     },
+     "tempo_s": 430,
+     "poder": 940
+    },
+    {
+     "nv": 9,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 65000,
+      "energia": 13000,
+      "gasolina": 3200
+     },
+     "tempo_s": 630,
+     "poder": 1174
+    },
+    {
+     "nv": 10,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 10,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 110000,
+      "energia": 23000,
+      "gasolina": 5700
+     },
+     "tempo_s": 840,
+     "poder": 1514
+    },
+    {
+     "nv": 11,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 11,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 110000,
+      "dinheiro": 110000,
+      "energia": 23000,
+      "gasolina": 5900
+     },
+     "tempo_s": 1080,
+     "poder": 1854
+    },
+    {
+     "nv": 12,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 12,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 150000,
+      "dinheiro": 150000,
+      "energia": 30000,
+      "gasolina": 7500
+     },
+     "tempo_s": 1290,
+     "poder": 2194
+    },
+    {
+     "nv": 13,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 13,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 210000,
+      "dinheiro": 210000,
+      "energia": 42000,
+      "gasolina": 10000
+     },
+     "tempo_s": 1560,
+     "poder": 2768
+    },
+    {
+     "nv": 14,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 14,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 280000,
+      "dinheiro": 280000,
+      "energia": 56000,
+      "gasolina": 14000
+     },
+     "tempo_s": 2010,
+     "poder": 3342
+    },
+    {
+     "nv": 15,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 15,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 410000,
+      "dinheiro": 410000,
+      "energia": 83000,
+      "gasolina": 20000
+     },
+     "tempo_s": 2580,
+     "poder": 3916
+    },
+    {
+     "nv": 16,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 16,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 530000,
+      "dinheiro": 530000,
+      "energia": 100000,
+      "gasolina": 26000
+     },
+     "tempo_s": 4380,
+     "poder": 4724
+    },
+    {
+     "nv": 17,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 17,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 830000,
+      "dinheiro": 830000,
+      "energia": 160000,
+      "gasolina": 41000
+     },
+     "tempo_s": 5250,
+     "poder": 5532
+    },
+    {
+     "nv": 18,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 18,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 1100000,
+      "dinheiro": 1100000,
+      "energia": 220000,
+      "gasolina": 56000
+     },
+     "tempo_s": 6300,
+     "poder": 6340
+    },
+    {
+     "nv": 19,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 19,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 1400000,
+      "dinheiro": 1400000,
+      "energia": 280000,
+      "gasolina": 70000
+     },
+     "tempo_s": 9480,
+     "poder": 7488
+    },
+    {
+     "nv": 20,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 20,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 1900000,
+      "dinheiro": 1900000,
+      "energia": 380000,
+      "gasolina": 96000
+     },
+     "tempo_s": 11850,
+     "poder": 8636
+    },
+    {
+     "nv": 21,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 21,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 2400000,
+      "dinheiro": 2400000,
+      "energia": 490000,
+      "gasolina": 120000
+     },
+     "tempo_s": 15390,
+     "poder": 9784
+    },
+    {
+     "nv": 22,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 22,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 3200000,
+      "dinheiro": 3200000,
+      "energia": 640000,
+      "gasolina": 160000
+     },
+     "tempo_s": 23100,
+     "poder": 11506
+    },
+    {
+     "nv": 23,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 23,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 4000000,
+      "dinheiro": 4000000,
+      "energia": 800000,
+      "gasolina": 200000
+     },
+     "tempo_s": 32340,
+     "poder": 13228
+    },
+    {
+     "nv": 24,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 24,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 5400000,
+      "dinheiro": 5400000,
+      "energia": 1000000,
+      "gasolina": 270000
+     },
+     "tempo_s": 45270,
+     "poder": 14950
+    },
+    {
+     "nv": 25,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 25,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 7300000,
+      "dinheiro": 7300000,
+      "energia": 1400000,
+      "gasolina": 360000
+     },
+     "tempo_s": 63390,
+     "poder": 16672
+    },
+    {
+     "nv": 26,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 26,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 9400000,
+      "dinheiro": 9400000,
+      "energia": 1800000,
+      "gasolina": 470000
+     },
+     "tempo_s": 72900,
+     "poder": 19202
+    },
+    {
+     "nv": 27,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 27,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 13000000,
+      "dinheiro": 13000000,
+      "energia": 2600000,
+      "gasolina": 670000
+     },
+     "tempo_s": 87480,
+     "poder": 21732
+    },
+    {
+     "nv": 28,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 28,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 17000000,
+      "dinheiro": 17000000,
+      "energia": 3500000,
+      "gasolina": 890000
+     },
+     "tempo_s": 100620,
+     "poder": 24262
+    },
+    {
+     "nv": 29,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 29,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 22000000,
+      "dinheiro": 22000000,
+      "energia": 4400000,
+      "gasolina": 1100000
+     },
+     "tempo_s": 115680,
+     "poder": 26792
+    },
+    {
+     "nv": 30,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 30,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 27000000,
+      "dinheiro": 27000000,
+      "energia": 5400000,
+      "gasolina": 1300000
+     },
+     "tempo_s": 138840,
+     "poder": 30470
+    }
+   ]
+  },
+  "detention": {
+   "nome": "Cela de Detenção",
+   "icone": "https://policechief-wiki.com/assets/library/buildings/building_icon_policecell.png",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-detention/index.html",
+   "niveis": [
+    {
+     "nv": 1,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 1,
+       "slug": "office"
+      }
+     ],
+     "custo": null,
+     "tempo_s": null,
+     "poder": 40
+    },
+    {
+     "nv": 2,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 2,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 45
+     },
+     "tempo_s": 3,
+     "poder": 76
+    },
+    {
+     "nv": 3,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 3,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 200
+     },
+     "tempo_s": 10,
+     "poder": 130
+    },
+    {
+     "nv": 4,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 4,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 450,
+      "energia": 90
+     },
+     "tempo_s": 35,
+     "poder": 202
+    },
+    {
+     "nv": 5,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 5,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 1900,
+      "energia": 380
+     },
+     "tempo_s": 70,
+     "poder": 310
+    },
+    {
+     "nv": 6,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 6,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 4800,
+      "energia": 960,
+      "gasolina": 240
+     },
+     "tempo_s": 140,
+     "poder": 472
+    },
+    {
+     "nv": 7,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 7,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 17000,
+      "energia": 3400,
+      "gasolina": 865
+     },
+     "tempo_s": 285,
+     "poder": 706
+    },
+    {
+     "nv": 8,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 31000,
+      "energia": 6300,
+      "gasolina": 1500
+     },
+     "tempo_s": 430,
+     "poder": 940
+    },
+    {
+     "nv": 9,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 65000,
+      "energia": 13000,
+      "gasolina": 3200
+     },
+     "tempo_s": 630,
+     "poder": 1174
+    },
+    {
+     "nv": 10,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 10,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 110000,
+      "energia": 23000,
+      "gasolina": 5700
+     },
+     "tempo_s": 840,
+     "poder": 1514
+    },
+    {
+     "nv": 11,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 11,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 110000,
+      "dinheiro": 110000,
+      "energia": 23000,
+      "gasolina": 5900
+     },
+     "tempo_s": 1080,
+     "poder": 1854
+    },
+    {
+     "nv": 12,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 12,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 150000,
+      "dinheiro": 150000,
+      "energia": 30000,
+      "gasolina": 7500
+     },
+     "tempo_s": 1290,
+     "poder": 2194
+    },
+    {
+     "nv": 13,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 13,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 210000,
+      "dinheiro": 210000,
+      "energia": 42000,
+      "gasolina": 10000
+     },
+     "tempo_s": 1560,
+     "poder": 2768
+    },
+    {
+     "nv": 14,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 14,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 280000,
+      "dinheiro": 280000,
+      "energia": 56000,
+      "gasolina": 14000
+     },
+     "tempo_s": 2010,
+     "poder": 3342
+    },
+    {
+     "nv": 15,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 15,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 410000,
+      "dinheiro": 410000,
+      "energia": 83000,
+      "gasolina": 20000
+     },
+     "tempo_s": 2580,
+     "poder": 3916
+    },
+    {
+     "nv": 16,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 16,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 530000,
+      "dinheiro": 530000,
+      "energia": 100000,
+      "gasolina": 26000
+     },
+     "tempo_s": 4380,
+     "poder": 4724
+    },
+    {
+     "nv": 17,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 17,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 830000,
+      "dinheiro": 830000,
+      "energia": 160000,
+      "gasolina": 41000
+     },
+     "tempo_s": 5250,
+     "poder": 5532
+    },
+    {
+     "nv": 18,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 18,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 1100000,
+      "dinheiro": 1100000,
+      "energia": 220000,
+      "gasolina": 56000
+     },
+     "tempo_s": 6300,
+     "poder": 6340
+    },
+    {
+     "nv": 19,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 19,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 1400000,
+      "dinheiro": 1400000,
+      "energia": 280000,
+      "gasolina": 70000
+     },
+     "tempo_s": 9480,
+     "poder": 7488
+    },
+    {
+     "nv": 20,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 20,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 1900000,
+      "dinheiro": 1900000,
+      "energia": 380000,
+      "gasolina": 96000
+     },
+     "tempo_s": 11850,
+     "poder": 8636
+    },
+    {
+     "nv": 21,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 21,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 2400000,
+      "dinheiro": 2400000,
+      "energia": 490000,
+      "gasolina": 120000
+     },
+     "tempo_s": 15390,
+     "poder": 9784
+    },
+    {
+     "nv": 22,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 22,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 3200000,
+      "dinheiro": 3200000,
+      "energia": 640000,
+      "gasolina": 160000
+     },
+     "tempo_s": 23100,
+     "poder": 11506
+    },
+    {
+     "nv": 23,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 23,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 4000000,
+      "dinheiro": 4000000,
+      "energia": 800000,
+      "gasolina": 200000
+     },
+     "tempo_s": 32340,
+     "poder": 13228
+    },
+    {
+     "nv": 24,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 24,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 5400000,
+      "dinheiro": 5400000,
+      "energia": 1000000,
+      "gasolina": 270000
+     },
+     "tempo_s": 45270,
+     "poder": 14950
+    },
+    {
+     "nv": 25,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 25,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 7300000,
+      "dinheiro": 7300000,
+      "energia": 1400000,
+      "gasolina": 360000
+     },
+     "tempo_s": 63390,
+     "poder": 16672
+    },
+    {
+     "nv": 26,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 26,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 9400000,
+      "dinheiro": 9400000,
+      "energia": 1800000,
+      "gasolina": 470000
+     },
+     "tempo_s": 72900,
+     "poder": 19202
+    },
+    {
+     "nv": 27,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 27,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 13000000,
+      "dinheiro": 13000000,
+      "energia": 2600000,
+      "gasolina": 670000
+     },
+     "tempo_s": 87480,
+     "poder": 21732
+    },
+    {
+     "nv": 28,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 28,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 17000000,
+      "dinheiro": 17000000,
+      "energia": 3500000,
+      "gasolina": 890000
+     },
+     "tempo_s": 100620,
+     "poder": 24262
+    },
+    {
+     "nv": 29,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 29,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 22000000,
+      "dinheiro": 22000000,
+      "energia": 4400000,
+      "gasolina": 1100000
+     },
+     "tempo_s": 115680,
+     "poder": 26792
+    },
+    {
+     "nv": 30,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 30,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 27000000,
+      "dinheiro": 27000000,
+      "energia": 5400000,
+      "gasolina": 1300000
+     },
+     "tempo_s": 138840,
+     "poder": 30470
+    }
+   ]
+  },
+  "gas-station": {
+   "nome": "Posto de Combustível",
+   "icone": "https://policechief-wiki.com/assets/library/buildings/building_icon_gasstation.png",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-gas-station/index.html",
+   "niveis": [
+    {
+     "nv": 1,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 5,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 20
+     },
+     "tempo_s": 2,
+     "poder": 40
+    },
+    {
+     "nv": 2,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 5,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 45
+     },
+     "tempo_s": 3,
+     "poder": 76
+    },
+    {
+     "nv": 3,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 5,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 200
+     },
+     "tempo_s": 10,
+     "poder": 130
+    },
+    {
+     "nv": 4,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 5,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 450,
+      "energia": 90
+     },
+     "tempo_s": 35,
+     "poder": 202
+    },
+    {
+     "nv": 5,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 5,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 1900,
+      "energia": 380
+     },
+     "tempo_s": 70,
+     "poder": 310
+    },
+    {
+     "nv": 6,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 6,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 4800,
+      "energia": 960,
+      "gasolina": 240
+     },
+     "tempo_s": 140,
+     "poder": 472
+    },
+    {
+     "nv": 7,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 7,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 17000,
+      "energia": 3400,
+      "gasolina": 865
+     },
+     "tempo_s": 285,
+     "poder": 706
+    },
+    {
+     "nv": 8,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 31000,
+      "energia": 6300,
+      "gasolina": 1500
+     },
+     "tempo_s": 430,
+     "poder": 940
+    },
+    {
+     "nv": 9,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 65000,
+      "energia": 13000,
+      "gasolina": 3200
+     },
+     "tempo_s": 630,
+     "poder": 1174
+    },
+    {
+     "nv": 10,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 10,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 110000,
+      "energia": 23000,
+      "gasolina": 5700
+     },
+     "tempo_s": 840,
+     "poder": 1514
+    },
+    {
+     "nv": 11,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 11,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 110000,
+      "dinheiro": 110000,
+      "energia": 23000,
+      "gasolina": 5900
+     },
+     "tempo_s": 1080,
+     "poder": 1854
+    },
+    {
+     "nv": 12,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 12,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 150000,
+      "dinheiro": 150000,
+      "energia": 30000,
+      "gasolina": 7500
+     },
+     "tempo_s": 1290,
+     "poder": 2194
+    },
+    {
+     "nv": 13,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 13,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 210000,
+      "dinheiro": 210000,
+      "energia": 42000,
+      "gasolina": 10000
+     },
+     "tempo_s": 1560,
+     "poder": 2768
+    },
+    {
+     "nv": 14,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 14,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 280000,
+      "dinheiro": 280000,
+      "energia": 56000,
+      "gasolina": 14000
+     },
+     "tempo_s": 2010,
+     "poder": 3342
+    },
+    {
+     "nv": 15,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 15,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 410000,
+      "dinheiro": 410000,
+      "energia": 83000,
+      "gasolina": 20000
+     },
+     "tempo_s": 2580,
+     "poder": 3916
+    },
+    {
+     "nv": 16,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 16,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 530000,
+      "dinheiro": 530000,
+      "energia": 100000,
+      "gasolina": 26000
+     },
+     "tempo_s": 4380,
+     "poder": 4724
+    },
+    {
+     "nv": 17,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 17,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 830000,
+      "dinheiro": 830000,
+      "energia": 160000,
+      "gasolina": 41000
+     },
+     "tempo_s": 5250,
+     "poder": 5532
+    },
+    {
+     "nv": 18,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 18,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 1100000,
+      "dinheiro": 1100000,
+      "energia": 220000,
+      "gasolina": 56000
+     },
+     "tempo_s": 6300,
+     "poder": 6340
+    },
+    {
+     "nv": 19,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 19,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 1400000,
+      "dinheiro": 1400000,
+      "energia": 280000,
+      "gasolina": 70000
+     },
+     "tempo_s": 9480,
+     "poder": 7488
+    },
+    {
+     "nv": 20,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 20,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 1900000,
+      "dinheiro": 1900000,
+      "energia": 380000,
+      "gasolina": 96000
+     },
+     "tempo_s": 11850,
+     "poder": 8636
+    },
+    {
+     "nv": 21,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 21,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 2400000,
+      "dinheiro": 2400000,
+      "energia": 490000,
+      "gasolina": 120000
+     },
+     "tempo_s": 15390,
+     "poder": 9784
+    },
+    {
+     "nv": 22,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 22,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 3200000,
+      "dinheiro": 3200000,
+      "energia": 640000,
+      "gasolina": 160000
+     },
+     "tempo_s": 23100,
+     "poder": 11506
+    },
+    {
+     "nv": 23,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 23,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 4000000,
+      "dinheiro": 4000000,
+      "energia": 800000,
+      "gasolina": 200000
+     },
+     "tempo_s": 32340,
+     "poder": 13228
+    },
+    {
+     "nv": 24,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 24,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 5400000,
+      "dinheiro": 5400000,
+      "energia": 1000000,
+      "gasolina": 270000
+     },
+     "tempo_s": 45270,
+     "poder": 14950
+    },
+    {
+     "nv": 25,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 25,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 7300000,
+      "dinheiro": 7300000,
+      "energia": 1400000,
+      "gasolina": 360000
+     },
+     "tempo_s": 63390,
+     "poder": 16672
+    },
+    {
+     "nv": 26,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 26,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 9400000,
+      "dinheiro": 9400000,
+      "energia": 1800000,
+      "gasolina": 470000
+     },
+     "tempo_s": 72900,
+     "poder": 19202
+    },
+    {
+     "nv": 27,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 27,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 13000000,
+      "dinheiro": 13000000,
+      "energia": 2600000,
+      "gasolina": 670000
+     },
+     "tempo_s": 87480,
+     "poder": 21732
+    },
+    {
+     "nv": 28,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 28,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 17000000,
+      "dinheiro": 17000000,
+      "energia": 3500000,
+      "gasolina": 890000
+     },
+     "tempo_s": 100620,
+     "poder": 24262
+    },
+    {
+     "nv": 29,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 29,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 22000000,
+      "dinheiro": 22000000,
+      "energia": 4400000,
+      "gasolina": 1100000
+     },
+     "tempo_s": 115680,
+     "poder": 26792
+    },
+    {
+     "nv": 30,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 30,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 27000000,
+      "dinheiro": 27000000,
+      "energia": 5400000,
+      "gasolina": 1300000
+     },
+     "tempo_s": 138840,
+     "poder": 30470
+    }
+   ]
+  },
+  "generator": {
+   "nome": "Sala do Gerador",
+   "icone": "https://policechief-wiki.com/assets/library/buildings/building_icon_electricity.png",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-generator/index.html",
+   "niveis": [
+    {
+     "nv": 1,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 3,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 20
+     },
+     "tempo_s": 2,
+     "poder": 40
+    },
+    {
+     "nv": 2,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 3,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 45
+     },
+     "tempo_s": 3,
+     "poder": 76
+    },
+    {
+     "nv": 3,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 3,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 200
+     },
+     "tempo_s": 10,
+     "poder": 130
+    },
+    {
+     "nv": 4,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 4,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 450,
+      "energia": 90
+     },
+     "tempo_s": 35,
+     "poder": 202
+    },
+    {
+     "nv": 5,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 5,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 1900,
+      "energia": 380
+     },
+     "tempo_s": 70,
+     "poder": 310
+    },
+    {
+     "nv": 6,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 6,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 4800,
+      "energia": 960,
+      "gasolina": 240
+     },
+     "tempo_s": 140,
+     "poder": 472
+    },
+    {
+     "nv": 7,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 7,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 17000,
+      "energia": 3400,
+      "gasolina": 865
+     },
+     "tempo_s": 285,
+     "poder": 706
+    },
+    {
+     "nv": 8,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 31000,
+      "energia": 6300,
+      "gasolina": 1500
+     },
+     "tempo_s": 430,
+     "poder": 940
+    },
+    {
+     "nv": 9,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 9,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 65000,
+      "energia": 13000,
+      "gasolina": 3200
+     },
+     "tempo_s": 630,
+     "poder": 1174
+    },
+    {
+     "nv": 10,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 10,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 110000,
+      "energia": 23000,
+      "gasolina": 5700
+     },
+     "tempo_s": 840,
+     "poder": 1514
+    },
+    {
+     "nv": 11,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 11,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 110000,
+      "dinheiro": 110000,
+      "energia": 23000,
+      "gasolina": 5900
+     },
+     "tempo_s": 1080,
+     "poder": 1854
+    },
+    {
+     "nv": 12,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 12,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 150000,
+      "dinheiro": 150000,
+      "energia": 30000,
+      "gasolina": 7500
+     },
+     "tempo_s": 1290,
+     "poder": 2194
+    },
+    {
+     "nv": 13,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 13,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 210000,
+      "dinheiro": 210000,
+      "energia": 42000,
+      "gasolina": 10000
+     },
+     "tempo_s": 1560,
+     "poder": 2768
+    },
+    {
+     "nv": 14,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 14,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 280000,
+      "dinheiro": 280000,
+      "energia": 56000,
+      "gasolina": 14000
+     },
+     "tempo_s": 2010,
+     "poder": 3342
+    },
+    {
+     "nv": 15,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 15,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 410000,
+      "dinheiro": 410000,
+      "energia": 83000,
+      "gasolina": 20000
+     },
+     "tempo_s": 2580,
+     "poder": 3916
+    },
+    {
+     "nv": 16,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 16,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 530000,
+      "dinheiro": 530000,
+      "energia": 100000,
+      "gasolina": 26000
+     },
+     "tempo_s": 4380,
+     "poder": 4724
+    },
+    {
+     "nv": 17,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 17,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 830000,
+      "dinheiro": 830000,
+      "energia": 160000,
+      "gasolina": 41000
+     },
+     "tempo_s": 5250,
+     "poder": 5532
+    },
+    {
+     "nv": 18,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 18,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 1100000,
+      "dinheiro": 1100000,
+      "energia": 220000,
+      "gasolina": 56000
+     },
+     "tempo_s": 6300,
+     "poder": 6340
+    },
+    {
+     "nv": 19,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 19,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 1400000,
+      "dinheiro": 1400000,
+      "energia": 280000,
+      "gasolina": 70000
+     },
+     "tempo_s": 9480,
+     "poder": 7488
+    },
+    {
+     "nv": 20,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 20,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 1900000,
+      "dinheiro": 1900000,
+      "energia": 380000,
+      "gasolina": 96000
+     },
+     "tempo_s": 11850,
+     "poder": 8636
+    },
+    {
+     "nv": 21,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 21,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 2400000,
+      "dinheiro": 2400000,
+      "energia": 490000,
+      "gasolina": 120000
+     },
+     "tempo_s": 15390,
+     "poder": 9784
+    },
+    {
+     "nv": 22,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 22,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 3200000,
+      "dinheiro": 3200000,
+      "energia": 640000,
+      "gasolina": 160000
+     },
+     "tempo_s": 23100,
+     "poder": 11506
+    },
+    {
+     "nv": 23,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 23,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 4000000,
+      "dinheiro": 4000000,
+      "energia": 800000,
+      "gasolina": 200000
+     },
+     "tempo_s": 32340,
+     "poder": 13228
+    },
+    {
+     "nv": 24,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 24,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 5400000,
+      "dinheiro": 5400000,
+      "energia": 1000000,
+      "gasolina": 270000
+     },
+     "tempo_s": 45270,
+     "poder": 14950
+    },
+    {
+     "nv": 25,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 25,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 7300000,
+      "dinheiro": 7300000,
+      "energia": 1400000,
+      "gasolina": 360000
+     },
+     "tempo_s": 63390,
+     "poder": 16672
+    },
+    {
+     "nv": 26,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 26,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 9400000,
+      "dinheiro": 9400000,
+      "energia": 1800000,
+      "gasolina": 470000
+     },
+     "tempo_s": 72900,
+     "poder": 19202
+    },
+    {
+     "nv": 27,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 27,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 13000000,
+      "dinheiro": 13000000,
+      "energia": 2600000,
+      "gasolina": 670000
+     },
+     "tempo_s": 87480,
+     "poder": 21732
+    },
+    {
+     "nv": 28,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 28,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 17000000,
+      "dinheiro": 17000000,
+      "energia": 3500000,
+      "gasolina": 890000
+     },
+     "tempo_s": 100620,
+     "poder": 24262
+    },
+    {
+     "nv": 29,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 29,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 22000000,
+      "dinheiro": 22000000,
+      "energia": 4400000,
+      "gasolina": 1100000
+     },
+     "tempo_s": 115680,
+     "poder": 26792
+    },
+    {
+     "nv": 30,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 30,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "municao": 27000000,
+      "dinheiro": 27000000,
+      "energia": 5400000,
+      "gasolina": 1300000
+     },
+     "tempo_s": 138840,
+     "poder": 30470
+    }
+   ]
+  },
+  "press": {
+   "nome": "Sala de Imprensa",
+   "icone": "https://policechief-wiki.com/assets/library/buildings/building_icon_press.png",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-press/index.html",
+   "niveis": [
+    {
+     "nv": 1,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 6,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 20
+     },
+     "tempo_s": 2,
+     "poder": null
+    }
+   ]
+  },
+  "interrogation": {
+   "nome": "Sala de Interrogatório",
+   "icone": "https://policechief-wiki.com/assets/library/buildings/building_icon_interrogation.png",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-interrogation/index.html",
+   "niveis": [
+    {
+     "nv": 1,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 1,
+       "slug": "office"
+      }
+     ],
+     "custo": null,
+     "tempo_s": null,
+     "poder": null
+    }
+   ]
+  },
+  "mailbox": {
+   "nome": "Ouvidoria",
+   "icone": "https://policechief-wiki.com/assets/library/buildings/building_icon_suggestion.png",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-mailbox/index.html",
+   "niveis": [
+    {
+     "nv": 1,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 3,
+       "slug": "office"
+      }
+     ],
+     "custo": null,
+     "tempo_s": null,
+     "poder": null
+    }
+   ]
+  },
+  "arena": {
+   "nome": "Arena",
+   "icone": "https://policechief-wiki.com/assets/library/buildings/building_icon_arena.png",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-arena/index.html",
+   "niveis": [
+    {
+     "nv": 1,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": null,
+     "tempo_s": 1,
+     "poder": null
+    }
+   ]
+  },
+  "recovery-center": {
+   "nome": "Centro de Reabilitação",
+   "icone": "https://policechief-wiki.com/assets/library/buildings/building_icon_sanitarium.png",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-recovery-center/index.html",
+   "niveis": [
+    {
+     "nv": 1,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 11,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 20
+     },
+     "tempo_s": 2,
+     "poder": null
+    }
+   ]
+  },
+  "milestone": {
+   "nome": "Marco",
+   "icone": "https://policechief-wiki.com/assets/library/buildings/building_icon_milestone.png",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-milestone/index.html",
+   "niveis": [
+    {
+     "nv": 1,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 8,
+       "slug": "office"
+      }
+     ],
+     "custo": {
+      "dinheiro": 20
+     },
+     "tempo_s": 2,
+     "poder": null
+    }
+   ]
+  },
+  "k9-tactical-center": {
+   "nome": "Centro Tático Canino",
+   "icone": "https://policechief-wiki.com/assets/library/buildings/building_icon_pet.png",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-k9-tactical-center/index.html",
+   "niveis": [
+    {
+     "nv": 1,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 18,
+       "slug": "office"
+      }
+     ],
+     "custo": null,
+     "tempo_s": 2,
+     "poder": null
+    }
+   ]
+  },
+  "patrol-boat": {
+   "nome": "Cais da Polícia",
+   "icone": "https://policechief-wiki.com/assets/library/buildings/building_small_icon_boat.png",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-patrol-boat/index.html",
+   "niveis": [
+    {
+     "nv": 1,
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 19,
+       "slug": "office"
+      }
+     ],
+     "custo": null,
+     "tempo_s": null,
+     "poder": null
+    }
+   ]
+  }
+ }
+}

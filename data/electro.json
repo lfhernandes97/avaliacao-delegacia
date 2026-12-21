@@ -1,0 +1,1718 @@
+{
+ "fonte": "Wiki oficial de Police Chief (policechief-wiki.com/pt-br)",
+ "extraido_em": "2026-12-21",
+ "licenca": "Dados de jogo da wiki oficial, usados com crédito. Imagens e personagens pertencem aos respectivos titulares.",
+ "obs": "Cada etapa (faixa) tem custo e tempo base POR melhoria; cada melhoria = 1 nível.",
+ "electro": {
+  "office": {
+   "nome": "Gabinete do Chefe",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-fire-office/index.html",
+   "etapas": [
+    {
+     "faixa": "Lv.31–35",
+     "tempo_s_por_melhoria": 604800,
+     "custo_por_melhoria": {
+      "nucleo": 132,
+      "municao": 67000000,
+      "dinheiro": 67000000,
+      "energia": 13000000,
+      "gasolina": 3300000
+     },
+     "req": [
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 30,
+       "slug": "embassy"
+      },
+      {
+       "edificio": "Centro de Pesquisa",
+       "nv": 30,
+       "slug": "research-center"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 31,
+       "etapa": "Eletromagnético 0 · Subetapa 1",
+       "poder": 1580900
+      },
+      {
+       "nv": 32,
+       "etapa": "Eletromagnético 0 · Subetapa 2",
+       "poder": 1638300
+      },
+      {
+       "nv": 33,
+       "etapa": "Eletromagnético 0 · Subetapa 3",
+       "poder": 1695700
+      },
+      {
+       "nv": 34,
+       "etapa": "Eletromagnético 0 · Subetapa 4",
+       "poder": 1753100
+      },
+      {
+       "nv": 35,
+       "etapa": "Eletromagnético 1 · Subetapa 5",
+       "poder": 1810500
+      }
+     ]
+    },
+    {
+     "faixa": "Lv.36–40",
+     "tempo_s_por_melhoria": 777600,
+     "custo_por_melhoria": {
+      "nucleo": 158,
+      "municao": 72000000,
+      "dinheiro": 72000000,
+      "energia": 14000000,
+      "gasolina": 3600000
+     },
+     "req": [
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 35,
+       "etapa": "Eletromagnético 1 · Subetapa 5",
+       "slug": "embassy"
+      },
+      {
+       "edificio": "Divisão de Motociclistas",
+       "nv": 35,
+       "etapa": "Eletromagnético 1 · Subetapa 5",
+       "slug": "biker-barracks"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 36,
+       "etapa": "Eletromagnético 1 · Subetapa 1",
+       "poder": 1867900
+      },
+      {
+       "nv": 37,
+       "etapa": "Eletromagnético 1 · Subetapa 2",
+       "poder": 1925300
+      },
+      {
+       "nv": 38,
+       "etapa": "Eletromagnético 1 · Subetapa 3",
+       "poder": 1982700
+      },
+      {
+       "nv": 39,
+       "etapa": "Eletromagnético 1 · Subetapa 4",
+       "poder": 2040100
+      },
+      {
+       "nv": 40,
+       "etapa": "Eletromagnético 2 · Subetapa 5",
+       "poder": 2097500
+      }
+     ]
+    },
+    {
+     "faixa": "Lv.41–45",
+     "tempo_s_por_melhoria": 950400,
+     "custo_por_melhoria": {
+      "nucleo": 238,
+      "municao": 79000000,
+      "dinheiro": 79000000,
+      "energia": 15000000,
+      "gasolina": 3900000
+     },
+     "req": [
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 40,
+       "etapa": "Eletromagnético 2 · Subetapa 5",
+       "slug": "embassy"
+      },
+      {
+       "edificio": "Divisão de Guardas",
+       "nv": 40,
+       "etapa": "Eletromagnético 2 · Subetapa 5",
+       "slug": "guard-barracks"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 41,
+       "etapa": "Eletromagnético 2 · Subetapa 1",
+       "poder": 2154900
+      },
+      {
+       "nv": 42,
+       "etapa": "Eletromagnético 2 · Subetapa 2",
+       "poder": 2212300
+      },
+      {
+       "nv": 43,
+       "etapa": "Eletromagnético 2 · Subetapa 3",
+       "poder": 2269700
+      },
+      {
+       "nv": 44,
+       "etapa": "Eletromagnético 2 · Subetapa 4",
+       "poder": 2327100
+      },
+      {
+       "nv": 45,
+       "etapa": "Eletromagnético 3 · Subetapa 5",
+       "poder": 2384500
+      }
+     ]
+    },
+    {
+     "faixa": "Lv.46–50",
+     "tempo_s_por_melhoria": 1036800,
+     "custo_por_melhoria": {
+      "nucleo": 280,
+      "municao": 82000000,
+      "dinheiro": 82000000,
+      "energia": 16000000,
+      "gasolina": 4100000
+     },
+     "req": [
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 45,
+       "etapa": "Eletromagnético 3 · Subetapa 5",
+       "slug": "embassy"
+      },
+      {
+       "edificio": "Divisão de Atiradores",
+       "nv": 45,
+       "etapa": "Eletromagnético 3 · Subetapa 5",
+       "slug": "shooter-barracks"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 46,
+       "etapa": "Eletromagnético 3 · Subetapa 1",
+       "poder": 2447700
+      },
+      {
+       "nv": 47,
+       "etapa": "Eletromagnético 3 · Subetapa 2",
+       "poder": 2510900
+      },
+      {
+       "nv": 48,
+       "etapa": "Eletromagnético 3 · Subetapa 3",
+       "poder": 2574100
+      },
+      {
+       "nv": 49,
+       "etapa": "Eletromagnético 3 · Subetapa 4",
+       "poder": 2637300
+      },
+      {
+       "nv": 50,
+       "etapa": "Eletromagnético 4 · Subetapa 5",
+       "poder": 2700500
+      }
+     ]
+    },
+    {
+     "faixa": "Lv.51–55",
+     "tempo_s_por_melhoria": 1209600,
+     "custo_por_melhoria": {
+      "nucleo": 335,
+      "municao": 84000000,
+      "dinheiro": 84000000,
+      "energia": 16000000,
+      "gasolina": 4200000
+     },
+     "req": [
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 50,
+       "etapa": "Eletromagnético 4 · Subetapa 5",
+       "slug": "embassy"
+      },
+      {
+       "edificio": "Divisão de Motociclistas",
+       "nv": 50,
+       "etapa": "Eletromagnético 4 · Subetapa 5",
+       "slug": "biker-barracks"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 51,
+       "etapa": "Eletromagnético 4 · Subetapa 1",
+       "poder": 2763700
+      },
+      {
+       "nv": 52,
+       "etapa": "Eletromagnético 4 · Subetapa 2",
+       "poder": 2826900
+      },
+      {
+       "nv": 53,
+       "etapa": "Eletromagnético 4 · Subetapa 3",
+       "poder": 2890100
+      },
+      {
+       "nv": 54,
+       "etapa": "Eletromagnético 4 · Subetapa 4",
+       "poder": 2953300
+      },
+      {
+       "nv": 55,
+       "etapa": "Eletromagnético 5 · Subetapa 5",
+       "poder": 3016500
+      }
+     ]
+    }
+   ]
+  },
+  "command": {
+   "nome": "Centro de Comando",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-fire-command/index.html",
+   "etapas": [
+    {
+     "faixa": "Lv.31–35",
+     "tempo_s_por_melhoria": 72570,
+     "custo_por_melhoria": {
+      "nucleo": 26,
+      "municao": 20000000,
+      "dinheiro": 20000000,
+      "energia": 4000000,
+      "gasolina": 1000000
+     },
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 35,
+       "etapa": "Eletromagnético 1 · Subetapa 5",
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 35,
+       "etapa": "Eletromagnético 1 · Subetapa 5",
+       "slug": "embassy"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 31,
+       "etapa": "Eletromagnético 0 · Subetapa 1",
+       "poder": 221326
+      },
+      {
+       "nv": 32,
+       "etapa": "Eletromagnético 0 · Subetapa 2",
+       "poder": 229362
+      },
+      {
+       "nv": 33,
+       "etapa": "Eletromagnético 0 · Subetapa 3",
+       "poder": 237398
+      },
+      {
+       "nv": 34,
+       "etapa": "Eletromagnético 0 · Subetapa 4",
+       "poder": 245434
+      },
+      {
+       "nv": 35,
+       "etapa": "Eletromagnético 1 · Subetapa 5",
+       "poder": 253470
+      }
+     ]
+    },
+    {
+     "faixa": "Lv.36–40",
+     "tempo_s_por_melhoria": 93300,
+     "custo_por_melhoria": {
+      "nucleo": 31,
+      "municao": 21000000,
+      "dinheiro": 21000000,
+      "energia": 4300000,
+      "gasolina": 1000000
+     },
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 40,
+       "etapa": "Eletromagnético 2 · Subetapa 5",
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 40,
+       "etapa": "Eletromagnético 2 · Subetapa 5",
+       "slug": "embassy"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 36,
+       "etapa": "Eletromagnético 1 · Subetapa 1",
+       "poder": 261506
+      },
+      {
+       "nv": 37,
+       "etapa": "Eletromagnético 1 · Subetapa 2",
+       "poder": 269542
+      },
+      {
+       "nv": 38,
+       "etapa": "Eletromagnético 1 · Subetapa 3",
+       "poder": 277578
+      },
+      {
+       "nv": 39,
+       "etapa": "Eletromagnético 1 · Subetapa 4",
+       "poder": 285614
+      },
+      {
+       "nv": 40,
+       "etapa": "Eletromagnético 2 · Subetapa 5",
+       "poder": 293650
+      }
+     ]
+    },
+    {
+     "faixa": "Lv.41–45",
+     "tempo_s_por_melhoria": 114000,
+     "custo_por_melhoria": {
+      "nucleo": 47,
+      "municao": 23000000,
+      "dinheiro": 23000000,
+      "energia": 4700000,
+      "gasolina": 1100000
+     },
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 45,
+       "etapa": "Eletromagnético 3 · Subetapa 5",
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 45,
+       "etapa": "Eletromagnético 3 · Subetapa 5",
+       "slug": "embassy"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 41,
+       "etapa": "Eletromagnético 2 · Subetapa 1",
+       "poder": 301686
+      },
+      {
+       "nv": 42,
+       "etapa": "Eletromagnético 2 · Subetapa 2",
+       "poder": 309722
+      },
+      {
+       "nv": 43,
+       "etapa": "Eletromagnético 2 · Subetapa 3",
+       "poder": 317758
+      },
+      {
+       "nv": 44,
+       "etapa": "Eletromagnético 2 · Subetapa 4",
+       "poder": 325794
+      },
+      {
+       "nv": 45,
+       "etapa": "Eletromagnético 3 · Subetapa 5",
+       "poder": 333830
+      }
+     ]
+    },
+    {
+     "faixa": "Lv.46–50",
+     "tempo_s_por_melhoria": 124380,
+     "custo_por_melhoria": {
+      "nucleo": 56,
+      "municao": 24000000,
+      "dinheiro": 24000000,
+      "energia": 4900000,
+      "gasolina": 1200000
+     },
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 50,
+       "etapa": "Eletromagnético 4 · Subetapa 5",
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 50,
+       "etapa": "Eletromagnético 4 · Subetapa 5",
+       "slug": "embassy"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 46,
+       "etapa": "Eletromagnético 3 · Subetapa 1",
+       "poder": 342678
+      },
+      {
+       "nv": 47,
+       "etapa": "Eletromagnético 3 · Subetapa 2",
+       "poder": 351526
+      },
+      {
+       "nv": 48,
+       "etapa": "Eletromagnético 3 · Subetapa 3",
+       "poder": 360374
+      },
+      {
+       "nv": 49,
+       "etapa": "Eletromagnético 3 · Subetapa 4",
+       "poder": 369222
+      },
+      {
+       "nv": 50,
+       "etapa": "Eletromagnético 4 · Subetapa 5",
+       "poder": 378070
+      }
+     ]
+    },
+    {
+     "faixa": "Lv.51–55",
+     "tempo_s_por_melhoria": 145140,
+     "custo_por_melhoria": {
+      "nucleo": 67,
+      "municao": 25000000,
+      "dinheiro": 25000000,
+      "energia": 5000000,
+      "gasolina": 1200000
+     },
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 55,
+       "etapa": "Eletromagnético 5 · Subetapa 5",
+       "slug": "office"
+      },
+      {
+       "edificio": "Centro de Comunicações",
+       "nv": 55,
+       "etapa": "Eletromagnético 5 · Subetapa 5",
+       "slug": "embassy"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 51,
+       "etapa": "Eletromagnético 4 · Subetapa 1",
+       "poder": 386918
+      },
+      {
+       "nv": 52,
+       "etapa": "Eletromagnético 4 · Subetapa 2",
+       "poder": 395766
+      },
+      {
+       "nv": 53,
+       "etapa": "Eletromagnético 4 · Subetapa 3",
+       "poder": 404614
+      },
+      {
+       "nv": 54,
+       "etapa": "Eletromagnético 4 · Subetapa 4",
+       "poder": 413462
+      },
+      {
+       "nv": 55,
+       "etapa": "Eletromagnético 5 · Subetapa 5",
+       "poder": 422310
+      }
+     ]
+    }
+   ]
+  },
+  "embassy": {
+   "nome": "Centro de Comunicações",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-fire-embassy/index.html",
+   "etapas": [
+    {
+     "faixa": "Lv.31–35",
+     "tempo_s_por_melhoria": 399120,
+     "custo_por_melhoria": {
+      "nucleo": 33,
+      "municao": 13000000,
+      "dinheiro": 13000000,
+      "energia": 2700000,
+      "gasolina": 670000
+     },
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 35,
+       "etapa": "Eletromagnético 1 · Subetapa 5",
+       "slug": "office"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 31,
+       "etapa": "Eletromagnético 0 · Subetapa 1",
+       "poder": 347798
+      },
+      {
+       "nv": 32,
+       "etapa": "Eletromagnético 0 · Subetapa 2",
+       "poder": 360426
+      },
+      {
+       "nv": 33,
+       "etapa": "Eletromagnético 0 · Subetapa 3",
+       "poder": 373054
+      },
+      {
+       "nv": 34,
+       "etapa": "Eletromagnético 0 · Subetapa 4",
+       "poder": 385682
+      },
+      {
+       "nv": 35,
+       "etapa": "Eletromagnético 1 · Subetapa 5",
+       "poder": 398310
+      }
+     ]
+    },
+    {
+     "faixa": "Lv.36–40",
+     "tempo_s_por_melhoria": 513180,
+     "custo_por_melhoria": {
+      "nucleo": 39,
+      "municao": 14000000,
+      "dinheiro": 14000000,
+      "energia": 2900000,
+      "gasolina": 720000
+     },
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 40,
+       "etapa": "Eletromagnético 2 · Subetapa 5",
+       "slug": "office"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 36,
+       "etapa": "Eletromagnético 1 · Subetapa 1",
+       "poder": 410938
+      },
+      {
+       "nv": 37,
+       "etapa": "Eletromagnético 1 · Subetapa 2",
+       "poder": 423566
+      },
+      {
+       "nv": 38,
+       "etapa": "Eletromagnético 1 · Subetapa 3",
+       "poder": 436194
+      },
+      {
+       "nv": 39,
+       "etapa": "Eletromagnético 1 · Subetapa 4",
+       "poder": 448822
+      },
+      {
+       "nv": 40,
+       "etapa": "Eletromagnético 2 · Subetapa 5",
+       "poder": 461450
+      }
+     ]
+    },
+    {
+     "faixa": "Lv.41–45",
+     "tempo_s_por_melhoria": 627240,
+     "custo_por_melhoria": {
+      "nucleo": 59,
+      "municao": 15000000,
+      "dinheiro": 15000000,
+      "energia": 3100000,
+      "gasolina": 790000
+     },
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 45,
+       "etapa": "Eletromagnético 3 · Subetapa 5",
+       "slug": "office"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 41,
+       "etapa": "Eletromagnético 2 · Subetapa 1",
+       "poder": 474078
+      },
+      {
+       "nv": 42,
+       "etapa": "Eletromagnético 2 · Subetapa 2",
+       "poder": 486706
+      },
+      {
+       "nv": 43,
+       "etapa": "Eletromagnético 2 · Subetapa 3",
+       "poder": 499334
+      },
+      {
+       "nv": 44,
+       "etapa": "Eletromagnético 2 · Subetapa 4",
+       "poder": 511962
+      },
+      {
+       "nv": 45,
+       "etapa": "Eletromagnético 3 · Subetapa 5",
+       "poder": 524590
+      }
+     ]
+    },
+    {
+     "faixa": "Lv.46–50",
+     "tempo_s_por_melhoria": 684240,
+     "custo_por_melhoria": {
+      "nucleo": 70,
+      "municao": 16000000,
+      "dinheiro": 16000000,
+      "energia": 3200000,
+      "gasolina": 820000
+     },
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 50,
+       "etapa": "Eletromagnético 4 · Subetapa 5",
+       "slug": "office"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 46,
+       "etapa": "Eletromagnético 3 · Subetapa 1",
+       "poder": 538494
+      },
+      {
+       "nv": 47,
+       "etapa": "Eletromagnético 3 · Subetapa 2",
+       "poder": 552398
+      },
+      {
+       "nv": 48,
+       "etapa": "Eletromagnético 3 · Subetapa 3",
+       "poder": 566302
+      },
+      {
+       "nv": 49,
+       "etapa": "Eletromagnético 3 · Subetapa 4",
+       "poder": 580206
+      },
+      {
+       "nv": 50,
+       "etapa": "Eletromagnético 4 · Subetapa 5",
+       "poder": 594110
+      }
+     ]
+    },
+    {
+     "faixa": "Lv.51–55",
+     "tempo_s_por_melhoria": 798300,
+     "custo_por_melhoria": {
+      "nucleo": 83,
+      "municao": 16000000,
+      "dinheiro": 16000000,
+      "energia": 3300000,
+      "gasolina": 840000
+     },
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 55,
+       "etapa": "Eletromagnético 5 · Subetapa 5",
+       "slug": "office"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 51,
+       "etapa": "Eletromagnético 4 · Subetapa 1",
+       "poder": 608014
+      },
+      {
+       "nv": 52,
+       "etapa": "Eletromagnético 4 · Subetapa 2",
+       "poder": 621918
+      },
+      {
+       "nv": 53,
+       "etapa": "Eletromagnético 4 · Subetapa 3",
+       "poder": 635822
+      },
+      {
+       "nv": 54,
+       "etapa": "Eletromagnético 4 · Subetapa 4",
+       "poder": 649726
+      },
+      {
+       "nv": 55,
+       "etapa": "Eletromagnético 5 · Subetapa 5",
+       "poder": 663630
+      }
+     ]
+    }
+   ]
+  },
+  "hospital": {
+   "nome": "Hospital",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-fire-hospital/index.html",
+   "etapas": [
+    {
+     "faixa": "Lv.31–35",
+     "tempo_s_por_melhoria": 84660,
+     "custo_por_melhoria": {
+      "nucleo": 26,
+      "municao": 16000000,
+      "dinheiro": 16000000,
+      "energia": 3300000,
+      "gasolina": 840000
+     },
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 35,
+       "etapa": "Eletromagnético 1 · Subetapa 5",
+       "slug": "office"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 31,
+       "etapa": "Eletromagnético 0 · Subetapa 1",
+       "poder": 237135
+      },
+      {
+       "nv": 32,
+       "etapa": "Eletromagnético 0 · Subetapa 2",
+       "poder": 245745
+      },
+      {
+       "nv": 33,
+       "etapa": "Eletromagnético 0 · Subetapa 3",
+       "poder": 254355
+      },
+      {
+       "nv": 34,
+       "etapa": "Eletromagnético 0 · Subetapa 4",
+       "poder": 262965
+      },
+      {
+       "nv": 35,
+       "etapa": "Eletromagnético 1 · Subetapa 5",
+       "poder": 271575
+      }
+     ]
+    },
+    {
+     "faixa": "Lv.36–40",
+     "tempo_s_por_melhoria": 108840,
+     "custo_por_melhoria": {
+      "nucleo": 31,
+      "municao": 18000000,
+      "dinheiro": 18000000,
+      "energia": 3600000,
+      "gasolina": 900000
+     },
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 40,
+       "etapa": "Eletromagnético 2 · Subetapa 5",
+       "slug": "office"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 36,
+       "etapa": "Eletromagnético 1 · Subetapa 1",
+       "poder": 280185
+      },
+      {
+       "nv": 37,
+       "etapa": "Eletromagnético 1 · Subetapa 2",
+       "poder": 288795
+      },
+      {
+       "nv": 38,
+       "etapa": "Eletromagnético 1 · Subetapa 3",
+       "poder": 297405
+      },
+      {
+       "nv": 39,
+       "etapa": "Eletromagnético 1 · Subetapa 4",
+       "poder": 306015
+      },
+      {
+       "nv": 40,
+       "etapa": "Eletromagnético 2 · Subetapa 5",
+       "poder": 314625
+      }
+     ]
+    },
+    {
+     "faixa": "Lv.41–45",
+     "tempo_s_por_melhoria": 133020,
+     "custo_por_melhoria": {
+      "nucleo": 47,
+      "municao": 19000000,
+      "dinheiro": 19000000,
+      "energia": 3900000,
+      "gasolina": 990000
+     },
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 45,
+       "etapa": "Eletromagnético 3 · Subetapa 5",
+       "slug": "office"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 41,
+       "etapa": "Eletromagnético 2 · Subetapa 1",
+       "poder": 323235
+      },
+      {
+       "nv": 42,
+       "etapa": "Eletromagnético 2 · Subetapa 2",
+       "poder": 331845
+      },
+      {
+       "nv": 43,
+       "etapa": "Eletromagnético 2 · Subetapa 3",
+       "poder": 340455
+      },
+      {
+       "nv": 44,
+       "etapa": "Eletromagnético 2 · Subetapa 4",
+       "poder": 349065
+      },
+      {
+       "nv": 45,
+       "etapa": "Eletromagnético 3 · Subetapa 5",
+       "poder": 357675
+      }
+     ]
+    },
+    {
+     "faixa": "Lv.46–50",
+     "tempo_s_por_melhoria": 145140,
+     "custo_por_melhoria": {
+      "nucleo": 56,
+      "municao": 20000000,
+      "dinheiro": 20000000,
+      "energia": 4100000,
+      "gasolina": 1000000
+     },
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 50,
+       "etapa": "Eletromagnético 4 · Subetapa 5",
+       "slug": "office"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 46,
+       "etapa": "Eletromagnético 3 · Subetapa 1",
+       "poder": 367155
+      },
+      {
+       "nv": 47,
+       "etapa": "Eletromagnético 3 · Subetapa 2",
+       "poder": 376635
+      },
+      {
+       "nv": 48,
+       "etapa": "Eletromagnético 3 · Subetapa 3",
+       "poder": 386115
+      },
+      {
+       "nv": 49,
+       "etapa": "Eletromagnético 3 · Subetapa 4",
+       "poder": 395595
+      },
+      {
+       "nv": 50,
+       "etapa": "Eletromagnético 4 · Subetapa 5",
+       "poder": 405075
+      }
+     ]
+    },
+    {
+     "faixa": "Lv.51–55",
+     "tempo_s_por_melhoria": 169320,
+     "custo_por_melhoria": {
+      "nucleo": 67,
+      "municao": 21000000,
+      "dinheiro": 21000000,
+      "energia": 4200000,
+      "gasolina": 1000000
+     },
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 55,
+       "etapa": "Eletromagnético 5 · Subetapa 5",
+       "slug": "office"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 51,
+       "etapa": "Eletromagnético 4 · Subetapa 1",
+       "poder": 414555
+      },
+      {
+       "nv": 52,
+       "etapa": "Eletromagnético 4 · Subetapa 2",
+       "poder": 424035
+      },
+      {
+       "nv": 53,
+       "etapa": "Eletromagnético 4 · Subetapa 3",
+       "poder": 433515
+      },
+      {
+       "nv": 54,
+       "etapa": "Eletromagnético 4 · Subetapa 4",
+       "poder": 442995
+      },
+      {
+       "nv": 55,
+       "etapa": "Eletromagnético 5 · Subetapa 5",
+       "poder": 452475
+      }
+     ]
+    }
+   ]
+  },
+  "guard": {
+   "nome": "Divisão de Guardas",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-fire-guard/index.html",
+   "etapas": [
+    {
+     "faixa": "Lv.31–35",
+     "tempo_s_por_melhoria": 90720,
+     "custo_por_melhoria": {
+      "nucleo": 59,
+      "municao": 23000000,
+      "dinheiro": 23000000,
+      "energia": 4700000,
+      "gasolina": 1100000
+     },
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 35,
+       "etapa": "Eletromagnético 1 · Subetapa 5",
+       "slug": "office"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 31,
+       "etapa": "Eletromagnético 0 · Subetapa 1",
+       "poder": 316180
+      },
+      {
+       "nv": 32,
+       "etapa": "Eletromagnético 0 · Subetapa 2",
+       "poder": 327660
+      },
+      {
+       "nv": 33,
+       "etapa": "Eletromagnético 0 · Subetapa 3",
+       "poder": 339140
+      },
+      {
+       "nv": 34,
+       "etapa": "Eletromagnético 0 · Subetapa 4",
+       "poder": 350620
+      },
+      {
+       "nv": 35,
+       "etapa": "Eletromagnético 1 · Subetapa 5",
+       "poder": 362100
+      }
+     ]
+    },
+    {
+     "faixa": "Lv.36–40",
+     "tempo_s_por_melhoria": 116640,
+     "custo_por_melhoria": {
+      "nucleo": 71,
+      "municao": 25000000,
+      "dinheiro": 25000000,
+      "energia": 5000000,
+      "gasolina": 1200000
+     },
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 40,
+       "etapa": "Eletromagnético 2 · Subetapa 5",
+       "slug": "office"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 36,
+       "etapa": "Eletromagnético 1 · Subetapa 1",
+       "poder": 373580
+      },
+      {
+       "nv": 37,
+       "etapa": "Eletromagnético 1 · Subetapa 2",
+       "poder": 385060
+      },
+      {
+       "nv": 38,
+       "etapa": "Eletromagnético 1 · Subetapa 3",
+       "poder": 396540
+      },
+      {
+       "nv": 39,
+       "etapa": "Eletromagnético 1 · Subetapa 4",
+       "poder": 408020
+      },
+      {
+       "nv": 40,
+       "etapa": "Eletromagnético 2 · Subetapa 5",
+       "poder": 419500
+      }
+     ]
+    },
+    {
+     "faixa": "Lv.41–45",
+     "tempo_s_por_melhoria": 142560,
+     "custo_por_melhoria": {
+      "nucleo": 107,
+      "municao": 27000000,
+      "dinheiro": 27000000,
+      "energia": 5500000,
+      "gasolina": 1300000
+     },
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 45,
+       "etapa": "Eletromagnético 3 · Subetapa 5",
+       "slug": "office"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 41,
+       "etapa": "Eletromagnético 2 · Subetapa 1",
+       "poder": 430980
+      },
+      {
+       "nv": 42,
+       "etapa": "Eletromagnético 2 · Subetapa 2",
+       "poder": 442460
+      },
+      {
+       "nv": 43,
+       "etapa": "Eletromagnético 2 · Subetapa 3",
+       "poder": 453940
+      },
+      {
+       "nv": 44,
+       "etapa": "Eletromagnético 2 · Subetapa 4",
+       "poder": 465420
+      },
+      {
+       "nv": 45,
+       "etapa": "Eletromagnético 3 · Subetapa 5",
+       "poder": 476900
+      }
+     ]
+    },
+    {
+     "faixa": "Lv.46–50",
+     "tempo_s_por_melhoria": 155520,
+     "custo_por_melhoria": {
+      "nucleo": 126,
+      "municao": 28000000,
+      "dinheiro": 28000000,
+      "energia": 5700000,
+      "gasolina": 1400000
+     },
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 50,
+       "etapa": "Eletromagnético 4 · Subetapa 5",
+       "slug": "office"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 46,
+       "etapa": "Eletromagnético 3 · Subetapa 1",
+       "poder": 489540
+      },
+      {
+       "nv": 47,
+       "etapa": "Eletromagnético 3 · Subetapa 2",
+       "poder": 502180
+      },
+      {
+       "nv": 48,
+       "etapa": "Eletromagnético 3 · Subetapa 3",
+       "poder": 514820
+      },
+      {
+       "nv": 49,
+       "etapa": "Eletromagnético 3 · Subetapa 4",
+       "poder": 527460
+      },
+      {
+       "nv": 50,
+       "etapa": "Eletromagnético 4 · Subetapa 5",
+       "poder": 540100
+      }
+     ]
+    },
+    {
+     "faixa": "Lv.51–55",
+     "tempo_s_por_melhoria": 181440,
+     "custo_por_melhoria": {
+      "nucleo": 150,
+      "municao": 29000000,
+      "dinheiro": 29000000,
+      "energia": 5900000,
+      "gasolina": 1400000
+     },
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 55,
+       "etapa": "Eletromagnético 5 · Subetapa 5",
+       "slug": "office"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 51,
+       "etapa": "Eletromagnético 4 · Subetapa 1",
+       "poder": 552740
+      },
+      {
+       "nv": 52,
+       "etapa": "Eletromagnético 4 · Subetapa 2",
+       "poder": 565380
+      },
+      {
+       "nv": 53,
+       "etapa": "Eletromagnético 4 · Subetapa 3",
+       "poder": 578020
+      },
+      {
+       "nv": 54,
+       "etapa": "Eletromagnético 4 · Subetapa 4",
+       "poder": 590660
+      },
+      {
+       "nv": 55,
+       "etapa": "Eletromagnético 5 · Subetapa 5",
+       "poder": 603300
+      }
+     ]
+    }
+   ]
+  },
+  "biker": {
+   "nome": "Divisão de Motociclistas",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-fire-biker/index.html",
+   "etapas": [
+    {
+     "faixa": "Lv.31–35",
+     "tempo_s_por_melhoria": 90720,
+     "custo_por_melhoria": {
+      "nucleo": 59,
+      "municao": 23000000,
+      "dinheiro": 23000000,
+      "energia": 4700000,
+      "gasolina": 1100000
+     },
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 35,
+       "etapa": "Eletromagnético 1 · Subetapa 5",
+       "slug": "office"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 31,
+       "etapa": "Eletromagnético 0 · Subetapa 1",
+       "poder": 316180
+      },
+      {
+       "nv": 32,
+       "etapa": "Eletromagnético 0 · Subetapa 2",
+       "poder": 327660
+      },
+      {
+       "nv": 33,
+       "etapa": "Eletromagnético 0 · Subetapa 3",
+       "poder": 339140
+      },
+      {
+       "nv": 34,
+       "etapa": "Eletromagnético 0 · Subetapa 4",
+       "poder": 350620
+      },
+      {
+       "nv": 35,
+       "etapa": "Eletromagnético 1 · Subetapa 5",
+       "poder": 362100
+      }
+     ]
+    },
+    {
+     "faixa": "Lv.36–40",
+     "tempo_s_por_melhoria": 116640,
+     "custo_por_melhoria": {
+      "nucleo": 71,
+      "municao": 25000000,
+      "dinheiro": 25000000,
+      "energia": 5000000,
+      "gasolina": 1200000
+     },
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 40,
+       "etapa": "Eletromagnético 2 · Subetapa 5",
+       "slug": "office"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 36,
+       "etapa": "Eletromagnético 1 · Subetapa 1",
+       "poder": 373580
+      },
+      {
+       "nv": 37,
+       "etapa": "Eletromagnético 1 · Subetapa 2",
+       "poder": 385060
+      },
+      {
+       "nv": 38,
+       "etapa": "Eletromagnético 1 · Subetapa 3",
+       "poder": 396540
+      },
+      {
+       "nv": 39,
+       "etapa": "Eletromagnético 1 · Subetapa 4",
+       "poder": 408020
+      },
+      {
+       "nv": 40,
+       "etapa": "Eletromagnético 2 · Subetapa 5",
+       "poder": 419500
+      }
+     ]
+    },
+    {
+     "faixa": "Lv.41–45",
+     "tempo_s_por_melhoria": 142560,
+     "custo_por_melhoria": {
+      "nucleo": 107,
+      "municao": 27000000,
+      "dinheiro": 27000000,
+      "energia": 5500000,
+      "gasolina": 1300000
+     },
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 45,
+       "etapa": "Eletromagnético 3 · Subetapa 5",
+       "slug": "office"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 41,
+       "etapa": "Eletromagnético 2 · Subetapa 1",
+       "poder": 430980
+      },
+      {
+       "nv": 42,
+       "etapa": "Eletromagnético 2 · Subetapa 2",
+       "poder": 442460
+      },
+      {
+       "nv": 43,
+       "etapa": "Eletromagnético 2 · Subetapa 3",
+       "poder": 453940
+      },
+      {
+       "nv": 44,
+       "etapa": "Eletromagnético 2 · Subetapa 4",
+       "poder": 465420
+      },
+      {
+       "nv": 45,
+       "etapa": "Eletromagnético 3 · Subetapa 5",
+       "poder": 476900
+      }
+     ]
+    },
+    {
+     "faixa": "Lv.46–50",
+     "tempo_s_por_melhoria": 155520,
+     "custo_por_melhoria": {
+      "nucleo": 126,
+      "municao": 28000000,
+      "dinheiro": 28000000,
+      "energia": 5700000,
+      "gasolina": 1400000
+     },
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 50,
+       "etapa": "Eletromagnético 4 · Subetapa 5",
+       "slug": "office"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 46,
+       "etapa": "Eletromagnético 3 · Subetapa 1",
+       "poder": 489540
+      },
+      {
+       "nv": 47,
+       "etapa": "Eletromagnético 3 · Subetapa 2",
+       "poder": 502180
+      },
+      {
+       "nv": 48,
+       "etapa": "Eletromagnético 3 · Subetapa 3",
+       "poder": 514820
+      },
+      {
+       "nv": 49,
+       "etapa": "Eletromagnético 3 · Subetapa 4",
+       "poder": 527460
+      },
+      {
+       "nv": 50,
+       "etapa": "Eletromagnético 4 · Subetapa 5",
+       "poder": 540100
+      }
+     ]
+    },
+    {
+     "faixa": "Lv.51–55",
+     "tempo_s_por_melhoria": 181440,
+     "custo_por_melhoria": {
+      "nucleo": 150,
+      "municao": 29000000,
+      "dinheiro": 29000000,
+      "energia": 5900000,
+      "gasolina": 1400000
+     },
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 55,
+       "etapa": "Eletromagnético 5 · Subetapa 5",
+       "slug": "office"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 51,
+       "etapa": "Eletromagnético 4 · Subetapa 1",
+       "poder": 552740
+      },
+      {
+       "nv": 52,
+       "etapa": "Eletromagnético 4 · Subetapa 2",
+       "poder": 565380
+      },
+      {
+       "nv": 53,
+       "etapa": "Eletromagnético 4 · Subetapa 3",
+       "poder": 578020
+      },
+      {
+       "nv": 54,
+       "etapa": "Eletromagnético 4 · Subetapa 4",
+       "poder": 590660
+      },
+      {
+       "nv": 55,
+       "etapa": "Eletromagnético 5 · Subetapa 5",
+       "poder": 603300
+      }
+     ]
+    }
+   ]
+  },
+  "shooter": {
+   "nome": "Divisão de Atiradores",
+   "fonte": "https://policechief-wiki.com/pt-br/topics/upgrade-fire-shooter/index.html",
+   "etapas": [
+    {
+     "faixa": "Lv.31–35",
+     "tempo_s_por_melhoria": 90720,
+     "custo_por_melhoria": {
+      "nucleo": 59,
+      "municao": 23000000,
+      "dinheiro": 23000000,
+      "energia": 4700000,
+      "gasolina": 1100000
+     },
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 35,
+       "etapa": "Eletromagnético 1 · Subetapa 5",
+       "slug": "office"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 31,
+       "etapa": "Eletromagnético 0 · Subetapa 1",
+       "poder": 316180
+      },
+      {
+       "nv": 32,
+       "etapa": "Eletromagnético 0 · Subetapa 2",
+       "poder": 327660
+      },
+      {
+       "nv": 33,
+       "etapa": "Eletromagnético 0 · Subetapa 3",
+       "poder": 339140
+      },
+      {
+       "nv": 34,
+       "etapa": "Eletromagnético 0 · Subetapa 4",
+       "poder": 350620
+      },
+      {
+       "nv": 35,
+       "etapa": "Eletromagnético 1 · Subetapa 5",
+       "poder": 362100
+      }
+     ]
+    },
+    {
+     "faixa": "Lv.36–40",
+     "tempo_s_por_melhoria": 116640,
+     "custo_por_melhoria": {
+      "nucleo": 71,
+      "municao": 25000000,
+      "dinheiro": 25000000,
+      "energia": 5000000,
+      "gasolina": 1200000
+     },
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 40,
+       "etapa": "Eletromagnético 2 · Subetapa 5",
+       "slug": "office"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 36,
+       "etapa": "Eletromagnético 1 · Subetapa 1",
+       "poder": 373580
+      },
+      {
+       "nv": 37,
+       "etapa": "Eletromagnético 1 · Subetapa 2",
+       "poder": 385060
+      },
+      {
+       "nv": 38,
+       "etapa": "Eletromagnético 1 · Subetapa 3",
+       "poder": 396540
+      },
+      {
+       "nv": 39,
+       "etapa": "Eletromagnético 1 · Subetapa 4",
+       "poder": 408020
+      },
+      {
+       "nv": 40,
+       "etapa": "Eletromagnético 2 · Subetapa 5",
+       "poder": 419500
+      }
+     ]
+    },
+    {
+     "faixa": "Lv.41–45",
+     "tempo_s_por_melhoria": 142560,
+     "custo_por_melhoria": {
+      "nucleo": 107,
+      "municao": 27000000,
+      "dinheiro": 27000000,
+      "energia": 5500000,
+      "gasolina": 1300000
+     },
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 45,
+       "etapa": "Eletromagnético 3 · Subetapa 5",
+       "slug": "office"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 41,
+       "etapa": "Eletromagnético 2 · Subetapa 1",
+       "poder": 430980
+      },
+      {
+       "nv": 42,
+       "etapa": "Eletromagnético 2 · Subetapa 2",
+       "poder": 442460
+      },
+      {
+       "nv": 43,
+       "etapa": "Eletromagnético 2 · Subetapa 3",
+       "poder": 453940
+      },
+      {
+       "nv": 44,
+       "etapa": "Eletromagnético 2 · Subetapa 4",
+       "poder": 465420
+      },
+      {
+       "nv": 45,
+       "etapa": "Eletromagnético 3 · Subetapa 5",
+       "poder": 476900
+      }
+     ]
+    },
+    {
+     "faixa": "Lv.46–50",
+     "tempo_s_por_melhoria": 155520,
+     "custo_por_melhoria": {
+      "nucleo": 126,
+      "municao": 28000000,
+      "dinheiro": 28000000,
+      "energia": 5700000,
+      "gasolina": 1400000
+     },
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 50,
+       "etapa": "Eletromagnético 4 · Subetapa 5",
+       "slug": "office"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 46,
+       "etapa": "Eletromagnético 3 · Subetapa 1",
+       "poder": 489540
+      },
+      {
+       "nv": 47,
+       "etapa": "Eletromagnético 3 · Subetapa 2",
+       "poder": 502180
+      },
+      {
+       "nv": 48,
+       "etapa": "Eletromagnético 3 · Subetapa 3",
+       "poder": 514820
+      },
+      {
+       "nv": 49,
+       "etapa": "Eletromagnético 3 · Subetapa 4",
+       "poder": 527460
+      },
+      {
+       "nv": 50,
+       "etapa": "Eletromagnético 4 · Subetapa 5",
+       "poder": 540100
+      }
+     ]
+    },
+    {
+     "faixa": "Lv.51–55",
+     "tempo_s_por_melhoria": 181440,
+     "custo_por_melhoria": {
+      "nucleo": 150,
+      "municao": 29000000,
+      "dinheiro": 29000000,
+      "energia": 5900000,
+      "gasolina": 1400000
+     },
+     "req": [
+      {
+       "edificio": "Gabinete do Chefe",
+       "nv": 55,
+       "etapa": "Eletromagnético 5 · Subetapa 5",
+       "slug": "office"
+      }
+     ],
+     "niveis": [
+      {
+       "nv": 51,
+       "etapa": "Eletromagnético 4 · Subetapa 1",
+       "poder": 552740
+      },
+      {
+       "nv": 52,
+       "etapa": "Eletromagnético 4 · Subetapa 2",
+       "poder": 565380
+      },
+      {
+       "nv": 53,
+       "etapa": "Eletromagnético 4 · Subetapa 3",
+       "poder": 578020
+      },
+      {
+       "nv": 54,
+       "etapa": "Eletromagnético 4 · Subetapa 4",
+       "poder": 590660
+      },
+      {
+       "nv": 55,
+       "etapa": "Eletromagnético 5 · Subetapa 5",
+       "poder": 603300
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

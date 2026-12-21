@@ -257,6 +257,8 @@ table.promo td:first-child { font-weight: 600; }
   .lang { padding: 5px 6px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+#out-proximo h3 { margin: 22px 0 8px; font-size: 15px; }
+#out-proximo td.num { white-space: nowrap; }
 </style>
 </head>
 <body>
@@ -327,7 +329,7 @@ table.promo td:first-child { font-weight: 600; }
         <button class="tab" role="tab" data-tab="edificios" aria-selected="false" data-i18n="tab.edificios">Edifícios</button>
         <button class="tab" role="tab" data-tab="equipes" aria-selected="false" data-i18n="tab.equipes">Equipes</button>
         <button class="tab" role="tab" data-tab="tropas" aria-selected="false" data-i18n="tab.tropas">Tropas</button>
-        <button class="tab" role="tab" data-tab="gabinete" aria-selected="false" data-i18n="tab.gabinete">Gabinete</button>
+        <button class="tab" role="tab" data-tab="proximo" aria-selected="false" data-i18n="tab.proximo">Próximo Nível</button>
       </div>
 
       <div class="pane on" id="pane-perfil">
@@ -357,10 +359,10 @@ table.promo td:first-child { font-weight: 600; }
         <div class="tbl-scroll"><table id="t-tropas"></table></div>
       </div>
 
-      <div class="pane" id="pane-gabinete">
-        <p class="hint" data-i18n="hint.gabinete"></p>
-        <fieldset><legend data-i18n="legend.reqPred">Edifícios exigidos</legend><div class="tbl-scroll"><table id="t-req-pred"></table></div></fieldset>
-        <fieldset><legend data-i18n="legend.reqRec">Recursos</legend><div class="tbl-scroll"><table id="t-req-rec"></table></div></fieldset>
+      <div class="pane" id="pane-proximo">
+        <p class="hint" data-i18n="hint.proximo"></p>
+        <fieldset><legend data-i18n="legend.alvo">Edifício e nível</legend><div class="fields" id="f-proximo"></div></fieldset>
+        <fieldset><legend data-i18n="legend.estoque">Seu estoque (opcional)</legend><div class="tbl-scroll"><table id="t-req-rec"></table></div><div class="fields" id="f-acel"></div></fieldset>
       </div>
     </section>
 
@@ -370,7 +372,7 @@ table.promo td:first-child { font-weight: 600; }
       <div class="card" id="out-despacho"></div>
       <div class="card" id="out-tropas"></div>
       <div class="card" id="out-tiers"></div>
-      <div class="card" id="out-gabinete"></div>
+      <div class="card" id="out-proximo"></div>
     </section>
   </div>
 
@@ -417,6 +419,13 @@ const HEROES = [
   { id: "andre",    nome: "Andre",    classe: "guardas",    raridade: "SSR", foco: "combate", escala: 1.25 },
   { id: "scarlett", nome: "Scarlett", classe: "motos",      raridade: "SSR", foco: "combate", escala: 1.00 },
   { id: "tony",     nome: "Tony",     classe: "atiradores", raridade: "SSR", foco: "desenv",  escala: 1.00 },
+  // Wiki oficial (classe e raridade); escala ainda não verificada
+  { id: "franklin", nome: "Franklin", classe: "atiradores", raridade: "SSR", foco: "combate", escala: null },
+  { id: "samuel",   nome: "Samuel",   classe: "guardas",    raridade: "SSR", foco: "combate", escala: null },
+  { id: "marcus",   nome: "Marcus",   classe: "guardas",    raridade: "SSR", foco: "combate", escala: null },
+  { id: "pamela",   nome: "Pamela",   classe: "motos",      raridade: "SSR", foco: "combate", escala: null },
+  { id: "lexie",    nome: "Lexie",    classe: "motos",      raridade: "SSR", foco: "combate", escala: null },
+  { id: "duke",     nome: "Duke",     classe: "atiradores", raridade: "SSR", foco: "combate", escala: null },
   { id: "leon",     nome: "Leon",     classe: "guardas",    raridade: "SR",  foco: "combate", escala: 0.80 },
   { id: "gary",     nome: "Gary",     classe: "motos",      raridade: "SR",  foco: "combate", escala: 0.80 },
   { id: "vixen",    nome: "Vixen",    classe: "motos",      raridade: "SR",  foco: "combate", escala: 0.80 },
@@ -431,6 +440,37 @@ const HEROES = [
   { id: "zoc",      nome: "Zoc",      classe: "atiradores", raridade: "R",   foco: "desenv",  escala: 0.65 }
 ];
 const HERO = Object.fromEntries(HEROES.map(h => [h.id, h]));
+
+/* Tabelas da wiki oficial (data/*.json). Chaves antigas mantidas para os 6 edifícios principais. */
+const SLUG2KEY = { office: "gabinete", command: "centroComando", embassy: "comunicacoes",
+  "guard-barracks": "guardas", "biker-barracks": "motos", "shooter-barracks": "atiradores" };
+const REC_WIKI = { municao: "municao", dinheiro: "dinheiro", energia: "energia", gasolina: "combustivel" };
+const ED_PRINCIPAIS = ["office", "command", "embassy", "research-center", "guard-barracks", "biker-barracks",
+  "shooter-barracks", "hospital", "warehouse", "wall"];
+const DATA = { edificios: null, electro: null, erro: false, carregando: true };
+async function loadData() {
+  try {
+    const [e, x] = await Promise.all(["edificios", "electro"].map(n =>
+      fetch(`data/${n}.json`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })));
+    DATA.edificios = e.edificios; DATA.electro = x.electro;
+  } catch (err) { DATA.erro = true; }
+  DATA.carregando = false;
+}
+const edKey = slug => SLUG2KEY[slug] || slug;
+function edList() {
+  if (!DATA.edificios) return Object.keys(SLUG2KEY);
+  const resto = Object.keys(DATA.edificios).filter(k => !ED_PRINCIPAIS.includes(k))
+    .sort((a, b) => nomeEd(a).localeCompare(nomeEd(b), "pt"));
+  return [...ED_PRINCIPAIS.filter(k => DATA.edificios[k]), ...resto];
+}
+const linhaEd = (slug, n) => (DATA.edificios && DATA.edificios[slug]) ? DATA.edificios[slug].niveis.find(x => x.nv === n) || null : null;
+const maxEd = slug => (DATA.edificios && DATA.edificios[slug]) ? Math.max(...DATA.edificios[slug].niveis.map(x => x.nv)) : 0;
+const nivelInformado = (st, slug) => String(st.edificios[edKey(slug)] ?? "").trim() !== "";
+function fmtTempo(seg) {
+  if (!seg) return "0min";
+  const d = Math.floor(seg / 86400), h = Math.floor(seg % 86400 / 3600), m = Math.round(seg % 3600 / 60);
+  return [d ? d + "d" : "", h ? h + "h" : "", m ? m + "min" : ""].filter(Boolean).join(" ") || "<1min";
+}
 
 /* Ícones de classe (desenho próprio) */
 const ICONES = {
@@ -473,6 +513,40 @@ const TXT = {
   "tab.equipes": ["Equipes", "Squads", "Escuadras"],
   "tab.tropas": ["Tropas", "Troops", "Tropas"],
   "tab.gabinete": ["Gabinete", "Chief's Office", "Oficina"],
+  "tab.proximo": ["Próximo Nível", "Next Level", "Próximo Nivel"],
+  "hint.proximo": [
+    "Escolha o edifício e o nível desejado. Se deixar o nível atual em branco, ele vem da aba Edifícios. Estoque e aceleradores são opcionais e mostram quanto falta.",
+    "Pick the building and target level. Leave the current level blank to use the Buildings tab. Stock and speedups are optional and show what's missing.",
+    "Elige el edificio y el nivel deseado. Si dejas el nivel actual en blanco, se toma de la pestaña Edificios. Inventario y aceleradores son opcionales y muestran lo que falta."],
+  "legend.alvo": ["Edifício e nível", "Building and level", "Edificio y nivel"],
+  "legend.estoque": ["Seu estoque (opcional)", "Your stock (optional)", "Tu inventario (opcional)"],
+  "px.ed": ["Edifício", "Building", "Edificio"],
+  "px.de": ["Nível atual", "Current level", "Nivel actual"],
+  "px.ate": ["Nível desejado", "Target level", "Nivel deseado"],
+  "px.acel": ["Aceleradores de construção + universais (dias)", "Construction + universal speedups (days)", "Aceleradores de construcción + universales (días)"],
+  "px.h": ["{e} {nv} {a} → {b}", "{e} {nv} {a} → {b}", "{e} {nv} {a} → {b}"],
+  "px.semDados": ["Não foi possível carregar as tabelas da wiki (pasta data). Abra o site pelo endereço publicado.", "Couldn't load the wiki tables (data folder). Open the site from its published address.", "No se pudieron cargar las tablas de la wiki (carpeta data). Abre el sitio desde su dirección publicada."],
+  "px.carregando": ["Carregando tabelas da wiki…", "Loading wiki tables…", "Cargando tablas de la wiki…"],
+  "px.max": ["{e} já está no nível máximo desta tabela ({nv} {n}). Os níveis Electro entram na próxima fase.", "{e} is already at this table's max level ({nv} {n}). Electro levels come in the next phase.", "{e} ya está en el nivel máximo de esta tabla ({nv} {n}). Los niveles Electro llegan en la próxima fase."],
+  "px.tBase": ["Tempo base", "Base time", "Tiempo base"],
+  "px.tReal": ["Tempo com seu bônus (+{v}%)", "Time with your bonus (+{v}%)", "Tiempo con tu bono (+{v}%)"],
+  "px.poder": ["Poder ganho", "Power gained", "Poder ganado"],
+  "px.acelCobre": ["Aceleradores cobrem", "Speedups cover", "Aceleradores cubren"],
+  "px.rec": ["Recursos", "Resources", "Recursos"],
+  "px.req": ["Pré-requisitos", "Prerequisites", "Requisitos previos"],
+  "px.semReq": ["Sem pré-requisitos de outros edifícios.", "No prerequisites from other buildings.", "Sin requisitos de otros edificios."],
+  "px.tenho": ["Tenho", "Have", "Tengo"],
+  "px.preciso": ["Preciso", "Need", "Necesito"],
+  "px.falta": ["Falta", "Short", "Falta"],
+  "px.confira": ["informe na aba Edifícios", "enter it in Buildings", "indícalo en Edificios"],
+  "px.caminho": ["Caminho até {e} {nv} {n}", "Path to {e} {nv} {n}", "Camino hasta {e} {nv} {n}"],
+  "px.caminhoP": ["Ordem sugerida, já com os pré-requisitos de cada nível. O tempo é somado numa fila de obra; com duas filas o total cai.", "Suggested order, including each level's prerequisites. Time is summed on one build queue; with two queues the total drops.", "Orden sugerido, ya con los requisitos de cada nivel. El tiempo se suma en una cola de obra; con dos colas el total baja."],
+  "px.niveis": ["Níveis", "Levels", "Niveles"],
+  "px.tempo": ["Tempo (bônus)", "Time (bonus)", "Tiempo (bono)"],
+  "px.total": ["Total", "Total", "Total"],
+  "px.naoInf": ["Sem nível informado, considerado pronto: {l}. Informe na aba Edifícios para um caminho completo.", "No level entered, treated as done: {l}. Enter it in Buildings for a complete path.", "Sin nivel indicado, se considera listo: {l}. Indícalo en Edificios para un camino completo."],
+  "px.okTudo": ["Todos os pré-requisitos já estão cumpridos.", "All prerequisites are already met.", "Todos los requisitos ya están cumplidos."],
+  "src.wiki": ["Wiki oficial", "Official wiki", "Wiki oficial"],
   "hint.perfil": [
     "O <b>poder total</b> é o número ao lado do punho, no topo da tela do jogo. Atualize sempre que for gerar uma análise: ele mostra quanto você cresceu entre uma análise e outra.",
     "Your <b>total power</b> is the number next to the fist at the top of the game screen. Update it whenever you run an analysis: it shows how much you grew between analyses.",
@@ -481,7 +555,7 @@ const TXT = {
     "Copie da tela <b>Visão Geral</b> do jogo. Não some bônus de tecnologia, VIP ou ilha: a Visão Geral já traz o total.",
     "Copy from the game's <b>Overview</b> screen. Don't add up tech, VIP or island bonuses: the Overview already shows the total.",
     "Copia de la pantalla <b>Visión general</b> del juego. No sumes bonos de tecnología, VIP o isla: la Visión general ya muestra el total."],
-  "hint.edificios": ["Nível atual de cada edifício.", "Current level of each building.", "Nivel actual de cada edificio."],
+  "hint.edificios": ["Nível atual de cada edifício. Os primeiros são os mais usados na análise; os demais completam o caminho até a meta na aba Próximo Nível.", "Current level of each building. The first ones matter most for the analysis; the rest complete the path to your goal in the Next Level tab.", "Nivel actual de cada edificio. Los primeros son los más usados en el análisis; los demás completan el camino a la meta en la pestaña Próximo Nivel."],
   "hint.equipes": [
     "Escolha os heróis de cada equipe e informe a <b>Capacidade da Equipe</b> de cada um (tela do herói, canto inferior direito). Sem capacidade, a equipe conta só a capacidade de despacho base.",
     "Pick each squad's heroes and enter each one's <b>Squad Capacity</b> (hero screen, bottom right). Without capacity, the squad counts only the base dispatch capacity.",
@@ -516,6 +590,10 @@ const TXT = {
   "b.guardas": ["Divisão de Guardas", "Guard Academy", "División de Guardias"],
   "b.motos": ["Divisão de Motociclistas", "Biker Academy", "División de Motoristas"],
   "b.atiradores": ["Divisão de Atiradores", "Marksman Academy", "División de Tiradores"],
+  "b.research-center": ["Centro de Pesquisa", "Research Center", "Centro de Investigación"],
+  "b.hospital": ["Hospital", "Hospital", "Hospital"],
+  "b.warehouse": ["Armazém", "Warehouse", "Almacén"],
+  "b.wall": ["Muro", "Security Wall", "Muro"],
   // Tropas, tiers, recursos, classes
   "tropa.guardas": ["Guardas", "Guards", "Guardias"],
   "tropa.motos": ["Motociclistas", "Bikers", "Motoristas"],
@@ -608,7 +686,7 @@ const TXT = {
   "g.falta": ["falta {x}", "{x} short", "faltan {x}"],
   "g.informe": ["informe", "enter it", "complétalo"],
   "g.gargalo": ["Gargalo: {r}, com {p} do necessário. Priorize o confisco desse recurso.", "Bottleneck: {r}, at {p} of what's needed. Prioritize confiscating this resource.", "Cuello de botella: {r}, con {p} de lo necesario. Prioriza la confiscación de este recurso."],
-  "g.vazio": ["Preencha os requisitos na aba Gabinete.", "Fill in the requirements in the Chief's Office tab.", "Completa los requisitos en la pestaña Oficina."],
+  "g.vazio": ["Informe o nível do Gabinete na aba Edifícios.", "Enter your Chief's Office level in the Buildings tab.", "Indica el nivel de la Oficina en la pestaña Edificios."],
   // Análise
   "an.h2": ["Análise geral", "Overall analysis", "Análisis general"],
   "an.vazio": ["Preencha as abas e clique em Gerar análise para ver pontos fortes, pontos a melhorar e próximos passos.", "Fill in the tabs and click Run analysis to see strengths, points to improve and next steps.", "Completa las pestañas y haz clic en Generar análisis para ver puntos fuertes, puntos a mejorar y próximos pasos."],
@@ -625,8 +703,8 @@ const TXT = {
   "f1.tropas": ["Quantidade de tropas (aba Tropas).", "Troop counts (Troops tab).", "Cantidad de tropas (pestaña Tropas)."],
   "f1.cap": ["Capacidade dos heróis das equipes {l} (aba Equipes). Sem ela o teto fica abaixo do real.", "Hero capacity for squads {l} (Squads tab). Without it the cap is underestimated.", "Capacidad de los héroes de las escuadras {l} (pestaña Escuadras). Sin ella el tope queda por debajo del real."],
   "f1.herois": ["Heróis escolhidos nas equipes (aba Equipes), para a análise de heróis.", "Heroes picked for your squads (Squads tab), for the hero analysis.", "Héroes elegidos en las escuadras (pestaña Escuadras), para el análisis de héroes."],
-  "f1.gab": ["Requisitos do próximo Gabinete (aba Gabinete).", "Next Chief's Office requirements (Chief's Office tab).", "Requisitos de la próxima Oficina (pestaña Oficina)."],
-  "f1.rec": ["{r} atual (aba Gabinete).", "Current {r} (Chief's Office tab).", "{r} actual (pestaña Oficina)."],
+  "f1.gab": ["Nível do Gabinete (aba Edifícios) e estoque de recursos (aba Próximo Nível).", "Chief's Office level (Buildings tab) and resource stock (Next Level tab).", "Nivel de la Oficina (pestaña Edificios) e inventario de recursos (pestaña Próximo Nivel)."],
+  "f1.rec": ["{r} atual (aba Próximo Nível).", "Current {r} (Next Level tab).", "{r} actual (pestaña Próximo Nivel)."],
   "a.uso": ["Tropas ocupam {p} do teto de despacho: sobram {v} vagas para treinar.", "Troops fill {p} of the dispatch cap: {v} slots left to train.", "Las tropas ocupan {p} del tope de despacho: quedan {v} plazas para entrenar."],
   "a.teto": ["Tropas no teto de despacho ({p}).", "Troops at the dispatch cap ({p}).", "Tropas en el tope de despacho ({p})."],
   "a.filas": ["{a} de {b} filas de marcha. Cada fila extra soma uma equipe ao teto ({c} só de base).", "{a} of {b} march queues. Each extra queue adds a squad to the cap ({c} base alone).", "{a} de {b} colas de marcha. Cada cola extra suma una escuadra al tope ({c} solo de base)."],
@@ -701,15 +779,18 @@ const TXT = {
   "e.generico": ["Não foi possível concluir ({c}).", "Couldn't complete ({c}).", "No se pudo completar ({c})."],
   // Rodapé
   "footer": [
-    `<p><b>Sobre a análise.</b> Toda a análise deste painel é baseada nas fontes de consulta abaixo e nos dados que você informa. É um projeto de fãs, sem vínculo com os desenvolvedores do jogo: em caso de diferença, vale o que o jogo mostra.</p>
-     <p>Fontes: <a href="https://zagameguides.com/" target="_blank" rel="noopener">Zarael &amp; Awkie's Police Chief Guide</a> (tropas, promoção e heróis), <a href="https://www.policechiefguides.com/" target="_blank" rel="noopener">Police Chief Guides</a> (despacho, treino e promoção) e <a href="https://policechiefwiki.com/" target="_blank" rel="noopener">Police Chief Wiki</a> (edifícios e heróis).</p>
-     <p>Etiquetas: <span class="src">Zarael</span> <span class="src">Guides</span> regra do site · <span class="src cal">Calibrado</span> conferido com conta real · <span class="src">Tabela do jogo</span> tirado do jogo · <span class="src est">Estimativa</span> sem fonte oficial.</p>`,
-    `<p><b>About the analysis.</b> Every analysis on this dashboard is based on the reference sources below and on the data you enter. This is a fan project, not affiliated with the game's developers: if anything differs, the game is always right.</p>
-     <p>Sources: <a href="https://zagameguides.com/" target="_blank" rel="noopener">Zarael &amp; Awkie's Police Chief Guide</a> (troops, promotion and heroes), <a href="https://www.policechiefguides.com/" target="_blank" rel="noopener">Police Chief Guides</a> (dispatch, training and promotion) and <a href="https://policechiefwiki.com/" target="_blank" rel="noopener">Police Chief Wiki</a> (buildings and heroes).</p>
-     <p>Tags: <span class="src">Zarael</span> <span class="src">Guides</span> site rule · <span class="src cal">Calibrated</span> checked against a real account · <span class="src">Game table</span> taken from the game · <span class="src est">Estimate</span> no official source.</p>`,
-    `<p><b>Sobre el análisis.</b> Todo el análisis de este panel se basa en las fuentes de consulta de abajo y en los datos que ingresas. Es un proyecto de fans, sin vínculo con los desarrolladores del juego: si algo difiere, vale lo que muestra el juego.</p>
-     <p>Fuentes: <a href="https://zagameguides.com/" target="_blank" rel="noopener">Zarael &amp; Awkie's Police Chief Guide</a> (tropas, promoción y héroes), <a href="https://www.policechiefguides.com/" target="_blank" rel="noopener">Police Chief Guides</a> (despacho, entrenamiento y promoción) y <a href="https://policechiefwiki.com/" target="_blank" rel="noopener">Police Chief Wiki</a> (edificios y héroes).</p>
-     <p>Etiquetas: <span class="src">Zarael</span> <span class="src">Guides</span> regla del sitio · <span class="src cal">Calibrado</span> verificado con una cuenta real · <span class="src">Tabla del juego</span> tomado del juego · <span class="src est">Estimación</span> sin fuente oficial.</p>`]
+    `<p><b>Sobre a análise.</b> Toda a análise deste painel é baseada nas fontes abaixo e nos dados que você informa. Em caso de diferença, vale o que o jogo mostra.</p>
+     <p>Fontes: <a href="https://policechief-wiki.com/pt-br/" target="_blank" rel="noopener">Wiki oficial de Police Chief</a> (edifícios, Electro, heróis, chefe e imagens), <a href="https://zagameguides.com/" target="_blank" rel="noopener">Zarael &amp; Awkie's Police Chief Guide</a> (tropas, promoção e heróis) e <a href="https://www.policechiefguides.com/" target="_blank" rel="noopener">Police Chief Guides</a> (despacho, treino e promoção).</p>
+     <p>Etiquetas: <span class="src">Wiki oficial</span> tabela da wiki · <span class="src">Zarael</span> <span class="src">Guides</span> regra do site · <span class="src cal">Calibrado</span> conferido com conta real · <span class="src">Tabela do jogo</span> tirado do jogo · <span class="src est">Estimativa</span> sem fonte oficial.</p>
+     <p>Site de fã, não oficial e sem fins comerciais. Police Chief, imagens e personagens © WalGames e respectivos titulares.</p>`,
+    `<p><b>About the analysis.</b> Every analysis on this dashboard is based on the sources below and on the data you enter. If anything differs, the game is always right.</p>
+     <p>Sources: <a href="https://policechief-wiki.com/en/" target="_blank" rel="noopener">Official Police Chief Wiki</a> (buildings, Electro, heroes, chief gear and images), <a href="https://zagameguides.com/" target="_blank" rel="noopener">Zarael &amp; Awkie's Police Chief Guide</a> (troops, promotion and heroes) and <a href="https://www.policechiefguides.com/" target="_blank" rel="noopener">Police Chief Guides</a> (dispatch, training and promotion).</p>
+     <p>Tags: <span class="src">Official wiki</span> wiki table · <span class="src">Zarael</span> <span class="src">Guides</span> site rule · <span class="src cal">Calibrated</span> checked against a real account · <span class="src">Game table</span> taken from the game · <span class="src est">Estimate</span> no official source.</p>
+     <p>Unofficial, non-commercial fan site. Police Chief, images and characters © WalGames and their respective owners.</p>`,
+    `<p><b>Sobre el análisis.</b> Todo el análisis de este panel se basa en las fuentes de abajo y en los datos que ingresas. Si algo difiere, vale lo que muestra el juego.</p>
+     <p>Fuentes: <a href="https://policechief-wiki.com/es/" target="_blank" rel="noopener">Wiki oficial de Police Chief</a> (edificios, Electro, héroes, jefe e imágenes), <a href="https://zagameguides.com/" target="_blank" rel="noopener">Zarael &amp; Awkie's Police Chief Guide</a> (tropas, promoción y héroes) y <a href="https://www.policechiefguides.com/" target="_blank" rel="noopener">Police Chief Guides</a> (despacho, entrenamiento y promoción).</p>
+     <p>Etiquetas: <span class="src">Wiki oficial</span> tabla de la wiki · <span class="src">Zarael</span> <span class="src">Guides</span> regla del sitio · <span class="src cal">Calibrado</span> verificado con una cuenta real · <span class="src">Tabla del juego</span> tomado del juego · <span class="src est">Estimación</span> sin fuente oficial.</p>
+     <p>Sitio de fans, no oficial y sin fines comerciales. Police Chief, imágenes y personajes © WalGames y sus respectivos titulares.</p>`]
 };
 const IDIOMAS = ["pt", "en", "es"];
 const LOCALES = { pt: "pt-BR", en: "en-US", es: "es-ES" };
@@ -749,6 +830,7 @@ function emptyState() {
     tropas,
     reqPredios: [{ b: "comunicacoes", n: "" }, { b: "atiradores", n: "" }],
     reqRecursos: Object.fromEntries(GAME.recursos.map(k => [k, { tem: "", temU: "M", precisa: "", precisaU: "M" }])),
+    proximo: { ed: "office", de: "", ate: "", acel: "" },
     exemplo: false
   };
 }
@@ -778,6 +860,7 @@ function normalizar(st) {
   if (!Array.isArray(s.equipesHerois) || s.equipesHerois.length < GAME.maxFilas)
     s.equipesHerois = Array.from({ length: GAME.maxFilas }, (_, i) => (s.equipesHerois && s.equipesHerois[i]) || ["", "", ""]);
   s.perfil = s.perfil || {};
+  s.proximo = Object.assign({ ed: "office", de: "", ate: "", acel: "" }, s.proximo || {});
   return s;
 }
 
@@ -873,7 +956,81 @@ function decisao(st, desp) {
   return { acao: "promover", grupo: calcPromo(st).grupos[0] || null };
 }
 
+// Custo, tempo, poder e pré-requisitos de um edifício do nível "de" até "ate" (wiki oficial)
+function calcProximo(st, slug, de, ate) {
+  const custo = {}, reqMax = {}; let tempo = 0, ok = true;
+  for (let n = de + 1; n <= ate; n++) {
+    const l = linhaEd(slug, n);
+    if (!l) { ok = false; break; }
+    tempo += l.tempo_s || 0;
+    for (const [k, v] of Object.entries(l.custo || {})) { const kk = REC_WIKI[k] || k; custo[kk] = (custo[kk] || 0) + (v || 0); }
+    for (const r of l.req) if (r.slug && r.slug !== slug) reqMax[r.slug] = Math.max(reqMax[r.slug] || 0, r.nv);
+  }
+  const vel = num(st.bonus.velConstrucao), real = tempo / (1 + vel / 100);
+  const pDe = de > 0 && linhaEd(slug, de) ? linhaEd(slug, de).poder || 0 : 0;
+  const pAte = linhaEd(slug, ate) ? linhaEd(slug, ate).poder || 0 : 0;
+  const reqs = Object.entries(reqMax).map(([b, precisa]) => {
+    const informado = nivelInformado(st, b), tem = num(st.edificios[edKey(b)]);
+    return { b, precisa, tem, informado, ok: informado && tem >= precisa };
+  });
+  const recursos = GAME.recursos.map(k => {
+    const r = st.reqRecursos[k] || {}, precisa = custo[k] || 0;
+    const tem = parseRecurso(r.tem, r.temU);
+    return { k, tem, precisa, falta: isNaN(tem) ? null : Math.max(0, precisa - tem), cobre: isNaN(tem) || !precisa ? null : Math.min(1, tem / precisa) };
+  });
+  const acel = parseNum((st.proximo || {}).acel);
+  return { ok, tempo, real, vel, poder: pAte - pDe, reqs, recursos, custo,
+    acelCobre: isNaN(acel) || !real ? null : Math.min(1, acel * 86400 / real) };
+}
+
+// Caminho até a meta: sobe os pré-requisitos antes de cada nível (níveis não informados contam como prontos)
+function planoMeta(st, slug, de, alvo) {
+  const lv = {}, naoInf = new Set(), passos = [];
+  lv[slug] = de;
+  const atual = s => {
+    if (!(s in lv)) lv[s] = nivelInformado(st, s) ? num(st.edificios[edKey(s)]) : null;
+    return lv[s];
+  };
+  (function subir(s, n, prof) {
+    if (prof > 80) return;
+    let c = atual(s);
+    if (c === null) { naoInf.add(s); return; }
+    while (c < n) {
+      const l = linhaEd(s, c + 1);
+      if (!l) break;
+      for (const r of l.req) if (r.slug && r.slug !== s) subir(r.slug, r.nv, prof + 1);
+      passos.push({ s, nv: c + 1, custo: l.custo || {}, tempo: l.tempo_s || 0 });
+      c += 1; lv[s] = c;
+    }
+  })(slug, alvo, 0);
+  // Agrupa só passos seguidos do mesmo edifício, para manter a ordem real da obra
+  const grupos = [];
+  for (const p of passos) {
+    let g = grupos[grupos.length - 1];
+    if (!g || g.s !== p.s) { g = { s: p.s, de: p.nv - 1, ate: p.nv, tempo: 0, custo: {} }; grupos.push(g); }
+    g.ate = p.nv; g.tempo += p.tempo;
+    for (const [k, v] of Object.entries(p.custo)) { const kk = REC_WIKI[k] || k; g.custo[kk] = (g.custo[kk] || 0) + (v || 0); }
+  }
+  const total = { tempo: 0, custo: {} };
+  for (const g of grupos) {
+    total.tempo += g.tempo;
+    for (const [k, v] of Object.entries(g.custo)) total.custo[k] = (total.custo[k] || 0) + v;
+  }
+  return { grupos, total, naoInf: [...naoInf] };
+}
+
 function calcGabinete(st) {
+  if (DATA.edificios) {
+    const atual = num(st.edificios.gabinete);
+    const vazio = { atual, prox: atual + 1, predios: [], recursos: [], gargalo: null };
+    if (!atual || atual >= maxEd("office")) return vazio;
+    const c = calcProximo(st, "office", atual, atual + 1);
+    const recursos = c.recursos.filter(r => r.precisa > 0);
+    const gargalo = recursos.filter(r => r.cobre !== null && r.cobre < 1).sort((a, b) => a.cobre - b.cobre)[0] || null;
+    return { atual, prox: atual + 1, recursos, gargalo,
+      predios: c.reqs.filter(r => r.informado).map(r => ({ b: r.b, tem: r.tem, precisa: r.precisa, ok: r.ok })),
+      poderAtual: (linhaEd("office", atual) || {}).poder, poderProx: (linhaEd("office", atual + 1) || {}).poder };
+  }
   const atual = num(st.edificios.gabinete);
   const predios = st.reqPredios.filter(r => r.b && num(r.n) > 0).map(r => {
     const tem = num(st.edificios[r.b]);
@@ -898,7 +1055,11 @@ const fmtBig = n => n >= 1e6 ? (n / 1e6).toLocaleString(loc(), { maximumFraction
   : n >= 1e3 ? (n / 1e3).toLocaleString(loc(), { maximumFractionDigits: 1 }) + "K" : fmt(n);
 const nomeRec = k => t("rec." + k);
 const nomeTropa = k => t("tropa." + k);
-const nomeEd = k => t("b." + k);
+const nomeEd = k => {
+  const key = SLUG2KEY[k] || k;
+  if (TXT["b." + key]) return t("b." + key);
+  return (DATA.edificios && DATA.edificios[k]) ? DATA.edificios[k].nome : k;
+};
 
 /* =========================================================
    5. INTERFACE — formulário, armazenamento e relatório
@@ -984,7 +1145,7 @@ function unitInput(k, campo, sufixo) {
 }
 
 function buildForm() {
-  for (const [grupo, alvo] of [["perfil", "perfil"], ["militar", "bonus"], ["desenv", "bonus"], ["confisco", "bonus"], ["edificios", "edificios"]]) {
+  for (const [grupo, alvo] of [["perfil", "perfil"], ["militar", "bonus"], ["desenv", "bonus"], ["confisco", "bonus"]]) {
     const box = document.getElementById("f-" + grupo); box.replaceChildren();
     for (const [id, chave, tipo] of FIELDS[grupo]) {
       const rot = tipo === "conf" ? t("f.conf", { r: t(chave) }) : t(chave);
@@ -992,6 +1153,13 @@ function buildForm() {
       l.append(input(state[alvo][id], v => { state[alvo][id] = v; }, tipo === "t" ? { inputmode: "text" } : {}));
       box.append(l);
     }
+  }
+  // Edifícios: todos os da wiki, principais primeiro
+  const fe = document.getElementById("f-edificios"); fe.replaceChildren();
+  for (const slug of edList()) {
+    const k = edKey(slug), l = el("label", {}, nomeEd(slug));
+    l.append(input(state.edificios[k], v => { state.edificios[k] = v; }, { inputmode: "numeric" }));
+    fe.append(l);
   }
   buildEquipes();
   // Tropas
@@ -1007,28 +1175,39 @@ function buildForm() {
     }
     tt.append(tr);
   }
-  // Requisitos do Gabinete
-  const tp = document.getElementById("t-req-pred"); tp.replaceChildren();
-  const hp = el("tr"); [t("th.edificio"), t("th.nivelExigido")].forEach(x => hp.append(el("th", {}, x))); tp.append(hp);
-  state.reqPredios.forEach((r, i) => {
-    const tr = el("tr"), td1 = el("td"), td2 = el("td");
-    const sel = el("select", { "aria-label": t("th.edificio") });
-    sel.append(el("option", { value: "" }, "—"));
-    BUILDING_OPTIONS.forEach(v => { const o = el("option", { value: v }, nomeEd(v)); if (r.b === v) o.selected = true; sel.append(o); });
-    sel.addEventListener("change", () => { state.reqPredios[i].b = sel.value; changed(); });
-    td1.append(sel); td2.append(input(r.n, x => { state.reqPredios[i].n = x; }, { "aria-label": t("th.nivelExigido") }));
-    tr.append(td1, td2); tp.append(tr);
-  });
+  buildProximo();
   const trr = document.getElementById("t-req-rec"); trr.replaceChildren();
-  const hrr = el("tr"); [t("th.recurso"), t("th.tem"), t("th.precisa")].forEach(x => hrr.append(el("th", {}, x))); trr.append(hrr);
+  const hrr = el("tr"); [t("th.recurso"), t("th.tem")].forEach(x => hrr.append(el("th", {}, x))); trr.append(hrr);
   for (const k of GAME.recursos) {
     const tr = el("tr"); tr.append(el("td", {}, nomeRec(k)));
-    const a = el("td"), b = el("td");
-    a.append(unitInput(k, "tem", " · " + t("th.tem")));
-    b.append(unitInput(k, "precisa", " · " + t("th.precisa")));
-    tr.append(a, b); trr.append(tr);
+    const a = el("td"); a.append(unitInput(k, "tem", " · " + t("th.tem")));
+    tr.append(a); trr.append(tr);
   }
+  const fa = document.getElementById("f-acel"); fa.replaceChildren();
+  const la = el("label", {}, t("px.acel"));
+  la.append(input(state.proximo.acel, v => { state.proximo.acel = v; }));
+  fa.append(la);
   document.getElementById("example-notice").hidden = !state.exemplo;
+}
+
+// Aba Próximo Nível: edifício, nível atual (vazio = aba Edifícios) e nível desejado
+function buildProximo() {
+  const box = document.getElementById("f-proximo"); box.replaceChildren();
+  const px = state.proximo;
+  const l1 = el("label", {}, t("px.ed"));
+  const sel = el("select", { "aria-label": t("px.ed") });
+  for (const slug of edList()) {
+    const o = el("option", { value: slug }, nomeEd(slug)); if (slug === px.ed) o.selected = true; sel.append(o);
+  }
+  sel.addEventListener("change", () => { px.ed = sel.value; px.de = ""; px.ate = ""; buildProximo(); changed(); });
+  l1.append(sel);
+  const atual = state.edificios[edKey(px.ed)];
+  const l2 = el("label", {}, t("px.de"));
+  l2.append(input(px.de, v => { px.de = v; }, { inputmode: "numeric", placeholder: atual ? String(atual) : "" }));
+  const base = num(px.de !== "" ? px.de : atual);
+  const l3 = el("label", {}, t("px.ate"));
+  l3.append(input(px.ate, v => { px.ate = v; }, { inputmode: "numeric", placeholder: base ? String(base + 1) : "" }));
+  box.append(l1, l2, l3);
 }
 
 // Equipes: herói escolhido + capacidade de cada um
@@ -1154,34 +1333,85 @@ function renderReport() {
   const sc = el("div", { class: "tbl-scroll" }); sc.append(tbl); ti.append(sc);
   ti.append(el("p", { class: "muted" }, t("ti.nota")));
 
-  // Gabinete
-  const g = calcGabinete(state);
-  const gb = document.getElementById("out-gabinete"); gb.replaceChildren();
-  gb.append(el("h2", {}, g.atual ? t("g.h", { nv, a: g.atual, b: g.prox }) : t("g.hVazio")));
-  if (g.poderAtual && g.poderProx) {
-    const pdl = el("dl", { class: "kv" });
-    kv(pdl, t("g.poder"), "+" + fmt(g.poderProx - g.poderAtual), "src.tabela"); gb.append(pdl);
-  }
-  if (g.predios.length || g.recursos.length) {
-    const rt = el("table"); const rh = el("tr");
-    [t("g.req"), t("g.tem"), t("g.precisa"), ""].forEach(x => rh.append(el("th", {}, x))); rt.append(rh);
-    g.predios.forEach(p => {
-      const tr = el("tr"); tr.append(el("td", {}, nomeEd(p.b)), el("td", {}, `${nv} ${p.tem}`), el("td", {}, `${nv} ${p.precisa}`));
-      const td = el("td"); td.append(el("span", { class: "pill " + (p.ok ? "ok" : "no") }, p.ok ? "ok" : t("g.falta", { x: p.precisa - p.tem })));
-      tr.append(td); rt.append(tr);
-    });
-    g.recursos.forEach(r => {
-      const tr = el("tr"); tr.append(el("td", {}, nomeRec(r.k)), el("td", {}, isNaN(r.tem) ? "?" : fmtBig(r.tem)), el("td", {}, fmtBig(r.precisa)));
-      const td = el("td");
-      if (r.falta === null) td.append(el("span", { class: "pill mid" }, t("g.informe")));
-      else td.append(el("span", { class: "pill " + (r.falta === 0 ? "ok" : "no") }, r.falta === 0 ? "ok" : t("g.falta", { x: fmtBig(r.falta) })));
-      tr.append(td); rt.append(tr);
-    });
-    const s2 = el("div", { class: "tbl-scroll" }); s2.append(rt); gb.append(s2);
-    if (g.gargalo) gb.append(el("p", { class: "muted" }, t("g.gargalo", { r: nomeRec(g.gargalo.k), p: fmtPct(g.gargalo.cobre) })));
-  } else gb.append(el("p", { class: "muted" }, t("g.vazio")));
+  renderProximo();
 
   if (analiseAtiva) renderAnalise();
+}
+
+function renderProximo() {
+  const box = document.getElementById("out-proximo"); box.replaceChildren();
+  const nv = t("nv");
+  if (!DATA.edificios) {
+    box.append(el("h2", {}, t("tab.proximo")), el("p", { class: "muted" }, t(DATA.carregando ? "px.carregando" : "px.semDados")));
+    return;
+  }
+  const px = state.proximo, slug = DATA.edificios[px.ed] ? px.ed : "office", nome = nomeEd(slug), max = maxEd(slug);
+  const de = num(px.de !== "" ? px.de : state.edificios[edKey(slug)]);
+  let ate = px.ate !== "" ? num(px.ate) : de + 1;
+  ate = Math.min(Math.max(ate, de + 1), max);
+  if (de >= max) {
+    box.append(el("h2", {}, nome), el("p", { class: "muted" }, t("px.max", { e: nome, nv, n: max })));
+    return;
+  }
+  const c = calcProximo(state, slug, de, ate);
+  box.append(el("h2", {}, t("px.h", { e: nome, nv, a: de, b: ate })));
+  const dl = el("dl", { class: "kv" });
+  kv(dl, t("px.tBase"), fmtTempo(c.tempo), "src.wiki");
+  kv(dl, t("px.tReal", { v: c.vel.toLocaleString(loc()) }), fmtTempo(c.real), "src.dados");
+  if (c.poder) kv(dl, t("px.poder"), "+" + fmt(c.poder), "src.wiki");
+  if (c.acelCobre !== null) kv(dl, t("px.acelCobre"), fmtPct(c.acelCobre), "src.dados");
+  box.append(dl);
+
+  // Recursos: tenho / preciso / falta
+  const rt = el("table"); const rh = el("tr");
+  [t("px.rec"), t("px.tenho"), t("px.preciso"), t("px.falta")].forEach((x, i) => rh.append(el("th", { class: i ? "num" : "" }, x))); rt.append(rh);
+  c.recursos.filter(r => r.precisa > 0).forEach(r => {
+    const tr = el("tr"); tr.append(el("td", {}, nomeRec(r.k)), el("td", { class: "num" }, isNaN(r.tem) ? "—" : fmtBig(r.tem)), el("td", { class: "num" }, fmtBig(r.precisa)));
+    const td = el("td", { class: "num" });
+    if (r.falta === null) td.append(el("span", { class: "pill mid" }, t("g.informe")));
+    else td.append(el("span", { class: "pill " + (r.falta === 0 ? "ok" : "no") }, r.falta === 0 ? "ok" : fmtBig(r.falta)));
+    tr.append(td); rt.append(tr);
+  });
+  const s1 = el("div", { class: "tbl-scroll" }); s1.append(rt); box.append(s1);
+
+  // Pré-requisitos
+  box.append(el("h3", {}, t("px.req")));
+  if (!c.reqs.length) box.append(el("p", { class: "muted" }, t("px.semReq")));
+  else {
+    const qt = el("table"); const qh = el("tr");
+    [t("th.edificio"), t("px.tenho"), t("px.preciso"), ""].forEach(x => qh.append(el("th", {}, x))); qt.append(qh);
+    c.reqs.forEach(r => {
+      const tr = el("tr"); tr.append(el("td", {}, nomeEd(r.b)), el("td", {}, r.informado ? `${nv} ${r.tem}` : "—"), el("td", {}, `${nv} ${r.precisa}`));
+      const td = el("td");
+      if (!r.informado) td.append(el("span", { class: "pill mid" }, t("px.confira")));
+      else td.append(el("span", { class: "pill " + (r.ok ? "ok" : "no") }, r.ok ? "ok" : t("g.falta", { x: r.precisa - r.tem })));
+      tr.append(td); qt.append(tr);
+    });
+    const s2 = el("div", { class: "tbl-scroll" }); s2.append(qt); box.append(s2);
+  }
+
+  // Caminho até a meta (inclui os pré-requisitos de cada nível)
+  const plano = planoMeta(state, slug, de, ate);
+  const outros = plano.grupos.filter(g => g.s !== slug);
+  box.append(el("h3", {}, t("px.caminho", { e: nome, nv, n: ate })));
+  if (!outros.length && ate === de + 1) box.append(el("p", { class: "muted" }, t("px.okTudo")));
+  else {
+    box.append(el("p", { class: "muted" }, t("px.caminhoP")));
+    const vel = 1 + num(state.bonus.velConstrucao) / 100;
+    const pt = el("table"); const ph = el("tr");
+    ["#", t("th.edificio"), t("px.niveis"), t("px.tempo")].forEach((x, i) => ph.append(el("th", { class: i === 3 ? "num" : "" }, x))); pt.append(ph);
+    plano.grupos.forEach((g, i) => {
+      const tr = el("tr");
+      tr.append(el("td", {}, String(i + 1)), el("td", {}, nomeEd(g.s)), el("td", {}, `${g.de} → ${g.ate}`), el("td", { class: "num" }, fmtTempo(g.tempo / vel)));
+      pt.append(tr);
+    });
+    const tt = el("tr");
+    tt.append(el("td", {}, ""), el("td", {}, t("px.total")), el("td", {}, GAME.recursos.filter(k => plano.total.custo[k]).map(k => `${nomeRec(k)} ${fmtBig(plano.total.custo[k])}`).join(" · ")),
+      el("td", { class: "num" }, fmtTempo(plano.total.tempo / vel)));
+    tt.style.fontWeight = "600"; pt.append(tt);
+    const s3 = el("div", { class: "tbl-scroll" }); s3.append(pt); box.append(s3);
+  }
+  if (plano.naoInf.length) box.append(el("p", { class: "muted" }, t("px.naoInf", { l: plano.naoInf.map(nomeEd).join(", ") })));
 }
 
 /* =========================================================
@@ -1293,9 +1523,9 @@ function analisar(st) {
 
   // Gabinete
   const predFalta = g.predios.filter(p => !p.ok);
-  predFalta.forEach(p => melhorar.push([t("a.pred", { b: nomeEd(p.b), nv, a: p.tem, g: g.prox, n: p.precisa }), "src.dados"]));
+  predFalta.forEach(p => melhorar.push([t("a.pred", { b: nomeEd(p.b), nv, a: p.tem, g: g.prox, n: p.precisa }), DATA.edificios ? "src.wiki" : "src.dados"]));
   const recFalta = g.recursos.filter(r => r.falta > 0).sort((a, b) => a.cobre - b.cobre);
-  recFalta.forEach(r => melhorar.push([t("a.rec", { r: nomeRec(r.k), p: fmtPct(r.cobre), f: fmtBig(r.falta) }), "src.dados"]));
+  recFalta.forEach(r => melhorar.push([t("a.rec", { r: nomeRec(r.k), p: fmtPct(r.cobre), f: fmtBig(r.falta) }), DATA.edificios ? "src.wiki" : "src.dados"]));
   g.recursos.filter(r => r.falta === 0).forEach(r => fortes.push([t("a.recOk", { r: nomeRec(r.k) }), "src.dados"]));
 
   // Próximos passos, em ordem de prioridade
@@ -1405,6 +1635,7 @@ document.querySelectorAll(".tabs .tab").forEach(b => b.addEventListener("click",
   document.querySelectorAll(".tabs .tab").forEach(x => x.setAttribute("aria-selected", x === b ? "true" : "false"));
   document.querySelectorAll(".pane").forEach(p => p.classList.toggle("on", p.id === "pane-" + b.dataset.tab));
   if (b.dataset.tab === "equipes") buildEquipes(); // filas podem ter mudado
+  if (b.dataset.tab === "proximo") buildProximo(); // nível atual pode ter mudado
 }));
 document.getElementById("btn-example").addEventListener("click", () => { state = exampleState(); save(); buildForm(); renderReport(); });
 document.getElementById("btn-clear").addEventListener("click", () => {
@@ -1418,6 +1649,7 @@ applyStatic();
 document.getElementById("sync-status").textContent = t("s.inicial");
 buildForm();
 renderReport();
+loadData().then(() => { buildForm(); renderReport(); });
 </script>
 
 <script type="module">
