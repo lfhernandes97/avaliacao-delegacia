@@ -448,8 +448,9 @@ const HERO = Object.fromEntries(HEROES.map(h => [h.id, h]));
 const SLUG2KEY = { office: "gabinete", command: "centroComando", embassy: "comunicacoes",
   "guard-barracks": "guardas", "biker-barracks": "motos", "shooter-barracks": "atiradores" };
 const REC_WIKI = { municao: "municao", dinheiro: "dinheiro", energia: "energia", gasolina: "combustivel" };
+// Só os edifícios que afetam a progressão (pré-requisitos do Gabinete e do Electro a partir do Gabinete 8)
 const ED_PRINCIPAIS = ["office", "command", "embassy", "research-center", "guard-barracks", "biker-barracks",
-  "shooter-barracks", "hospital", "warehouse", "wall"];
+  "shooter-barracks", "hospital"];
 const DATA = { edificios: null, electro: null, erro: false, carregando: true };
 async function loadData() {
   try {
@@ -480,9 +481,7 @@ function nivelEf(st, slug) {
 }
 function edList() {
   if (!DATA.edificios) return Object.keys(SLUG2KEY);
-  const resto = Object.keys(DATA.edificios).filter(k => !ED_PRINCIPAIS.includes(k))
-    .sort((a, b) => nomeEd(a).localeCompare(nomeEd(b), "pt"));
-  return [...ED_PRINCIPAIS.filter(k => DATA.edificios[k]), ...resto];
+  return ED_PRINCIPAIS.filter(k => DATA.edificios[k]);
 }
 function linhaEd(slug, n) {
   if (n > 30) {
@@ -591,7 +590,7 @@ const TXT = {
     "Copie da tela <b>Visão Geral</b> do jogo. Não some bônus de tecnologia, VIP ou ilha: a Visão Geral já traz o total.",
     "Copy from the game's <b>Overview</b> screen. Don't add up tech, VIP or island bonuses: the Overview already shows the total.",
     "Copia de la pantalla <b>Visión general</b> del juego. No sumes bonos de tecnología, VIP o isla: la Visión general ya muestra el total."],
-  "hint.edificios": ["Nível atual de cada edifício. Nos edifícios com Electro, quem já está no Nv. 30 escolhe a etapa ao lado (cada Electro tem 5 etapas, como no jogo). Os primeiros são os mais usados na análise.", "Current level of each building. For buildings with Electro, if you're at Lv. 30 pick the stage next to it (each Electro has 5 stages, as in the game). The first ones matter most for the analysis.", "Nivel actual de cada edificio. En los edificios con Electro, si ya estás en el Nv. 30 elige la etapa al lado (cada Electro tiene 5 etapas, como en el juego). Los primeros son los más usados en el análisis."],
+  "hint.edificios": ["Nível atual dos edifícios que contam para a progressão. Nos que têm Electro, quem já está no Nv. 30 escolhe a etapa ao lado (cada Electro tem 5 etapas, como no jogo).", "Current level of the buildings that matter for progression. For those with Electro, if you're at Lv. 30 pick the stage next to it (each Electro has 5 stages, as in the game).", "Nivel actual de los edificios que cuentan para la progresión. En los que tienen Electro, si ya estás en el Nv. 30 elige la etapa al lado (cada Electro tiene 5 etapas, como en el juego)."],
   "hint.equipes": [
     "Escolha os heróis de cada equipe e informe a <b>Capacidade da Equipe</b> de cada um (tela do herói, canto inferior direito). Sem capacidade, a equipe conta só a capacidade de despacho base.",
     "Pick each squad's heroes and enter each one's <b>Squad Capacity</b> (hero screen, bottom right). Without capacity, the squad counts only the base dispatch capacity.",
@@ -1007,7 +1006,7 @@ function calcProximo(st, slug, de, ate) {
   const vel = num(st.bonus.velConstrucao), real = tempo / (1 + vel / 100);
   const pDe = de > 0 && linhaEd(slug, de) ? linhaEd(slug, de).poder || 0 : 0;
   const pAte = linhaEd(slug, ate) ? linhaEd(slug, ate).poder || 0 : 0;
-  const reqs = Object.entries(reqMax).map(([b, precisa]) => {
+  const reqs = Object.entries(reqMax).filter(([b]) => ED_PRINCIPAIS.includes(b)).map(([b, precisa]) => {
     const informado = nivelInformado(st, b), tem = nivelEf(st, b);
     return { b, precisa, tem, informado, ok: informado && tem >= precisa };
   });
@@ -1474,7 +1473,8 @@ function renderProximo() {
     tt.style.fontWeight = "600"; pt.append(tt);
     const s3 = el("div", { class: "tbl-scroll" }); s3.append(pt); box.append(s3);
   }
-  if (plano.naoInf.length) box.append(el("p", { class: "muted" }, t("px.naoInf", { l: plano.naoInf.map(nomeEd).join(", ") })));
+  const naoInf = plano.naoInf.filter(b => ED_PRINCIPAIS.includes(b));
+  if (naoInf.length) box.append(el("p", { class: "muted" }, t("px.naoInf", { l: naoInf.map(nomeEd).join(", ") })));
 }
 
 /* =========================================================
