@@ -461,6 +461,8 @@ async function loadData() {
   DATA.carregando = false;
 }
 const edKey = slug => SLUG2KEY[slug] || slug;
+// Electro liberado no jogo hoje: até o Electro 3 completo (Nv. 45). Para liberar o próximo, trocar para 50.
+const ELECTRO_MAX_NV = 45;
 const ELECTRO_MAP = { office: "office", command: "command", embassy: "embassy", hospital: "hospital",
   "guard-barracks": "guard", "biker-barracks": "biker", "shooter-barracks": "shooter" };
 const electroDe = slug => (DATA.electro && ELECTRO_MAP[slug]) ? DATA.electro[ELECTRO_MAP[slug]] || null : null;
@@ -497,7 +499,7 @@ function maxEd(slug) {
   if (!DATA.edificios || !DATA.edificios[slug]) return 0;
   const base = Math.max(...DATA.edificios[slug].niveis.map(x => x.nv));
   const e = electroDe(slug);
-  return e ? Math.max(base, ...e.etapas.flatMap(f => f.niveis.map(x => x.nv))) : base;
+  return e ? Math.max(base, ...e.etapas.flatMap(f => f.niveis.map(x => x.nv)).filter(n => n <= ELECTRO_MAX_NV)) : base;
 }
 const nivelInformado = (st, slug) => String(st.edificios[edKey(slug)] ?? "").trim() !== "" || num((st.electro || {})[edKey(slug)]) > 30;
 function fmtTempo(seg) {
@@ -561,7 +563,7 @@ const TXT = {
   "px.h": ["{e} {nv} {a} → {b}", "{e} {nv} {a} → {b}", "{e} {nv} {a} → {b}"],
   "px.semDados": ["Não foi possível carregar as tabelas da wiki (pasta data). Abra o site pelo endereço publicado.", "Couldn't load the wiki tables (data folder). Open the site from its published address.", "No se pudieron cargar las tablas de la wiki (carpeta data). Abre el sitio desde su dirección publicada."],
   "px.carregando": ["Carregando tabelas da wiki…", "Loading wiki tables…", "Cargando tablas de la wiki…"],
-  "px.max": ["{e} já está no nível máximo da tabela da wiki ({nv} {n}).", "{e} is already at the wiki table's max level ({nv} {n}).", "{e} ya está en el nivel máximo de la tabla de la wiki ({nv} {n})."],
+  "px.max": ["{e} já está no nível máximo liberado no jogo hoje ({nv} {n}).", "{e} is already at the max level available in the game today ({nv} {n}).", "{e} ya está en el nivel máximo disponible hoy en el juego ({nv} {n})."],
   "px.nucleo": ["Núcleos Eletro", "Electro Cores", "Núcleos Electro"],
   "ed.semElectro": ["Sem Electro", "No Electro", "Sin Electro"],
   "ed.grupo": ["Electro {e} · Nv. {a}–{b}", "Electro {e} · Lv. {a}–{b}", "Electro {e} · Nv. {a}–{b}"],
@@ -1208,6 +1210,7 @@ function buildForm() {
     sel.append(el("option", { value: "" }, t("ed.semElectro")));
     e.etapas.forEach((f, i) => {
       const nvs = f.niveis.map(x => x.nv);
+      if (Math.min(...nvs) > ELECTRO_MAX_NV) return;
       const og = el("optgroup", { label: t("ed.grupo", { e: i + 1, a: Math.min(...nvs), b: Math.max(...nvs) }) });
       f.niveis.forEach((lv, j) => {
         const ult = j === f.niveis.length - 1;
