@@ -262,6 +262,7 @@ footer p { margin: 0 0 8px; }
         <p class="status" id="sync-status"></p>
       </div>
       <div class="actions">
+        <button type="button" class="ghost" id="btn-importar" data-i18n="btn.importar" title="">Importar leitura</button><input type="file" id="arq-leitura" accept=".json,application/json" hidden>
         <button type="button" class="ghost" id="btn-example" data-i18n="btn.example">Carregar exemplo</button>
         <button type="button" class="ghost" id="btn-clear" data-i18n="btn.clear">Limpar tudo</button>
       </div>
@@ -557,6 +558,10 @@ const TXT = {
   "btn.logout": ["Sair", "Sign out", "Salir"],
   "intro.h1": ["Sua delegacia em números", "Your precinct in numbers", "Tu comisaría en números"],
   "btn.example": ["Carregar exemplo", "Load example", "Cargar ejemplo"],
+  "btn.importar": ["Importar leitura", "Import reading", "Importar lectura"],
+  "imp.ok": ["Leitura importada: {n} campos atualizados ({lista}). Confira e ajuste se precisar.", "Reading imported: {n} fields updated ({lista}). Check and adjust if needed.", "Lectura importada: {n} campos actualizados ({lista}). Revise y ajuste si es necesario."],
+  "imp.nada": ["Nenhum dado reconhecido neste arquivo. Use o JSON gerado pelo leitor (leitura-AAAA-MM-DD_HHmm.json).", "No data recognized in this file. Use the JSON made by the reader (leitura-YYYY-MM-DD_HHmm.json).", "No se reconoció ningún dato. Use el JSON generado por el lector (leitura-AAAA-MM-DD_HHmm.json)."],
+  "imp.erro": ["Não consegui ler o arquivo: {e}", "Could not read the file: {e}", "No pude leer el archivo: {e}"],
   "btn.clear": ["Limpar tudo", "Clear all", "Borrar todo"],
   "confirm.clear": ["Apagar todos os dados preenchidos?", "Delete all the data you entered?", "¿Borrar todos los datos ingresados?"],
   "auth.entrar": ["Entrar", "Sign in", "Entrar"],
@@ -2130,6 +2135,137 @@ document.getElementById("btn-clear").addEventListener("click", () => {
   const p = state.perfil || {};
   state = emptyState(); state.perfil = { nome: p.nome || "", estado: p.estado || "" };
   save(); buildForm(); renderReport();
+});
+
+/* Importa o JSON do leitor de OCR (leitor\ler-conta.ps1). Só preenche o que reconhece com segurança. */
+const NUM_RE = /\d{1,3}(?:\.\d{3})+/;
+const numBR = v => Number(String(v).replace(/\./g, ""));
+const okNum = v => /^\d{1,3}(\.\d{3})+$/.test(v);
+function lerPoderDet(txt, out) {
+  const rot = [["construcao", /Constru[cç][aã]o/i], ["equipHeroi", /Equip de Her[oó]i/i], ["equipChefe", /Equip de Chefe/i],
+    ["distintivo", /Distintivo/i], ["tecnologia", /Tecnol[oó]gico/i], ["cao", /C[aã]o Policial/i], ["equipe", /Poder da Equipe/i], ["heroi", /Poder de Her[oó]i:/i]];
+  const partes = String(txt || "").split(" | ");
+  partes.forEach((p, i) => {
+    for (const [k, re] of rot) {
+      if (!re.test(p) || !/:/.test(p)) continue;
+      const ns = (partes[i + 1] || "").split(/[\/\s]+/).filter(okNum);
+      if (ns.length === 2) out[k] = { a: ns[0], r: ns[1] };
+      else if (ns.length === 1 && /[\/\s]/.test(partes[i + 1]) && !out[k]) out[k] = { a: "", r: ns[0] };
+      break;
+    }
+  });
+}
+function diasDe(txt) {
+  const d = +(txt.match(/(\d+)\s*d/) || [0, 0])[1], h = +(txt.match(/(\d+)\s*Hrs/i) || [0, 0])[1], mi = +(txt.match(/(\d+)\s*Min/i) || [0, 0])[1];
+  return d + h / 24 + mi / 1440;
+}
+function importarLeitura(j) {
+  const feitos = [];
+  const st = state;
+  // Poder total
+  const topo = String(j.topo || (j.chefe && j.chefe.perfil) || "");
+  const mp = topo.match(/(\d{1,3}(?:\.\d{3}){2,})/);
+  if (mp) { st.perfil = st.perfil || {}; st.perfil.poder = mp[1]; feitos.push("poder"); }
+  // Detalhes do Poder (página 2 tem prioridade, é mais limpa)
+  if (j.poder) {
+    const det = {}; lerPoderDet(j.poder.pag1, det); lerPoderDet(j.poder.pag2, det);
+    // Confere com os totais da Visão Geral (rótulos e números na mesma ordem)
+    const vp = String(j.poder.visao || "").split(" | "), vr = vp.filter(x => !okNum(x)), vn = vp.filter(okNum).map(numBR), V = {};
+    const vmap = [["equipe", /Equipe/], ["construcao", /Constru/], ["tecnologia", /Tecnol/], ["chefe", /Chefe/], ["heroi", /Her/], ["cao", /C.o Policial/]];
+    if (vn.length === vr.length) vr.forEach((r, i) => { const m = vmap.find(([, re]) => re.test(r)); if (m) V[m[0]] = vn[i]; });
+    const fmt = n => Math.round(n).toLocaleString("pt-BR");
+    const pega = (k, v) => { det[k] = { a: fmt(v), r: (det[k] || {}).r || "" }; };
+    for (const k of ["equipe", "construcao", "tecnologia", "cao"]) if (V[k]) pega(k, V[k]);
+    const dif = (tot, a, b) => { // tot = a + b: corrige o lado que não fecha
+      if (!V[tot] || !det[a] || !det[a].a) return;
+      const va = numBR(det[a].a), vb = det[b] && det[b].a ? numBR(det[b].a) : NaN;
+      if (va + vb !== V[tot] && va < V[tot]) pega(b, V[tot] - va);
+    };
+    dif("heroi", "heroi", "equipHeroi"); dif("chefe", "equipChefe", "distintivo");
+    let n = 0;
+    for (const k of PODER_CATS) if (det[k] && det[k].a) { st.poderDet[k] = { ...(st.poderDet[k] || {}), a: det[k].a, r: det[k].r }; n++; }
+    if (n) feitos.push("poderDet " + n + "/8");
+  }
+  const ch = j.chefe && typeof j.chefe === "object" ? j.chefe : null;
+  if (ch) {
+    // Equipamento: nível atual = linha da wiki cujo custo de ferro é o da próxima melhoria, menos 1
+    let n = 0, estoque = null;
+    for (const [k] of PECAS) {
+      const txt = (ch.equipamento || {})[k] || "";
+      const m = txt.match(/(\d{1,3}(?:\.\d{3})*)\/(\d{1,3}(?:\.\d{3})+)/);
+      if (!m) continue;
+      if (!estoque) estoque = txt.split("||")[1] || "";
+      const custo = numBR(m[2]);
+      const linhas = ((DATA.chefe || {}).equipamento_custo_por_nivel || { linhas: [] }).linhas;
+      const lin = linhas.find(l => l[0] > 0 && l[2] === custo);
+      if (lin) { const de = lin[0] - 1; st.chefe[k] = { ...st.chefe[k], de: String(de) }; if (num(st.chefe[k].ate) <= de) st.chefe[k].ate = ""; n++; }
+    }
+    if (n) feitos.push("equip. chefe " + n + "/6");
+    // Distintivos "4·5·4"
+    n = 0;
+    for (const [k] of PECAS) {
+      const v = String((ch.distintivos || {})[k] || "").split(/[·.\s]+/).filter(Boolean);
+      if (v.length === 3 && v.every(x => /^[1-9]$/.test(x))) { st.dist[k] = { ...st.dist[k], b: v }; n++; }
+    }
+    if (n) feitos.push("distintivos " + n + "/6");
+    // Materiais: ferro / gel / projeto (estoque/custo)
+    if (estoque) {
+      const ms = [...estoque.matchAll(/(\d{1,3}(?:\.\d{3})*)\/\d/g)].map(x => numBR(x[1]));
+      ["ferro", "gel", "projeto"].forEach((k, i) => { if (ms[i] !== undefined) st.mat[k] = String(ms[i]); });
+      if (ms.length) feitos.push("materiais");
+    }
+    const ed = String(ch.estoqueDist || "").match(/(\d[\d.]*)\/\d[\d.]*\s*\|\s*(\d[\d.]*)\/\d/);
+    if (ed) { st.mat.molde = String(numBR(ed[1])); st.mat.autorizacao = String(numBR(ed[2])); feitos.push("molde/autorização"); }
+    // Hospital: "Feridos | 1/164,3K"
+    const fh = String(ch.equipe || "").match(/Feridos \| ([\d.]+)\/([\d.,]+[KM]?)/);
+    if (fh) { st.filas.feridos = fh[1]; st.filas.hospCap = fh[2]; feitos.push("hospital"); }
+  }
+  // Inventário: munição, dinheiro, energia, gasolina = 4 valores a partir do primeiro em bilhões
+  if (j.inventario && typeof j.inventario === "object") {
+    const tk = String(j.inventario.recursos || "").split(" | ").map(x => x.trim());
+    const i0 = tk.findIndex(x => /^\d+(,\d+)?B$/.test(x));
+    if (i0 >= 0 && tk.slice(i0, i0 + 4).every(x => /^\d+(,\d+)?[KMB]$/.test(x))) {
+      GAME.recursos.forEach((k, i) => {
+        const v = tk[i0 + i], u = v.slice(-1);
+        st.reqRecursos[k] = { ...st.reqRecursos[k], tem: v.slice(0, -1), temU: u };
+      });
+      feitos.push("recursos");
+    }
+    // Aceleradores: universal + construção (ordem da tela: universal, treino, construção, pesquisa, cura)
+    const ac = String(j.inventario.aceleradores || "").split(" | ").filter(x => /Min|Hrs|\dd/.test(x));
+    if (ac.length >= 3) { st.proximo.acel = (diasDe(ac[0]) + diasDe(ac[2])).toFixed(1).replace(".", ","); feitos.push("aceleradores"); }
+  }
+  // Cães: { "Buggy": "Nível | 60 || Nv. 6" }
+  if (j.caes && typeof j.caes === "object") {
+    let n = 0;
+    for (const [nome, v] of Object.entries(j.caes)) {
+      const c = CAES.find(c => nome.toLowerCase().includes(c.nome.toLowerCase()));
+      if (!c) continue;
+      const [a, b] = String(v).split("||");
+      const nv = (a || "").match(/\b(\d{1,2})\b/), hb = (b || "").match(/(\d)/);
+      if (nv) { st.caes[c.id] = { ...st.caes[c.id], nv: nv[1] }; if (hb) st.caes[c.id].hab = hb[1]; n++; }
+    }
+    if (n) feitos.push("cães " + n + "/5");
+  }
+  // Filas: obras ociosas e pesquisa
+  if (typeof j.filas === "string" && /Fila de Obras/.test(j.filas)) {
+    const bloco = j.filas.split("Treinamento")[0];
+    st.filas.obrasOciosas = String((bloco.match(/Ocioso/g) || []).length);
+    feitos.push("filas");
+  }
+  return feitos;
+}
+document.getElementById("btn-importar").addEventListener("click", () => document.getElementById("arq-leitura").click());
+document.getElementById("arq-leitura").addEventListener("change", async ev => {
+  const f = ev.target.files[0]; ev.target.value = "";
+  if (!f) return;
+  try {
+    const txt = (await f.text()).replace(/^\uFEFF/, "");
+    const feitos = importarLeitura(JSON.parse(txt));
+    if (!feitos.length) { alert(t("imp.nada")); return; }
+    state.exemplo = false; save(); buildForm(); renderReport();
+    alert(t("imp.ok", { n: feitos.length, lista: feitos.join(", ") }));
+  } catch (e) { alert(t("imp.erro", { e: e.message })); }
 });
 
 applyStatic();
