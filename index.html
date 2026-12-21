@@ -332,6 +332,7 @@ table.promo td:first-child { font-weight: 600; }
         <button class="tab" role="tab" data-tab="edificios" aria-selected="false" data-i18n="tab.edificios">Edifícios</button>
         <button class="tab" role="tab" data-tab="equipes" aria-selected="false" data-i18n="tab.equipes">Equipes</button>
         <button class="tab" role="tab" data-tab="tropas" aria-selected="false" data-i18n="tab.tropas">Tropas</button>
+        <button class="tab" role="tab" data-tab="caes" aria-selected="false" data-i18n="tab.caes">Cães</button>
         <button class="tab" role="tab" data-tab="proximo" aria-selected="false" data-i18n="tab.proximo">Próximo Nível</button>
       </div>
 
@@ -362,6 +363,11 @@ table.promo td:first-child { font-weight: 600; }
         <div class="tbl-scroll"><table id="t-tropas"></table></div>
       </div>
 
+      <div class="pane" id="pane-caes">
+        <p class="hint" data-i18n="hint.caes"></p>
+        <div class="tbl-scroll"><table id="t-caes"></table></div>
+      </div>
+
       <div class="pane" id="pane-proximo">
         <p class="hint" data-i18n="hint.proximo"></p>
         <fieldset><legend data-i18n="legend.alvo">Edifício e nível</legend><div class="fields" id="f-proximo"></div></fieldset>
@@ -375,6 +381,7 @@ table.promo td:first-child { font-weight: 600; }
       <div class="card" id="out-despacho"></div>
       <div class="card" id="out-tropas"></div>
       <div class="card" id="out-tiers"></div>
+      <div class="card" id="out-caes"></div>
       <div class="card" id="out-proximo"></div>
     </section>
   </div>
@@ -425,10 +432,7 @@ const HEROES = [
   // Wiki oficial (classe e raridade); escala ainda não verificada
   { id: "franklin", nome: "Franklin", classe: "atiradores", raridade: "SSR", foco: "combate", escala: null },
   { id: "samuel",   nome: "Samuel",   classe: "guardas",    raridade: "SSR", foco: "combate", escala: null },
-  { id: "marcus",   nome: "Marcus",   classe: "guardas",    raridade: "SSR", foco: "combate", escala: null },
   { id: "pamela",   nome: "Pamela",   classe: "motos",      raridade: "SSR", foco: "combate", escala: null },
-  { id: "lexie",    nome: "Lexie",    classe: "motos",      raridade: "SSR", foco: "combate", escala: null },
-  { id: "duke",     nome: "Duke",     classe: "atiradores", raridade: "SSR", foco: "combate", escala: null },
   { id: "leon",     nome: "Leon",     classe: "guardas",    raridade: "SR",  foco: "combate", escala: 0.80 },
   { id: "gary",     nome: "Gary",     classe: "motos",      raridade: "SR",  foco: "combate", escala: 0.80 },
   { id: "vixen",    nome: "Vixen",    classe: "motos",      raridade: "SR",  foco: "combate", escala: 0.80 },
@@ -443,6 +447,13 @@ const HEROES = [
   { id: "zoc",      nome: "Zoc",      classe: "atiradores", raridade: "R",   foco: "desenv",  escala: 0.65 }
 ];
 const HERO = Object.fromEntries(HEROES.map(h => [h.id, h]));
+const CAES = [
+  { id: "foreman", nome: "Foreman", hab: "Ajudante de Construção" },
+  { id: "beacon",  nome: "Beacon",  hab: "Suprimento Doce" },
+  { id: "buggy",   nome: "Buggy",   hab: "Escolta Leal" },
+  { id: "radar",   nome: "Radar",   hab: "Procura do Radar" },
+  { id: "magnus",  nome: "Magnus",  hab: "intimidação das Autoridades" }
+];
 
 /* Tabelas da wiki oficial (data/*.json). Chaves antigas mantidas para os 6 edifícios principais. */
 const SLUG2KEY = { office: "gabinete", command: "centroComando", embassy: "comunicacoes",
@@ -454,9 +465,9 @@ const ED_PRINCIPAIS = ["office", "command", "embassy", "research-center", "guard
 const DATA = { edificios: null, electro: null, erro: false, carregando: true };
 async function loadData() {
   try {
-    const [e, x] = await Promise.all(["edificios", "electro"].map(n =>
+    const [e, x, c] = await Promise.all(["edificios", "electro", "caes"].map(n =>
       fetch(`data/${n}.json`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })));
-    DATA.edificios = e.edificios; DATA.electro = x.electro;
+    DATA.edificios = e.edificios; DATA.electro = x.electro; DATA.caes = c.habilidades;
   } catch (err) { DATA.erro = true; }
   DATA.carregando = false;
 }
@@ -550,6 +561,17 @@ const TXT = {
   "tab.tropas": ["Tropas", "Troops", "Tropas"],
   "tab.gabinete": ["Gabinete", "Chief's Office", "Oficina"],
   "tab.proximo": ["Próximo Nível", "Next Level", "Próximo Nivel"],
+  "tab.caes": ["Cães", "K9", "Perros"],
+  "hint.caes": ["Nível de cada cão (Campo de Treino → Lista) e da habilidade (ícone de pata → Habilidade do Cão Policial). Só os cães já lançados no jogo.", "Each dog's level (Training Ground → List) and skill level (paw icon → K9 Skill). Only dogs already released.", "Nivel de cada perro (Campo de Entrenamiento → Lista) y de su habilidad (icono de huella → Habilidad del Perro Policía). Solo los perros ya lanzados."],
+  "k9.h": ["Centro Tático Canino", "K9 Tactical Center", "Centro Táctico Canino"],
+  "k9.cao": ["Cão · habilidade", "Dog · skill", "Perro · habilidad"],
+  "k9.nivel": ["Nível", "Level", "Nivel"],
+  "k9.hab": ["Nv. habilidade", "Skill lv.", "Nv. habilidad"],
+  "k9.efeito": ["Efeito (inicial–máximo)", "Effect (start–max)", "Efecto (inicial–máximo)"],
+  "k9.recarga": ["recarga", "cooldown", "recarga"],
+  "k9.media": ["Nível médio dos cães", "Average dog level", "Nivel medio de los perros"],
+  "k9.qtd": ["Cães preenchidos", "Dogs entered", "Perros completados"],
+  "k9.vazio": ["Preencha a aba Cães.", "Fill in the K9 tab.", "Completa la pestaña Perros."],
   "hint.proximo": [
     "Escolha o edifício e o nível desejado. Se deixar o nível atual em branco, ele vem da aba Edifícios. Estoque e aceleradores são opcionais e mostram quanto falta.",
     "Pick the building and target level. Leave the current level blank to use the Buildings tab. Stock and speedups are optional and show what's missing.",
@@ -875,6 +897,7 @@ function emptyState() {
     reqRecursos: Object.fromEntries(GAME.recursos.map(k => [k, { tem: "", temU: "M", precisa: "", precisaU: "M" }])),
     proximo: { ed: "office", de: "", ate: "", acel: "", nucleos: "" },
     electro: {},
+    caes: Object.fromEntries(CAES.map(c => [c.id, { nv: "", hab: "" }])),
     exemplo: false
   };
 }
@@ -906,6 +929,7 @@ function normalizar(st) {
   s.perfil = s.perfil || {};
   s.proximo = Object.assign({ ed: "office", de: "", ate: "", acel: "", nucleos: "" }, s.proximo || {});
   s.electro = s.electro || {};
+  s.caes = Object.assign(Object.fromEntries(CAES.map(c => [c.id, { nv: "", hab: "" }])), s.caes || {});
   return s;
 }
 
@@ -1243,6 +1267,16 @@ function buildForm() {
     tt.append(tr);
   }
   buildProximo();
+  // Cães: nível do cão e da habilidade
+  const tc = document.getElementById("t-caes"); tc.replaceChildren();
+  const hc = el("tr"); [t("k9.cao"), t("k9.nivel"), t("k9.hab")].forEach(x => hc.append(el("th", {}, x))); tc.append(hc);
+  for (const c of CAES) {
+    const tr = el("tr"), a = el("td"), b = el("td");
+    tr.append(el("td", {}, `${c.nome} · ${c.hab}`));
+    a.append(input(state.caes[c.id].nv, v => { state.caes[c.id].nv = v; }, { inputmode: "numeric", "aria-label": `${c.nome} · ${t("k9.nivel")}` }));
+    b.append(input(state.caes[c.id].hab, v => { state.caes[c.id].hab = v; }, { inputmode: "numeric", "aria-label": `${c.nome} · ${t("k9.hab")}` }));
+    tr.append(a, b); tc.append(tr);
+  }
   const trr = document.getElementById("t-req-rec"); trr.replaceChildren();
   const hrr = el("tr"); [t("th.recurso"), t("th.tem")].forEach(x => hrr.append(el("th", {}, x))); trr.append(hrr);
   for (const k of GAME.recursos) {
@@ -1402,9 +1436,32 @@ function renderReport() {
   const sc = el("div", { class: "tbl-scroll" }); sc.append(tbl); ti.append(sc);
   ti.append(el("p", { class: "muted" }, t("ti.nota")));
 
+  renderCaes();
   renderProximo();
 
   if (analiseAtiva) renderAnalise();
+}
+
+function renderCaes() {
+  const box = document.getElementById("out-caes"); box.replaceChildren();
+  box.append(el("h2", {}, t("k9.h")));
+  const preenchidos = CAES.filter(c => num(state.caes[c.id].nv) > 0);
+  if (!preenchidos.length) { box.append(el("p", { class: "muted" }, t("k9.vazio"))); return; }
+  const efeito = nome => ((DATA.caes || {}).linhas || []).find(l => String(l[0]).toLowerCase() === nome.toLowerCase()) || null;
+  const tb = el("table"); const hr = el("tr");
+  [t("k9.cao"), t("k9.nivel"), t("k9.hab"), t("k9.efeito")].forEach((x, i) => hr.append(el("th", { class: i === 1 || i === 2 ? "num" : "" }, x))); tb.append(hr);
+  [...CAES].sort((a, b) => num(state.caes[a.id].nv) - num(state.caes[b.id].nv)).forEach(c => {
+    const e = efeito(c.hab), st = state.caes[c.id], tr = el("tr");
+    tr.append(el("td", {}, `${c.nome} · ${c.hab}`), el("td", { class: "num" }, st.nv || "—"), el("td", { class: "num" }, st.hab || "—"),
+      el("td", {}, e ? `${e[1]} · ${t("k9.recarga")} ${e[2]}` : "—"));
+    tb.append(tr);
+  });
+  const sc = el("div", { class: "tbl-scroll" }); sc.append(tb); box.append(sc);
+  const media = preenchidos.reduce((a, c) => a + num(state.caes[c.id].nv), 0) / preenchidos.length;
+  const dl = el("dl", { class: "kv" });
+  kv(dl, t("k9.media"), fmtDec(media, 1), "src.dados");
+  kv(dl, t("k9.qtd"), `${preenchidos.length}/${CAES.length}`, "src.wiki");
+  box.append(dl);
 }
 
 function renderProximo() {
