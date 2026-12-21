@@ -467,13 +467,16 @@ const electroDe = slug => (DATA.electro && ELECTRO_MAP[slug]) ? DATA.electro[ELE
 // Etapa do Electro de um nível (31–55), como a wiki descreve: "Eletromagnético X · Subetapa Y"
 function etapaElectro(slug, n) {
   const e = electroDe(slug); if (!e || n <= 30) return null;
-  for (const f of e.etapas) {
-    const lv = f.niveis.find(x => x.nv === n);
-    if (lv) { const m = /(\d+)\D+(\d+)/.exec(lv.etapa) || []; return { f, lv, eletro: Number(m[1]), sub: Number(m[2]) }; }
+  for (let i = 0; i < e.etapas.length; i++) {
+    const f = e.etapas[i], j = f.niveis.findIndex(x => x.nv === n);
+    if (j >= 0) return { f, lv: f.niveis[j], eletro: i + 1, sub: j + 1, total: f.niveis.length };
   }
   return null;
 }
-const rotuloNv = (slug, n) => { const e = etapaElectro(slug, n); return e ? `${n} (${t("ed.etapaCurta", { e: e.eletro, s: e.sub })})` : String(n); };
+const rotuloNv = (slug, n) => {
+  const e = etapaElectro(slug, n); if (!e) return String(n);
+  return `${n} (${e.sub === e.total ? t("ed.completoCurto", { e: e.eletro }) : t("ed.etapaCurta", { e: e.eletro, s: e.sub, t: e.total })})`;
+};
 // Nível efetivo: etapa do Electro quando informada, senão o nível base
 function nivelEf(st, slug) {
   const k = edKey(slug), el = num((st.electro || {})[k]);
@@ -561,8 +564,11 @@ const TXT = {
   "px.max": ["{e} já está no nível máximo da tabela da wiki ({nv} {n}).", "{e} is already at the wiki table's max level ({nv} {n}).", "{e} ya está en el nivel máximo de la tabla de la wiki ({nv} {n})."],
   "px.nucleo": ["Núcleos Eletro", "Electro Cores", "Núcleos Electro"],
   "ed.semElectro": ["Sem Electro", "No Electro", "Sin Electro"],
-  "ed.etapa": ["Eletro {e} · etapa {s} (Nv. {n})", "Electro {e} · stage {s} (Lv. {n})", "Electro {e} · etapa {s} (Nv. {n})"],
-  "ed.etapaCurta": ["Eletro {e} · etapa {s}", "Electro {e} · stage {s}", "Electro {e} · etapa {s}"],
+  "ed.grupo": ["Electro {e} · Nv. {a}–{b}", "Electro {e} · Lv. {a}–{b}", "Electro {e} · Nv. {a}–{b}"],
+  "ed.etapa": ["Electro {e} · etapa {s} de {t} (Nv. {n})", "Electro {e} · stage {s} of {t} (Lv. {n})", "Electro {e} · etapa {s} de {t} (Nv. {n})"],
+  "ed.etapaFim": ["Electro {e} completo (Nv. {n})", "Electro {e} complete (Lv. {n})", "Electro {e} completo (Nv. {n})"],
+  "ed.etapaCurta": ["Electro {e} · etapa {s}/{t}", "Electro {e} · stage {s}/{t}", "Electro {e} · etapa {s}/{t}"],
+  "ed.completoCurto": ["Electro {e} completo", "Electro {e} complete", "Electro {e} completo"],
   "px.tBase": ["Tempo base", "Base time", "Tiempo base"],
   "px.tReal": ["Tempo com seu bônus (+{v}%)", "Time with your bonus (+{v}%)", "Tiempo con tu bono (+{v}%)"],
   "px.poder": ["Poder ganho", "Power gained", "Poder ganado"],
@@ -1200,12 +1206,18 @@ function buildForm() {
     const box = el("div", { class: "unit" });
     const sel = el("select", { "aria-label": `${nomeEd(slug)} · Electro` });
     sel.append(el("option", { value: "" }, t("ed.semElectro")));
-    for (const f of e.etapas) for (const lv of f.niveis) {
-      const m = /(\d+)\D+(\d+)/.exec(lv.etapa) || [];
-      const o = el("option", { value: String(lv.nv) }, t("ed.etapa", { e: m[1], s: m[2], n: lv.nv }));
-      if (String(state.electro[k] || "") === String(lv.nv)) o.selected = true;
-      sel.append(o);
-    }
+    e.etapas.forEach((f, i) => {
+      const nvs = f.niveis.map(x => x.nv);
+      const og = el("optgroup", { label: t("ed.grupo", { e: i + 1, a: Math.min(...nvs), b: Math.max(...nvs) }) });
+      f.niveis.forEach((lv, j) => {
+        const ult = j === f.niveis.length - 1;
+        const o = el("option", { value: String(lv.nv) },
+          t(ult ? "ed.etapaFim" : "ed.etapa", { e: i + 1, s: j + 1, t: f.niveis.length, n: lv.nv }));
+        if (String(state.electro[k] || "") === String(lv.nv)) o.selected = true;
+        og.append(o);
+      });
+      sel.append(og);
+    });
     sel.addEventListener("change", () => {
       state.electro[k] = sel.value;
       if (sel.value && num(state.edificios[k]) < 30) { state.edificios[k] = "30"; inp.value = "30"; }
