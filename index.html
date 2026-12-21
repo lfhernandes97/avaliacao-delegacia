@@ -257,6 +257,9 @@ table.promo td:first-child { font-weight: 600; }
   .lang { padding: 5px 6px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+.fields label.ed-electro { grid-column: 1 / -1; }
+.ed-electro .unit { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 8px; }
+.ed-electro .unit input, .ed-electro .unit select { width: 100%; min-width: 0; }
 #out-proximo h3 { margin: 22px 0 8px; font-size: 15px; }
 #out-proximo td.num { white-space: nowrap; }
 </style>
@@ -457,15 +460,44 @@ async function loadData() {
   DATA.carregando = false;
 }
 const edKey = slug => SLUG2KEY[slug] || slug;
+const ELECTRO_MAP = { office: "office", command: "command", embassy: "embassy", hospital: "hospital",
+  "guard-barracks": "guard", "biker-barracks": "biker", "shooter-barracks": "shooter" };
+const electroDe = slug => (DATA.electro && ELECTRO_MAP[slug]) ? DATA.electro[ELECTRO_MAP[slug]] || null : null;
+// Etapa do Electro de um nível (31–55), como a wiki descreve: "Eletromagnético X · Subetapa Y"
+function etapaElectro(slug, n) {
+  const e = electroDe(slug); if (!e || n <= 30) return null;
+  for (const f of e.etapas) {
+    const lv = f.niveis.find(x => x.nv === n);
+    if (lv) { const m = /(\d+)\D+(\d+)/.exec(lv.etapa) || []; return { f, lv, eletro: Number(m[1]), sub: Number(m[2]) }; }
+  }
+  return null;
+}
+const rotuloNv = (slug, n) => { const e = etapaElectro(slug, n); return e ? `${n} (${t("ed.etapaCurta", { e: e.eletro, s: e.sub })})` : String(n); };
+// Nível efetivo: etapa do Electro quando informada, senão o nível base
+function nivelEf(st, slug) {
+  const k = edKey(slug), el = num((st.electro || {})[k]);
+  return el > 30 ? el : num(st.edificios[k]);
+}
 function edList() {
   if (!DATA.edificios) return Object.keys(SLUG2KEY);
   const resto = Object.keys(DATA.edificios).filter(k => !ED_PRINCIPAIS.includes(k))
     .sort((a, b) => nomeEd(a).localeCompare(nomeEd(b), "pt"));
   return [...ED_PRINCIPAIS.filter(k => DATA.edificios[k]), ...resto];
 }
-const linhaEd = (slug, n) => (DATA.edificios && DATA.edificios[slug]) ? DATA.edificios[slug].niveis.find(x => x.nv === n) || null : null;
-const maxEd = slug => (DATA.edificios && DATA.edificios[slug]) ? Math.max(...DATA.edificios[slug].niveis.map(x => x.nv)) : 0;
-const nivelInformado = (st, slug) => String(st.edificios[edKey(slug)] ?? "").trim() !== "";
+function linhaEd(slug, n) {
+  if (n > 30) {
+    const e = etapaElectro(slug, n);
+    return e ? { nv: n, req: e.f.req, custo: e.f.custo_por_melhoria, tempo_s: e.f.tempo_s_por_melhoria, poder: e.lv.poder } : null;
+  }
+  return (DATA.edificios && DATA.edificios[slug]) ? DATA.edificios[slug].niveis.find(x => x.nv === n) || null : null;
+}
+function maxEd(slug) {
+  if (!DATA.edificios || !DATA.edificios[slug]) return 0;
+  const base = Math.max(...DATA.edificios[slug].niveis.map(x => x.nv));
+  const e = electroDe(slug);
+  return e ? Math.max(base, ...e.etapas.flatMap(f => f.niveis.map(x => x.nv))) : base;
+}
+const nivelInformado = (st, slug) => String(st.edificios[edKey(slug)] ?? "").trim() !== "" || num((st.electro || {})[edKey(slug)]) > 30;
 function fmtTempo(seg) {
   if (!seg) return "0min";
   const d = Math.floor(seg / 86400), h = Math.floor(seg % 86400 / 3600), m = Math.round(seg % 3600 / 60);
@@ -527,7 +559,11 @@ const TXT = {
   "px.h": ["{e} {nv} {a} → {b}", "{e} {nv} {a} → {b}", "{e} {nv} {a} → {b}"],
   "px.semDados": ["Não foi possível carregar as tabelas da wiki (pasta data). Abra o site pelo endereço publicado.", "Couldn't load the wiki tables (data folder). Open the site from its published address.", "No se pudieron cargar las tablas de la wiki (carpeta data). Abre el sitio desde su dirección publicada."],
   "px.carregando": ["Carregando tabelas da wiki…", "Loading wiki tables…", "Cargando tablas de la wiki…"],
-  "px.max": ["{e} já está no nível máximo desta tabela ({nv} {n}). Os níveis Electro entram na próxima fase.", "{e} is already at this table's max level ({nv} {n}). Electro levels come in the next phase.", "{e} ya está en el nivel máximo de esta tabla ({nv} {n}). Los niveles Electro llegan en la próxima fase."],
+  "px.max": ["{e} já está no nível máximo da tabela da wiki ({nv} {n}).", "{e} is already at the wiki table's max level ({nv} {n}).", "{e} ya está en el nivel máximo de la tabla de la wiki ({nv} {n})."],
+  "px.nucleo": ["Núcleos Eletro", "Electro Cores", "Núcleos Electro"],
+  "ed.semElectro": ["Sem Electro", "No Electro", "Sin Electro"],
+  "ed.etapa": ["Eletro {e} · etapa {s} (Nv. {n})", "Electro {e} · stage {s} (Lv. {n})", "Electro {e} · etapa {s} (Nv. {n})"],
+  "ed.etapaCurta": ["Eletro {e} · etapa {s}", "Electro {e} · stage {s}", "Electro {e} · etapa {s}"],
   "px.tBase": ["Tempo base", "Base time", "Tiempo base"],
   "px.tReal": ["Tempo com seu bônus (+{v}%)", "Time with your bonus (+{v}%)", "Tiempo con tu bono (+{v}%)"],
   "px.poder": ["Poder ganho", "Power gained", "Poder ganado"],
@@ -555,7 +591,7 @@ const TXT = {
     "Copie da tela <b>Visão Geral</b> do jogo. Não some bônus de tecnologia, VIP ou ilha: a Visão Geral já traz o total.",
     "Copy from the game's <b>Overview</b> screen. Don't add up tech, VIP or island bonuses: the Overview already shows the total.",
     "Copia de la pantalla <b>Visión general</b> del juego. No sumes bonos de tecnología, VIP o isla: la Visión general ya muestra el total."],
-  "hint.edificios": ["Nível atual de cada edifício. Os primeiros são os mais usados na análise; os demais completam o caminho até a meta na aba Próximo Nível.", "Current level of each building. The first ones matter most for the analysis; the rest complete the path to your goal in the Next Level tab.", "Nivel actual de cada edificio. Los primeros son los más usados en el análisis; los demás completan el camino a la meta en la pestaña Próximo Nivel."],
+  "hint.edificios": ["Nível atual de cada edifício. Nos edifícios com Electro, quem já está no Nv. 30 escolhe a etapa ao lado (cada Electro tem 5 etapas, como no jogo). Os primeiros são os mais usados na análise.", "Current level of each building. For buildings with Electro, if you're at Lv. 30 pick the stage next to it (each Electro has 5 stages, as in the game). The first ones matter most for the analysis.", "Nivel actual de cada edificio. En los edificios con Electro, si ya estás en el Nv. 30 elige la etapa al lado (cada Electro tiene 5 etapas, como en el juego). Los primeros son los más usados en el análisis."],
   "hint.equipes": [
     "Escolha os heróis de cada equipe e informe a <b>Capacidade da Equipe</b> de cada um (tela do herói, canto inferior direito). Sem capacidade, a equipe conta só a capacidade de despacho base.",
     "Pick each squad's heroes and enter each one's <b>Squad Capacity</b> (hero screen, bottom right). Without capacity, the squad counts only the base dispatch capacity.",
@@ -830,7 +866,8 @@ function emptyState() {
     tropas,
     reqPredios: [{ b: "comunicacoes", n: "" }, { b: "atiradores", n: "" }],
     reqRecursos: Object.fromEntries(GAME.recursos.map(k => [k, { tem: "", temU: "M", precisa: "", precisaU: "M" }])),
-    proximo: { ed: "office", de: "", ate: "", acel: "" },
+    proximo: { ed: "office", de: "", ate: "", acel: "", nucleos: "" },
+    electro: {},
     exemplo: false
   };
 }
@@ -860,7 +897,8 @@ function normalizar(st) {
   if (!Array.isArray(s.equipesHerois) || s.equipesHerois.length < GAME.maxFilas)
     s.equipesHerois = Array.from({ length: GAME.maxFilas }, (_, i) => (s.equipesHerois && s.equipesHerois[i]) || ["", "", ""]);
   s.perfil = s.perfil || {};
-  s.proximo = Object.assign({ ed: "office", de: "", ate: "", acel: "" }, s.proximo || {});
+  s.proximo = Object.assign({ ed: "office", de: "", ate: "", acel: "", nucleos: "" }, s.proximo || {});
+  s.electro = s.electro || {};
   return s;
 }
 
@@ -970,7 +1008,7 @@ function calcProximo(st, slug, de, ate) {
   const pDe = de > 0 && linhaEd(slug, de) ? linhaEd(slug, de).poder || 0 : 0;
   const pAte = linhaEd(slug, ate) ? linhaEd(slug, ate).poder || 0 : 0;
   const reqs = Object.entries(reqMax).map(([b, precisa]) => {
-    const informado = nivelInformado(st, b), tem = num(st.edificios[edKey(b)]);
+    const informado = nivelInformado(st, b), tem = nivelEf(st, b);
     return { b, precisa, tem, informado, ok: informado && tem >= precisa };
   });
   const recursos = GAME.recursos.map(k => {
@@ -988,7 +1026,7 @@ function planoMeta(st, slug, de, alvo) {
   const lv = {}, naoInf = new Set(), passos = [];
   lv[slug] = de;
   const atual = s => {
-    if (!(s in lv)) lv[s] = nivelInformado(st, s) ? num(st.edificios[edKey(s)]) : null;
+    if (!(s in lv)) lv[s] = nivelInformado(st, s) ? nivelEf(st, s) : null;
     return lv[s];
   };
   (function subir(s, n, prof) {
@@ -1021,7 +1059,7 @@ function planoMeta(st, slug, de, alvo) {
 
 function calcGabinete(st) {
   if (DATA.edificios) {
-    const atual = num(st.edificios.gabinete);
+    const atual = nivelEf(st, "office");
     const vazio = { atual, prox: atual + 1, predios: [], recursos: [], gargalo: null };
     if (!atual || atual >= maxEd("office")) return vazio;
     const c = calcProximo(st, "office", atual, atual + 1);
@@ -1157,9 +1195,24 @@ function buildForm() {
   // Edifícios: todos os da wiki, principais primeiro
   const fe = document.getElementById("f-edificios"); fe.replaceChildren();
   for (const slug of edList()) {
-    const k = edKey(slug), l = el("label", {}, nomeEd(slug));
-    l.append(input(state.edificios[k], v => { state.edificios[k] = v; }, { inputmode: "numeric" }));
-    fe.append(l);
+    const k = edKey(slug), l = el("label", {}, nomeEd(slug)), e = electroDe(slug);
+    const inp = input(state.edificios[k], v => { state.edificios[k] = v; }, { inputmode: "numeric" });
+    if (!e) { l.append(inp); fe.append(l); continue; }
+    const box = el("div", { class: "unit" });
+    const sel = el("select", { "aria-label": `${nomeEd(slug)} · Electro` });
+    sel.append(el("option", { value: "" }, t("ed.semElectro")));
+    for (const f of e.etapas) for (const lv of f.niveis) {
+      const m = /(\d+)\D+(\d+)/.exec(lv.etapa) || [];
+      const o = el("option", { value: String(lv.nv) }, t("ed.etapa", { e: m[1], s: m[2], n: lv.nv }));
+      if (String(state.electro[k] || "") === String(lv.nv)) o.selected = true;
+      sel.append(o);
+    }
+    sel.addEventListener("change", () => {
+      state.electro[k] = sel.value;
+      if (sel.value && num(state.edificios[k]) < 30) { state.edificios[k] = "30"; inp.value = "30"; }
+      changed();
+    });
+    box.append(inp, sel); l.classList.add("ed-electro"); l.append(box); fe.append(l);
   }
   buildEquipes();
   // Tropas
@@ -1186,7 +1239,9 @@ function buildForm() {
   const fa = document.getElementById("f-acel"); fa.replaceChildren();
   const la = el("label", {}, t("px.acel"));
   la.append(input(state.proximo.acel, v => { state.proximo.acel = v; }));
-  fa.append(la);
+  const ln = el("label", {}, t("px.nucleo"));
+  ln.append(input(state.proximo.nucleos, v => { state.proximo.nucleos = v; }, { inputmode: "numeric" }));
+  fa.append(ln, la);
   document.getElementById("example-notice").hidden = !state.exemplo;
 }
 
@@ -1201,7 +1256,7 @@ function buildProximo() {
   }
   sel.addEventListener("change", () => { px.ed = sel.value; px.de = ""; px.ate = ""; buildProximo(); changed(); });
   l1.append(sel);
-  const atual = state.edificios[edKey(px.ed)];
+  const atual = nivelEf(state, px.ed) || "";
   const l2 = el("label", {}, t("px.de"));
   l2.append(input(px.de, v => { px.de = v; }, { inputmode: "numeric", placeholder: atual ? String(atual) : "" }));
   const base = num(px.de !== "" ? px.de : atual);
@@ -1346,7 +1401,7 @@ function renderProximo() {
     return;
   }
   const px = state.proximo, slug = DATA.edificios[px.ed] ? px.ed : "office", nome = nomeEd(slug), max = maxEd(slug);
-  const de = num(px.de !== "" ? px.de : state.edificios[edKey(slug)]);
+  const de = px.de !== "" ? num(px.de) : nivelEf(state, slug);
   let ate = px.ate !== "" ? num(px.ate) : de + 1;
   ate = Math.min(Math.max(ate, de + 1), max);
   if (de >= max) {
@@ -1354,7 +1409,7 @@ function renderProximo() {
     return;
   }
   const c = calcProximo(state, slug, de, ate);
-  box.append(el("h2", {}, t("px.h", { e: nome, nv, a: de, b: ate })));
+  box.append(el("h2", {}, t("px.h", { e: nome, nv, a: rotuloNv(slug, de), b: rotuloNv(slug, ate) })));
   const dl = el("dl", { class: "kv" });
   kv(dl, t("px.tBase"), fmtTempo(c.tempo), "src.wiki");
   kv(dl, t("px.tReal", { v: c.vel.toLocaleString(loc()) }), fmtTempo(c.real), "src.dados");
@@ -1365,6 +1420,13 @@ function renderProximo() {
   // Recursos: tenho / preciso / falta
   const rt = el("table"); const rh = el("tr");
   [t("px.rec"), t("px.tenho"), t("px.preciso"), t("px.falta")].forEach((x, i) => rh.append(el("th", { class: i ? "num" : "" }, x))); rt.append(rh);
+  if (c.custo.nucleo) {
+    const tem = parseNum(px.nucleos), precisa = c.custo.nucleo, tr = el("tr");
+    tr.append(el("td", {}, t("px.nucleo")), el("td", { class: "num" }, isNaN(tem) ? "—" : fmt(tem)), el("td", { class: "num" }, fmt(precisa)));
+    const td = el("td", { class: "num" }), falta = isNaN(tem) ? null : Math.max(0, precisa - tem);
+    td.append(el("span", { class: "pill " + (falta === null ? "mid" : falta === 0 ? "ok" : "no") }, falta === null ? t("g.informe") : falta === 0 ? "ok" : fmt(falta)));
+    tr.append(td); rt.append(tr);
+  }
   c.recursos.filter(r => r.precisa > 0).forEach(r => {
     const tr = el("tr"); tr.append(el("td", {}, nomeRec(r.k)), el("td", { class: "num" }, isNaN(r.tem) ? "—" : fmtBig(r.tem)), el("td", { class: "num" }, fmtBig(r.precisa)));
     const td = el("td", { class: "num" });
@@ -1381,7 +1443,7 @@ function renderProximo() {
     const qt = el("table"); const qh = el("tr");
     [t("th.edificio"), t("px.tenho"), t("px.preciso"), ""].forEach(x => qh.append(el("th", {}, x))); qt.append(qh);
     c.reqs.forEach(r => {
-      const tr = el("tr"); tr.append(el("td", {}, nomeEd(r.b)), el("td", {}, r.informado ? `${nv} ${r.tem}` : "—"), el("td", {}, `${nv} ${r.precisa}`));
+      const tr = el("tr"); tr.append(el("td", {}, nomeEd(r.b)), el("td", {}, r.informado ? `${nv} ${rotuloNv(r.b, r.tem)}` : "—"), el("td", {}, `${nv} ${rotuloNv(r.b, r.precisa)}`));
       const td = el("td");
       if (!r.informado) td.append(el("span", { class: "pill mid" }, t("px.confira")));
       else td.append(el("span", { class: "pill " + (r.ok ? "ok" : "no") }, r.ok ? "ok" : t("g.falta", { x: r.precisa - r.tem })));
@@ -1393,7 +1455,7 @@ function renderProximo() {
   // Caminho até a meta (inclui os pré-requisitos de cada nível)
   const plano = planoMeta(state, slug, de, ate);
   const outros = plano.grupos.filter(g => g.s !== slug);
-  box.append(el("h3", {}, t("px.caminho", { e: nome, nv, n: ate })));
+  box.append(el("h3", {}, t("px.caminho", { e: nome, nv, n: rotuloNv(slug, ate) })));
   if (!outros.length && ate === de + 1) box.append(el("p", { class: "muted" }, t("px.okTudo")));
   else {
     box.append(el("p", { class: "muted" }, t("px.caminhoP")));
@@ -1402,11 +1464,12 @@ function renderProximo() {
     ["#", t("th.edificio"), t("px.niveis"), t("px.tempo")].forEach((x, i) => ph.append(el("th", { class: i === 3 ? "num" : "" }, x))); pt.append(ph);
     plano.grupos.forEach((g, i) => {
       const tr = el("tr");
-      tr.append(el("td", {}, String(i + 1)), el("td", {}, nomeEd(g.s)), el("td", {}, `${g.de} → ${g.ate}`), el("td", { class: "num" }, fmtTempo(g.tempo / vel)));
+      tr.append(el("td", {}, String(i + 1)), el("td", {}, nomeEd(g.s)), el("td", {}, `${rotuloNv(g.s, g.de)} → ${rotuloNv(g.s, g.ate)}`), el("td", { class: "num" }, fmtTempo(g.tempo / vel)));
       pt.append(tr);
     });
     const tt = el("tr");
-    tt.append(el("td", {}, ""), el("td", {}, t("px.total")), el("td", {}, GAME.recursos.filter(k => plano.total.custo[k]).map(k => `${nomeRec(k)} ${fmtBig(plano.total.custo[k])}`).join(" · ")),
+    tt.append(el("td", {}, ""), el("td", {}, t("px.total")), el("td", {}, [plano.total.custo.nucleo ? `${t("px.nucleo")} ${fmt(plano.total.custo.nucleo)}` : "",
+      ...GAME.recursos.filter(k => plano.total.custo[k]).map(k => `${nomeRec(k)} ${fmtBig(plano.total.custo[k])}`)].filter(Boolean).join(" · ")),
       el("td", { class: "num" }, fmtTempo(plano.total.tempo / vel)));
     tt.style.fontWeight = "600"; pt.append(tt);
     const s3 = el("div", { class: "tbl-scroll" }); s3.append(pt); box.append(s3);
