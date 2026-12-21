@@ -2242,7 +2242,7 @@ function importarLeitura(j) {
       const c = CAES.find(c => nome.toLowerCase().includes(c.nome.toLowerCase()));
       if (!c) continue;
       const [a, b] = String(v).split("||");
-      const nv = (a || "").match(/\b(\d{1,2})\b/), hb = (b || "").match(/Nv\.?\s*(\d{1,2})/i);
+      const nv = (a || "").match(/\b(\d{1,2})\b/), hb = (b || "").match(/N[vuwy]\.?\s*(\d{1,2})/i);
       if (nv) { st.caes[c.id] = { ...st.caes[c.id], nv: nv[1] }; if (hb) st.caes[c.id].hab = hb[1]; n++; }
     }
     if (n) feitos.push("cães " + n + "/5");
